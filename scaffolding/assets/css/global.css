@@ -1,0 +1,777 @@
+:root {
+  --c-black: #0A0A0A;
+  --c-charcoal: #1B191E;
+  --c-yellow: #F3C243;
+  --c-yellow-hover: #E2AE23;
+  --c-white: #FFFFFF;
+  --c-paper: #F6F6F6;
+  --c-panel: #E8E8E8;
+  --c-line: #E3E3E3;
+  --c-text: #1B191E;
+  --c-muted: #6B6B6B;
+  --c-ok: #2E9E5B;
+  --font-display: "Bebas Neue", sans-serif;
+  --font-body: "Barlow", sans-serif;
+  --r: 2px;
+  --r-pill: 9999px;
+  --shadow-card: 0 10px 30px rgba(10, 10, 10, 0.05);
+  --container: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--c-white);
+  color: var(--c-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+/* TYPOGRAPHY */
+.display-h1 {
+  font-family: var(--font-display);
+  font-size: 5.5rem;
+  line-height: 0.92;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--c-charcoal);
+}
+
+.display-h2 {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.display-statement {
+  font-family: var(--font-display);
+  font-size: 4.75rem;
+  line-height: 0.92;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--c-charcoal);
+}
+
+.display-h3 {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.sub-caps {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: var(--r-pill);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: all 0.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+  cursor: pointer;
+}
+
+.btn--primary {
+  background-color: var(--c-yellow);
+  color: var(--c-black);
+}
+.btn--primary:hover {
+  background-color: var(--c-yellow-hover);
+  transform: translateY(-1px);
+}
+
+.btn--dark {
+  background-color: var(--c-charcoal);
+  color: var(--c-white);
+}
+.btn--dark:hover {
+  background-color: var(--c-black);
+  transform: translateY(-1px);
+}
+
+.btn--light {
+  background-color: var(--c-panel);
+  color: var(--c-charcoal);
+}
+.btn--light:hover {
+  background-color: #DADADA;
+}
+
+.sq-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r);
+  background-color: var(--c-yellow);
+  color: var(--c-black);
+  transition: all 0.15s ease;
+}
+.sq-btn:hover {
+  background-color: var(--c-yellow-hover);
+  transform: scale(1.05);
+}
+
+.sq-btn--white {
+  background-color: var(--c-white);
+  color: var(--c-black);
+}
+.sq-btn--white:hover {
+  background-color: #f0f0f0;
+}
+
+/* 1. FLOATING 3-BLOCK NAVBAR */
+.site-nav-wrapper {
+  position: absolute;
+  top: 1.5rem;
+  left: 0;
+  right: 0;
+  z-index: 50;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+/* Left Block: Standalone logo */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.nav-brand__title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  letter-spacing: 0.05em;
+  color: var(--c-charcoal);
+  line-height: 1;
+}
+
+.nav-brand__sub {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--c-muted);
+  line-height: 1;
+  margin-top: 2px;
+}
+
+/* Center Block: Translucent dark pill */
+.nav-center-pill {
+  background: rgba(27, 25, 30, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: var(--r-pill);
+  padding: 0.4rem 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 0.25rem;
+}
+
+.nav-links a {
+  color: #E0E0E0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 1.15rem;
+  border-radius: var(--r-pill);
+  transition: all 0.15s ease;
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: var(--c-white);
+}
+
+.nav-links a.active {
+  color: var(--c-white);
+  font-weight: 600;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 1.15rem;
+  right: 1.15rem;
+  height: 2px;
+  background-color: var(--c-yellow);
+  border-radius: 1px;
+}
+
+/* Right Block: 2 Standalone buttons */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* 8. PITCH-BLACK FOOTER */
+.site-footer {
+  background-color: var(--c-black);
+  color: var(--c-white);
+  padding-top: 6.5rem;
+  padding-bottom: 2.5rem;
+  position: relative;
+  z-index: 20;
+}
+
+.footer-top-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1.25fr 1.25fr;
+  gap: 3rem;
+  margin-bottom: 5.5rem;
+}
+
+.footer-col-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--c-white);
+  margin-bottom: 1.5rem;
+}
+
+.footer-brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.footer-brand-name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+}
+
+.footer-desc {
+  color: #909090;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  max-width: 260px;
+}
+
+.footer-nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer-nav-list a {
+  color: #B5B5B5;
+  font-size: 0.875rem;
+  transition: color 0.15s ease;
+}
+
+.footer-nav-list a:hover {
+  color: var(--c-yellow);
+}
+
+.footer-address {
+  color: #B5B5B5;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+
+.footer-maps-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--c-yellow);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer-hours {
+  font-size: 0.8125rem;
+  color: #888888;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 0.75rem;
+}
+
+.footer-contact-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer-contact-actions .btn {
+  width: fit-content;
+  font-size: 0.875rem;
+  padding: 0.65rem 1.4rem;
+}
+
+.footer-phone-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #1B191E;
+  color: var(--c-white);
+  font-size: 0.875rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(255,255,255,0.1);
+  width: fit-content;
+}
+
+.footer-email {
+  color: #888888;
+  font-size: 0.8125rem;
+  margin-top: 0.25rem;
+}
+
+/* Massive Wordmark Centerpiece */
+.footer-wordmark-wrap {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 3.5rem;
+  padding-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.footer-wordmark {
+  font-family: var(--font-display);
+  font-size: 7.5vw;
+  line-height: 0.85;
+  color: var(--c-white);
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.footer-bottom-bar {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.footer-bottom-bar p {
+  color: #666666;
+  font-size: 0.8125rem;
+}
+
+/* FLOATING WHATSAPP PILL */
+.floating-wa {
+  position: fixed;
+  bottom: 2rem;
+  right: 2.5rem;
+  z-index: 99;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background-color: var(--c-yellow);
+  color: var(--c-black);
+  padding: 0.85rem 1.6rem;
+  border-radius: var(--r-pill);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: all 0.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.floating-wa:hover {
+  background-color: var(--c-yellow-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(243, 194, 67, 0.4);
+}
+
+/* SVG ICONS */
+.icon-inline {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+/* =========================================================
+   MOBILE DRAWER & RESPONSIVE GLOBAL (TABLET <= 1023px, HP <= 767px)
+   ========================================================= */
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+/* Tombol Hamburger (sembunyi di desktop) */
+.nav-hamburger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: var(--r);
+  border: 1px solid var(--c-line);
+  background-color: var(--c-white);
+  flex-shrink: 0;
+}
+
+.nav-hamburger span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 999px;
+  background-color: var(--c-charcoal);
+}
+
+.nav-hamburger span:nth-child(2) {
+  background-color: var(--c-yellow);
+}
+
+/* Mobile Drawer Panel */
+.mobile-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.65);
+  z-index: 120;
+}
+
+.mobile-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(86vw, 340px);
+  background-color: var(--c-black);
+  color: var(--c-white);
+  z-index: 130;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: -12px 0 32px rgba(0, 0, 0, 0.45);
+}
+
+.mobile-drawer[hidden],
+.mobile-drawer-overlay[hidden] {
+  display: none !important;
+}
+
+.mobile-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-drawer__close {
+  width: 44px;
+  height: 44px;
+  background-color: var(--c-charcoal);
+  color: var(--c-white);
+  font-size: 1.5rem;
+  line-height: 1;
+  border-radius: var(--r);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-drawer__nav {
+  display: flex;
+  flex-direction: column;
+  margin-block: 1.5rem auto;
+}
+
+.mobile-drawer__nav a {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  letter-spacing: 0.04em;
+  color: #D4D4D4;
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: color 0.15s ease;
+}
+
+.mobile-drawer__nav a.active {
+  color: var(--c-white);
+  border-left: 3px solid var(--c-yellow);
+  padding-left: 0.85rem;
+}
+
+.mobile-drawer__foot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-drawer__hours {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #888888;
+  margin-top: 0.25rem;
+}
+
+/* --- TABLET & MOBILE NAVBAR (<= 1023px) --- */
+@media (max-width: 1023px) {
+  .site-nav-wrapper {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--c-line);
+    padding-block: 0.55rem;
+  }
+
+  .nav-container {
+    padding-inline: 1rem;
+  }
+
+  .nav-center-pill {
+    display: none !important;
+  }
+
+  .nav-actions .btn--dark {
+    display: none !important;
+  }
+
+  .nav-hamburger {
+    display: inline-flex;
+  }
+
+  .nav-brand {
+    gap: 0.6rem;
+  }
+
+  .nav-brand svg {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+  }
+
+  .nav-brand__title {
+    font-size: 1.3rem;
+  }
+
+  .nav-brand__sub {
+    font-size: 0.5625rem;
+    letter-spacing: 0.12em;
+  }
+
+  .nav-actions {
+    gap: 0.5rem !important;
+  }
+
+  .nav-sewa-btn {
+    padding: 0 1rem !important;
+    height: 2.35rem !important;
+    font-size: 0.8125rem !important;
+  }
+
+  /* Footer Tablet: 2 kolom */
+  .footer-top-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 3rem;
+  }
+}
+
+/* --- MOBILE (<= 767px) — Mengikuti Desain Stitch Mobile 390px --- */
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .display-h2 {
+    font-size: 2.125rem;
+    line-height: 1.05;
+  }
+
+  .display-statement {
+    font-size: 2.125rem;
+    line-height: 1.05;
+  }
+
+  .sub-caps {
+    font-size: 0.6875rem;
+    letter-spacing: 0.16em;
+  }
+
+  .nav-sewa-btn .icon-inline {
+    display: none !important;
+  }
+
+  .nav-sewa-btn {
+    padding: 0 0.9rem !important;
+    height: 2.25rem !important;
+    font-size: 0.75rem !important;
+  }
+
+  .nav-brand__title {
+    font-size: 1.2rem;
+  }
+
+  /* Pitch-Black Footer Mobile: Brand penuh -> Menu & Alamat 2 kolom -> Hubungi Kami penuh */
+  .site-footer {
+    padding-top: 2.5rem;
+    padding-bottom: 7rem;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .footer-top-grid > div:nth-child(1) {
+    grid-column: 1 / -1;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-top-grid > div:nth-child(4) {
+    grid-column: 1 / -1;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-desc {
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .footer-col-title {
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    color: var(--c-yellow);
+    margin-bottom: 0.65rem;
+  }
+
+  .footer-nav-list {
+    gap: 0.45rem;
+  }
+
+  .footer-nav-list a,
+  .footer-address {
+    font-size: 0.75rem;
+  }
+
+  .footer-maps-link,
+  .footer-hours {
+    font-size: 0.6875rem;
+  }
+
+  .footer-contact-actions .btn {
+    width: 100%;
+    min-height: 44px;
+    font-size: 0.8125rem;
+  }
+
+  .footer-phone-pill {
+    width: 100%;
+    justify-content: center;
+    font-size: 0.8125rem;
+  }
+
+  .footer-email {
+    text-align: center;
+  }
+
+  .footer-wordmark-wrap {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+  }
+
+  .footer-wordmark-wrap svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .footer-wordmark {
+    font-size: clamp(1.75rem, 8.6vw, 2.5rem);
+    letter-spacing: 0.01em;
+  }
+
+  .footer-bottom-bar {
+    padding-top: 1.25rem;
+  }
+
+  .footer-bottom-bar p {
+    font-size: 0.6875rem;
+    line-height: 1.5;
+  }
+
+  /* Floating WA Mobile */
+  .floating-wa {
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.65rem 1rem;
+    font-size: 0.75rem;
+    gap: 0.45rem;
+    min-height: 44px;
+  }
+
+  .floating-wa svg {
+    width: 18px;
+    height: 18px;
+  }
+}
