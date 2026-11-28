@@ -25,10 +25,10 @@ $baseUrl = $baseUrl ?? '';
         <div>
           <div class="footer-col-title">Menu</div>
           <ul class="footer-nav-list">
-            <li><a href="#beranda">Beranda</a></li>
-            <li><a href="#koleksi">Produk &amp; Komponen</a></li>
-            <li><a href="#tentang">Tentang Kami</a></li>
-            <li><a href="#faq">Kontak</a></li>
+            <li><a href="index.php">Beranda</a></li>
+            <li><a href="product.php">Produk &amp; Komponen</a></li>
+            <li><a href="about.php">Tentang Kami</a></li>
+            <li><a href="contact.php">Kontak</a></li>
           </ul>
         </div>
 

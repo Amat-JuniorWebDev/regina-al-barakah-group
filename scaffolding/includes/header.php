@@ -1,6 +1,7 @@
 <?php
-$pageTitle = $pageTitle ?? 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
-$pageCss   = $pageCss ?? '';
+$pageTitle   = $pageTitle ?? 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
+$pageCss     = $pageCss ?? '';
+$currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
 
 // Deteksi otomatis base URL agar CSS & JS terbaca di server lokal (subfolder) maupun Vercel
 $scriptDir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? ''));
@@ -27,7 +28,7 @@ $baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
     <div class="nav-container">
       
       <!-- Block 1: Standalone Left Logo -->
-      <a href="#beranda" class="nav-brand">
+      <a href="index.php" class="nav-brand">
         <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
           <path d="M12 5h24l10 19-10 19H12L2 24 12 5Z" fill="#F3C243"></path>
           <path d="M17 14v20M31 14v20M17 14h14M17 34h14M17 14l14 20M31 14L17 34" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="square" fill="none"></path>
@@ -39,7 +40,15 @@ $baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
       </a>
 
       <!-- Block 2: Dark Translucent Center Pill -->
-      <nav class="nav-center-pill" aria-label="Navigasi Utama" style="display: inline-flex; align-items: center; padding: 0.25rem 0.4rem;"><ul class="nav-links" style="display: flex; align-items: center; list-style: none; gap: 0.25rem; margin: 0; padding: 0;"><li><a href="#beranda" class="active" style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Beranda</span></a></li><li><a href="#koleksi" style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Produk &amp; Komponen</span></a></li><li><a href="#tentang" style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Tentang Kami</span></a></li><li><a href="#faq" style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Kontak</span></a></li></ul></nav>
+<!-- Block 2: Dark Translucent Center Pill -->
+<nav class="nav-center-pill" aria-label="Navigasi Utama" style="display: inline-flex; align-items: center; padding: 0.25rem 0.4rem;">
+  <ul class="nav-links" style="display: flex; align-items: center; list-style: none; gap: 0.25rem; margin: 0; padding: 0;">
+    <li><a href="index.php"<?= $currentPage === 'index.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Beranda</span></a></li>
+    <li><a href="product.php"<?= $currentPage === 'product.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Produk &amp; Komponen</span></a></li>
+    <li><a href="about.php"<?= $currentPage === 'about.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Tentang Kami</span></a></li>
+    <li><a href="contact.php"<?= $currentPage === 'contact.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Kontak</span></a></li>
+  </ul>
+</nav>
 
       <!-- Block 3: 2 Standalone Pill Buttons + Tombol Menu Mobile -->
       <div class="nav-actions" style="display: flex; align-items: center; gap: 0.65rem;">
@@ -69,12 +78,13 @@ $baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
       <button type="button" class="mobile-drawer__close" data-nav-close aria-label="Tutup Menu">×</button>
     </div>
 
-    <nav class="mobile-drawer__nav">
-      <a href="#beranda" class="active">Beranda</a>
-      <a href="#koleksi">Produk &amp; Komponen</a>
-      <a href="#tentang">Tentang Kami</a>
-      <a href="#faq">Kontak</a>
-    </nav>
+    <?php $currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php'); ?>
+<nav class="mobile-drawer__nav" aria-label="Navigasi Mobile">
+  <a href="index.php"<?= $currentPage === 'index.php' ? ' class="active" aria-current="page"' : '' ?>>Beranda</a>
+  <a href="product.php"<?= $currentPage === 'product.php' ? ' class="active" aria-current="page"' : '' ?>>Produk &amp; Komponen</a>
+  <a href="about.php"<?= $currentPage === 'about.php' ? ' class="active" aria-current="page"' : '' ?>>Tentang Kami</a>
+  <a href="contact.php"<?= $currentPage === 'contact.php' ? ' class="active" aria-current="page"' : '' ?>>Kontak</a>
+</nav>
 
     <div class="mobile-drawer__foot">
       <a href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding." target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="width: 100%;">
