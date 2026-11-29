@@ -55,6 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
         card.style.display = shouldShow ? '' : 'none';
 
         if (shouldShow) {
+          card.classList.add('is-visible');
           card.classList.remove('is-swapping');
           void card.offsetWidth; // reset animasi agar berulang mulus
           card.classList.add('is-swapping');
@@ -90,6 +91,96 @@ document.addEventListener('DOMContentLoaded', () => {
         el.classList.add('js-stack-ready');
         observer.observe(el);
       });
+    });
+  }
+
+  // 4. Modal Lihat Detail Gambar Produk (+ Mode Zoom)
+  const productModal = document.querySelector('[data-product-modal]');
+  if (productModal) {
+    const modalStage = productModal.querySelector('[data-modal-stage]');
+    const modalImg = productModal.querySelector('[data-modal-img]');
+    const modalTitle = productModal.querySelector('[data-modal-title]');
+    const modalSpecs = productModal.querySelector('[data-modal-specs]');
+    const modalWa = productModal.querySelector('[data-modal-wa]');
+    const zoomBtn = productModal.querySelector('[data-modal-zoom]');
+    const closeTriggers = productModal.querySelectorAll('[data-modal-close]');
+
+    const resetZoom = () => {
+      modalStage.classList.remove('is-zoomed');
+      modalStage.scrollTop = 0;
+      modalStage.scrollLeft = 0;
+      if (zoomBtn) {
+        zoomBtn.textContent = 'Perbesar Gambar';
+        zoomBtn.setAttribute('aria-pressed', 'false');
+      }
+    };
+
+    const toggleZoom = () => {
+      const zoomed = modalStage.classList.toggle('is-zoomed');
+      if (zoomBtn) {
+        zoomBtn.textContent = zoomed ? 'Perkecil Gambar' : 'Perbesar Gambar';
+        zoomBtn.setAttribute('aria-pressed', zoomed ? 'true' : 'false');
+      }
+    };
+
+    const openProductModal = (card) => {
+      const img = card.querySelector('.spec-card__panel img');
+      const title = card.querySelector('.spec-card__title');
+      const specs = card.querySelector('.spec-rows');
+      const waLink = card.querySelector('.spec-card__footer .sq-btn');
+
+      if (!img || !title) return;
+
+      modalImg.src = img.getAttribute('src');
+      modalImg.alt = img.getAttribute('alt') || title.textContent.trim();
+      modalTitle.textContent = title.textContent.trim();
+
+      modalSpecs.innerHTML = '';
+      if (specs) {
+        modalSpecs.appendChild(specs.cloneNode(true));
+      }
+
+      if (waLink && modalWa) {
+        modalWa.href = waLink.getAttribute('href');
+      }
+
+      resetZoom();
+      productModal.hidden = false;
+      document.body.classList.add('no-scroll');
+    };
+
+    const closeProductModal = () => {
+      productModal.hidden = true;
+      document.body.classList.remove('no-scroll');
+      resetZoom();
+    };
+
+    // Aktifkan klik & keyboard pada setiap panel gambar produk
+    document.querySelectorAll('.spec-card').forEach((card) => {
+      const panel = card.querySelector('.spec-card__panel');
+      if (!panel) return;
+
+      panel.setAttribute('role', 'button');
+      panel.setAttribute('tabindex', '0');
+      panel.setAttribute('aria-label', `Lihat detail gambar ${card.querySelector('.spec-card__title')?.textContent.trim() || 'produk'}`);
+
+      panel.addEventListener('click', () => openProductModal(card));
+      panel.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openProductModal(card);
+        }
+      });
+    });
+
+    if (zoomBtn) zoomBtn.addEventListener('click', toggleZoom);
+    modalImg.addEventListener('click', toggleZoom);
+    closeTriggers.forEach((el) => el.addEventListener('click', closeProductModal));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !productModal.hidden) {
+        closeProductModal();
+      }
     });
   }
 });

@@ -1397,3 +1397,234 @@
     transition: none !important;
   }
 }
+
+/* =========================================================
+   FITUR LIHAT DETAIL GAMBAR PRODUK (LIGHTBOX & ZOOM MODAL)
+   ========================================================= */
+
+.spec-card__panel {
+  cursor: zoom-in;
+}
+
+.spec-card__panel::after {
+  content: "LIHAT DETAIL ↗";
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  background-color: rgba(27, 25, 30, 0.88);
+  color: var(--c-yellow);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--r);
+  pointer-events: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.spec-card__panel:hover::after {
+  background-color: var(--c-yellow);
+  color: var(--c-black);
+}
+
+/* Wadah Modal */
+.product-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.product-modal[hidden] {
+  display: none !important;
+}
+
+.product-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.product-modal__dialog {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90dvh;
+  background-color: var(--c-white);
+  border-radius: var(--r);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  overflow: hidden;
+}
+
+.product-modal__close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  background-color: var(--c-charcoal);
+  color: var(--c-white);
+  font-size: 1.5rem;
+  line-height: 1;
+  border-radius: var(--r);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.product-modal__close:hover {
+  background-color: var(--c-yellow);
+  color: var(--c-black);
+}
+
+/* Area Gambar & Mode Zoom */
+.product-modal__stage {
+  position: relative;
+  background-color: var(--c-panel);
+  min-height: 360px;
+  max-height: 85dvh;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-modal__img {
+  max-width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  cursor: zoom-in;
+  display: block;
+}
+
+.product-modal__stage.is-zoomed {
+  display: block;
+  overflow: auto;
+  padding: 1rem;
+  cursor: zoom-out;
+}
+
+.product-modal__stage.is-zoomed .product-modal__img {
+  width: 175%;
+  max-width: none;
+  max-height: none;
+  height: auto;
+  cursor: zoom-out;
+}
+
+.product-modal__zoom-btn {
+  position: sticky;
+  bottom: 0.5rem;
+  left: 0.5rem;
+  position: absolute;
+  bottom: 0.85rem;
+  left: 0.85rem;
+  background-color: rgba(27, 25, 30, 0.9);
+  color: var(--c-white);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--r);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  z-index: 5;
+}
+
+.product-modal__zoom-btn:hover {
+  background-color: var(--c-yellow);
+  color: var(--c-black);
+  border-color: var(--c-yellow);
+}
+
+/* Area Informasi Spesifikasi */
+.product-modal__info {
+  padding: 2rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.product-modal__chip {
+  position: static;
+  width: fit-content;
+  margin-bottom: 0.75rem;
+}
+
+.product-modal__title {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  line-height: 1;
+  color: var(--c-charcoal);
+  margin-bottom: 1.25rem;
+  padding-right: 2.5rem;
+}
+
+.product-modal__specs .spec-rows {
+  margin-bottom: 1rem;
+}
+
+.product-modal__schema {
+  font-size: 0.8125rem;
+  color: var(--c-muted);
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--c-line);
+  margin-bottom: 1.5rem;
+}
+
+.product-modal__schema span {
+  color: var(--c-charcoal);
+  font-weight: 700;
+}
+
+.product-modal__actions {
+  margin-top: auto;
+}
+
+.product-modal__wa {
+  width: 100%;
+  min-height: 48px;
+}
+
+/* Responsive Tablet & Mobile */
+@media (max-width: 767px) {
+  .product-modal {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .product-modal__dialog {
+    grid-template-columns: 1fr;
+    max-height: 90dvh;
+    overflow-y: auto;
+    border-radius: var(--r) var(--r) 0 0;
+  }
+
+  .product-modal__stage {
+    min-height: 240px;
+    max-height: 45dvh;
+    padding: 1rem;
+  }
+
+  .product-modal__img {
+    max-height: 260px;
+  }
+
+  .product-modal__info {
+    padding: 1.25rem 1rem 1.5rem;
+  }
+
+  .product-modal__title {
+    font-size: 1.75rem;
+    padding-right: 0;
+  }
+}

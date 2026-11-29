@@ -1,25 +1,28 @@
-/* --- BASE STYLING (MOBILE & DESKTOP) --- */
-body {
-    -webkit-tap-highlight-color: transparent;
-    overflow-x: hidden;
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
 }
 
-.no-scrollbar::-webkit-scrollbar {
-    display: none;
+::-webkit-scrollbar {
+  display: none;
 }
 
-.no-scrollbar {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-}
-
-.glass-nav {
-    background: rgba(255, 255, 255, 0.16);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.24);
-}
-
-.subtle-shadow {
-    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+/* Pengaman lebar wadah footer global agar tidak ditimpa class .container Tailwind */
+.site-footer .container {
+  max-width: var(--container);
 }

@@ -1,6 +1,9 @@
 <?php
 $pageTitle   = $pageTitle ?? 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
 $pageCss     = $pageCss ?? '';
+$extraHead = $extraHead ?? '';
+$bodyClass = $bodyClass ?? '';
+$useTailwind = $useTailwind ?? false;
 $currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
 
 // Deteksi otomatis base URL agar CSS & JS terbaca di server lokal (subfolder) maupun Vercel
@@ -16,12 +19,19 @@ $baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bebas+Neue&amp;display=swap" rel="stylesheet">
+  <?php if ($useTailwind): ?>
+    <meta content="web_standard" name="shell-type">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/tailwind-config.js"></script>
+  <?php endif; ?>
   <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/global.css">
   <?php if ($pageCss !== ''): ?>
     <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/<?= htmlspecialchars($pageCss, ENT_QUOTES, 'UTF-8') ?>">
   <?php endif; ?>
+  <?= $extraHead ?>
 </head>
-<body>
+<body<?= $bodyClass !== '' ? ' class="' . htmlspecialchars($bodyClass, ENT_QUOTES, 'UTF-8') . '"' : '' ?>>
 
   <!-- 1. FLOATING 3-BLOCK NAVBAR -->
   <header class="site-nav-wrapper">
@@ -39,7 +49,6 @@ $baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
         </div>
       </a>
 
-      <!-- Block 2: Dark Translucent Center Pill -->
 <!-- Block 2: Dark Translucent Center Pill -->
 <nav class="nav-center-pill" aria-label="Navigasi Utama" style="display: inline-flex; align-items: center; padding: 0.25rem 0.4rem;">
   <ul class="nav-links" style="display: flex; align-items: center; list-style: none; gap: 0.25rem; margin: 0; padding: 0;">
@@ -78,7 +87,6 @@ $baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
       <button type="button" class="mobile-drawer__close" data-nav-close aria-label="Tutup Menu">×</button>
     </div>
 
-    <?php $currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php'); ?>
 <nav class="mobile-drawer__nav" aria-label="Navigasi Mobile">
   <a href="index.php"<?= $currentPage === 'index.php' ? ' class="active" aria-current="page"' : '' ?>>Beranda</a>
   <a href="product.php"<?= $currentPage === 'product.php' ? ' class="active" aria-current="page"' : '' ?>>Produk &amp; Komponen</a>

@@ -57,7 +57,7 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
 
         <!-- Spec Card 1: Scaffolding T170/T190 -->
-       <article class="spec-card" data-category="frame">
+        <article class="spec-card" data-category="frame">
           <div class="spec-card__panel">
             <span class="stock-chip"><span class="status-dot"></span> Ready Stock</span>
             <img src="../assets/image/products/mf17.jpg" alt="Scaffolding T170 / T190">
@@ -88,7 +88,7 @@ require_once __DIR__ . '/../includes/header.php';
         </article>
 
         <!-- Spec Card 2: Catwalk Plat Besi -->
-       <article class="spec-card" data-category="platform">
+        <article class="spec-card" data-category="platform">
           <div class="spec-card__panel">
             <span class="stock-chip"><span class="status-dot"></span> Ready Stock</span>
             <img src="../assets/image/products/catwalk.jpg" alt="Catwalk Plat Besi">
@@ -122,7 +122,7 @@ require_once __DIR__ . '/../includes/header.php';
         <article class="spec-card" data-category="aksesoris">
           <div class="spec-card__panel">
             <span class="stock-chip"><span class="status-dot"></span> Ready Stock</span>
-            <img src="../assets/image/products/roda6.jpg" alt="Catwalk Plat Besi">
+            <img src="../assets/image/products/roda6.jpg" alt="Roda Nylon 6 Inch">
           </div>
           <div class="spec-card__body">
             <h3 class="spec-card__title">RODA NYLON 6 INCH</h3>
@@ -347,7 +347,32 @@ require_once __DIR__ . '/../includes/header.php';
       </div>
     </div>
 
-    <!-- Scaffolding Frame Cutouts overlapping bottom border -->
+   <!-- MODAL DETAIL GAMBAR PRODUK -->
+  <div class="product-modal" id="productModal" data-product-modal role="dialog" aria-modal="true" aria-labelledby="productModalTitle" hidden>
+    <div class="product-modal__backdrop" data-modal-close></div>
+    <div class="product-modal__dialog">
+      <button type="button" class="product-modal__close" data-modal-close aria-label="Tutup Detail Produk">×</button>
+
+      <div class="product-modal__stage" data-modal-stage>
+        <img src="" alt="" class="product-modal__img" data-modal-img>
+        <button type="button" class="product-modal__zoom-btn" data-modal-zoom aria-pressed="false">
+          Perbesar Gambar
+        </button>
+      </div>
+
+      <div class="product-modal__info">
+        <span class="stock-chip product-modal__chip"><span class="status-dot"></span> Ready Stock</span>
+        <h2 class="product-modal__title" id="productModalTitle" data-modal-title></h2>
+        <div class="product-modal__specs" data-modal-specs></div>
+        <div class="product-modal__schema">Skema Sewa: <span>Harian · Mingguan · Bulanan</span></div>
+        <div class="product-modal__actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--primary product-modal__wa" data-modal-wa>
+            Pesan via WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
     
   </section>
 
