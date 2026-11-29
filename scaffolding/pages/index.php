@@ -347,7 +347,7 @@ require_once __DIR__ . '/../includes/header.php';
       </div>
     </div>
 
-   <!-- MODAL DETAIL GAMBAR PRODUK -->
+    <!-- MODAL DETAIL GAMBAR PRODUK -->
   <div class="product-modal" id="productModal" data-product-modal role="dialog" aria-modal="true" aria-labelledby="productModalTitle" hidden>
     <div class="product-modal__backdrop" data-modal-close></div>
     <div class="product-modal__dialog">
@@ -373,6 +373,8 @@ require_once __DIR__ . '/../includes/header.php';
       </div>
     </div>
   </div>
+  
+    <!-- Scaffolding Frame Cutouts overlapping bottom border -->
     
   </section>
 
