@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
-$pageCss   = 'index.css';
+$cssFile = __DIR__ . '/../assets/css/index.css';
+$pageCss = 'index.css?v=' . (file_exists($cssFile) ? filemtime($cssFile) : time());
 $pageJs    = 'index.js';
 
 require_once __DIR__ . '/../includes/header.php';
@@ -39,10 +40,10 @@ require_once __DIR__ . '/../includes/header.php';
       
       <!-- Category Filter Tabs -->
       <div class="filter-tabs">
-        <button class="filter-tab active" type="button">Semua (7)</button>
-        <button class="filter-tab" type="button">Frame</button>
-        <button class="filter-tab" type="button">Platform</button>
-        <button class="filter-tab" type="button">Aksesoris &amp; Penyangga</button>
+        <button class="filter-tab active" type="button" data-filter="all" aria-pressed="true">Semua (7)</button>
+        <button class="filter-tab" type="button" data-filter="frame" aria-pressed="false">Frame</button>
+        <button class="filter-tab" type="button" data-filter="platform" aria-pressed="false">Platform</button>
+        <button class="filter-tab" type="button" data-filter="aksesoris" aria-pressed="false">Aksesoris &amp; Penyangga</button>
       </div>
 
       <!-- Asymmetric Catalog Grid -->
@@ -56,10 +57,10 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
 
         <!-- Spec Card 1: Scaffolding T170/T190 -->
-        <article class="spec-card">
+       <article class="spec-card" data-category="frame">
           <div class="spec-card__panel">
             <span class="stock-chip"><span class="status-dot"></span> Ready Stock</span>
-            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsnYqPPtJxynx9_yGCuE8TGU2F3mukkph5Wz_U4jzjsSUczWV9812g-cLGsidKdfvOogwBGRdCrLu1toVi0zon0O84ApwBrfnoQIGU5PlKDViWEGQDqNOucl1ovhfqf99j7XpppiY3S2FxMdUd9Jfk23iv2Aw56mnZ6LiXR2B86SkNaIQTr3WZapImoptp-1U0FrddUikoo0tv2bfqg-uGgJg0vg77oJ1hGDDUCM3X" alt="Scaffolding T170 / T190">
+            <img src="../assets/image/products/mf17.jpg" alt="Scaffolding T170 / T190">
           </div>
           <div class="spec-card__body">
             <h3 class="spec-card__title">SCAFFOLDING T170 / T190</h3>
@@ -87,10 +88,10 @@ require_once __DIR__ . '/../includes/header.php';
         </article>
 
         <!-- Spec Card 2: Catwalk Plat Besi -->
-        <article class="spec-card">
+       <article class="spec-card" data-category="platform">
           <div class="spec-card__panel">
             <span class="stock-chip"><span class="status-dot"></span> Ready Stock</span>
-            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqB0AecikhO4c35nwBd_s2Hxkb03Q8CQAKnw7mmtjujiScLG4AJ3RH6YjhA0NG1eP8XjrRzWf88im-i9fDOie_b_hu3D5BT23A4rqqMOVE8o0pt5eC63JFQGVEHb-05PhWI1TLPRQLjDmUCSRuXti2QSoU_k_W8caNQdHUlUwynZTv9b6fIufNZi5KHRjoZBM5cqA88RJi1DomDmPIj3Fo76udx5NVWNb10TmqMufL" alt="Catwalk Plat Besi">
+            <img src="../assets/image/products/catwalk.jpg" alt="Catwalk Plat Besi">
           </div>
           <div class="spec-card__body">
             <h3 class="spec-card__title">CATWALK PLAT BESI</h3>
@@ -118,10 +119,10 @@ require_once __DIR__ . '/../includes/header.php';
         </article>
 
         <!-- Spec Card 3: Roda Nylon 6 Inch -->
-        <article class="spec-card">
+        <article class="spec-card" data-category="aksesoris">
           <div class="spec-card__panel">
             <span class="stock-chip"><span class="status-dot"></span> Ready Stock</span>
-            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCnT079AwXUqyP-Qp79XUXPrJn1Y4mdvE2Z_KANwdo-eOH6O1drQ1dLOkgB-kw9gMS29fTjJFHMNqweHyb3cEtl7625RalWasKjXczNrElqdpTx-BczOrg8YaF-EZSU3kvrhSb_OXHmWwkM4OmScXJ9xHb4Lekn4YzIfR2-sC3EUMuFcgT7w5c0frv-44wlvsE2DhhMTbUYO9Vc1kyaQqo0QrVNg2WMPWVVK5cSKpZ" alt="Roda Nylon 6 Inch">
+            <img src="../assets/image/products/roda6.jpg" alt="Catwalk Plat Besi">
           </div>
           <div class="spec-card__body">
             <h3 class="spec-card__title">RODA NYLON 6 INCH</h3>
@@ -268,7 +269,7 @@ require_once __DIR__ . '/../includes/header.php';
 
       <!-- Wide 21:9 Realistic Yard & Scaffolding Photo -->
       <div class="trust-media-wrap">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD28_KXj5hknjduGhAkG2JMnaseL1sdVjjxONcDrwnPFmxD9pnbwdQtrLX9Wh8arVAY2AsgacNCVZrwapTQjBqKBzOBMKl1XNZY_BqYZdyMM030NliFpP5klJLkSulPMux_-9aKqOm3A9ip0ciQnghGO_gpZhMt1gaQpcZRQOb8ATBgKROsTwHfGqOIPf6ROxclIFbRudiYoiDEIeJSFSJGDxTPxH0uR3-1ncBSaCGA" alt="Yard Scaffolding Regina Al Barakah Group">
+        <img src="../assets/image/general/kantor.jpg" alt="Yard Scaffolding Regina Al Barakah Group">
       </div>
 
       <!-- 4-Column Sleek Metrics Strip -->
