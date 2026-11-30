@@ -1,15 +1,18 @@
 <?php
-$pageTitle   = $pageTitle ?? 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
-$pageCss     = $pageCss ?? '';
-$extraHead = $extraHead ?? '';
-$bodyClass = $bodyClass ?? '';
-$useTailwind = $useTailwind ?? false;
-$currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
-
-// Deteksi otomatis base URL agar CSS & JS terbaca di server lokal (subfolder) maupun Vercel
-$scriptDir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? ''));
-$baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
-?>
+    $gitSha        = getenv('VERCEL_GIT_COMMIT_SHA');
+    $deployVer     = $gitSha ? substr($gitSha, 0, 8) : (string) time();
+    $globalCssFile = __DIR__ . '/../assets/css/global.css';
+    $globalCssVer  = file_exists($globalCssFile) ? filemtime($globalCssFile) : $deployVer;
+    ?>
+    <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/global.css?v=<?= $globalCssVer ?>">
+    <?php if ($pageCss !== ''): ?>
+        <?php
+        $cleanPageCss = strtok($pageCss, '?');
+        $pageCssFile  = __DIR__ . '/../assets/css/' . $cleanPageCss;
+        $pageCssVer   = file_exists($pageCssFile) ? filemtime($pageCssFile) : $deployVer;
+        ?>
+        <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/<?= htmlspecialchars($cleanPageCss, ENT_QUOTES, 'UTF-8') ?>?v=<?= $pageCssVer ?>">
+    <?php endif; ?>
 <!DOCTYPE html>
 <html lang="id">
 <head>

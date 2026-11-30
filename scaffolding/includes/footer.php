@@ -1,7 +1,18 @@
 <?php
-$pageJs  = $pageJs ?? '';
-$baseUrl = $baseUrl ?? '';
-?>
+    $gitSha       = getenv('VERCEL_GIT_COMMIT_SHA');
+    $deployVer    = $gitSha ? substr($gitSha, 0, 8) : (string) time();
+    $globalJsFile = __DIR__ . '/../assets/js/global.js';
+    $globalJsVer  = file_exists($globalJsFile) ? filemtime($globalJsFile) : $deployVer;
+    ?>
+    <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/global.js?v=<?= $globalJsVer ?>" defer></script>
+    <?php if ($pageJs !== ''): ?>
+        <?php
+        $cleanPageJs = strtok($pageJs, '?');
+        $pageJsFile  = __DIR__ . '/../assets/js/' . $cleanPageJs;
+        $pageJsVer   = file_exists($pageJsFile) ? filemtime($pageJsFile) : $deployVer;
+        ?>
+        <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/<?= htmlspecialchars($cleanPageJs, ENT_QUOTES, 'UTF-8') ?>?v=<?= $pageJsVer ?>" defer></script>
+    <?php endif; ?>
 
   <!-- 8. PITCH-BLACK FOOTER + MASSIVE WORDMARK -->
   <footer class="site-footer">
