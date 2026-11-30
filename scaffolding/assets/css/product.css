@@ -1,28 +1,28 @@
 @layer base {
-  html,
-  body {
-    margin: 0;
-    padding: 0;
-  }
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+    }
 
-  body {
-    overscroll-behavior: none;
-  }
+    body {
+        overscroll-behavior: none;
+    }
 
-  main > :first-child {
-    margin-top: 0 !important;
-  }
+    main > :first-child {
+        margin-top: 0 !important;
+    }
 
-  main > :last-child {
-    margin-bottom: 0 !important;
-  }
+    main > :last-child {
+        margin-bottom: 0 !important;
+    }
 }
 
 ::-webkit-scrollbar {
-  display: none;
+    display: none;
 }
 
 /* Pengaman lebar wadah footer global agar tidak ditimpa class .container Tailwind */
 .site-footer .container {
-  max-width: var(--container);
+    max-width: var(--container);
 }
