@@ -21,6 +21,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 const cardCategory = card.getAttribute('data-category');
                 if (targetCategory === 'all' || cardCategory === targetCategory) {
                     card.classList.remove('hidden');
+                    card.classList.add('is-visible');
+                    card.classList.remove('is-swapping');
+                    void card.offsetWidth;
+                    card.classList.add('is-swapping');
                 } else {
                     card.classList.add('hidden');
                 }
@@ -166,4 +170,77 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+    // Scroll Animations: Tunggu Tailwind CDN selesai merender layout (Fix Vercel)
+    const initScrollAnimations = () => {
+        if (!('IntersectionObserver' in window)) return;
+
+        const stackGroups = [
+            document.querySelectorAll('#katalog .grid > div'),
+            document.querySelectorAll('section.bg-surface-container-low .max-w-4xl')
+        ];
+
+        const stackObserver = new IntersectionObserver(
+            (entries, obs) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+        );
+
+        stackGroups.forEach((group) => {
+            group.forEach((el, index) => {
+                const rect = el.getBoundingClientRect();
+                if (rect.bottom < 0) return;
+
+                el.style.setProperty('--stack-delay', `${Math.min(index, 5) * 70}ms`);
+                el.classList.add('js-prod-stack');
+                stackObserver.observe(el);
+            });
+        });
+
+        const checkEls = document.querySelectorAll('#katalog .text-status-ok.material-symbols-outlined, section.bg-surface-container-low .flex.flex-wrap.gap-2 > span');
+        const checkObserver = new IntersectionObserver(
+            (entries, obs) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-checked');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.2 }
+        );
+
+        checkEls.forEach((el, index) => {
+            el.style.setProperty('--check-delay', `${index * 90}ms`);
+            el.classList.add('js-prod-check');
+            checkObserver.observe(el);
+        });
+    };
+
+    // Pastikan padding Tailwind (py-20 pada #katalog) sudah aktif sebelum mengunci posisi scroll
+    const katalogSection = document.getElementById('katalog');
+    let tailwindCheckTries = 0;
+
+    const waitForTailwindLayout = () => {
+        const isTailwindReady =
+            !katalogSection ||
+            parseFloat(window.getComputedStyle(katalogSection).paddingTop) >= 40;
+
+        if (isTailwindReady || tailwindCheckTries >= 30) {
+            requestAnimationFrame(() => {
+                requestAnimationFrame(initScrollAnimations);
+            });
+        } else {
+            tailwindCheckTries += 1;
+            setTimeout(waitForTailwindLayout, 50);
+        }
+    };
+
+    waitForTailwindLayout();
 });

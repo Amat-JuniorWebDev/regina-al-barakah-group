@@ -1,35 +1,58 @@
 <?php
 $pageTitle   = $pageTitle ?? 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
 $pageCss     = $pageCss ?? '';
-$extraHead = $extraHead ?? '';
-$bodyClass = $bodyClass ?? '';
+$extraHead   = $extraHead ?? '';
+$bodyClass   = $bodyClass ?? '';
 $useTailwind = $useTailwind ?? false;
 $currentPage = basename($_SERVER['PHP_SELF'] ?? 'index.php');
 
-// Deteksi otomatis base URL agar CSS & JS terbaca di server lokal (subfolder) maupun Vercel
-$scriptDir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? ''));
-$baseUrl   = rtrim(preg_replace('#/pages$#', '', $scriptDir), '/');
+// Deteksi otomatis base URL dari lokasi folder proyek (aman untuk XAMPP subfolder, /pages, maupun Vercel)
+$docRoot     = str_replace('\\', '/', rtrim(realpath($_SERVER['DOCUMENT_ROOT'] ?? '') ?: '', '/'));
+$projectRoot = str_replace('\\', '/', rtrim(realpath(__DIR__ . '/..') ?: '', '/'));
+
+if ($docRoot !== '' && $projectRoot !== '' && ($projectRoot === $docRoot || strpos($projectRoot, $docRoot . '/') === 0)) {
+    $relPath = substr($projectRoot, strlen($docRoot));
+    $baseUrl = rtrim(implode('/', array_map('rawurlencode', explode('/', $relPath))), '/');
+} else {
+    $scriptDir = str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? ''));
+    $baseUrl   = rtrim(preg_replace('#/pages$#i', '', $scriptDir), '/');
+}
+
+// Versi cache-busting otomatis (localhost pakai filemtime, Vercel pakai commit SHA)
+$gitSha        = getenv('VERCEL_GIT_COMMIT_SHA');
+$deployVer     = $gitSha ? substr($gitSha, 0, 8) : (string) time();
+$globalCssFile = __DIR__ . '/../assets/css/global.css';
+$globalCssVer  = file_exists($globalCssFile) ? filemtime($globalCssFile) : $deployVer;
 ?>
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bebas+Neue&amp;display=swap" rel="stylesheet">
-  <?php if ($useTailwind): ?>
-    <meta content="web_standard" name="shell-type">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/tailwind-config.js"></script>
-  <?php endif; ?>
-  <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/global.css">
-  <?php if ($pageCss !== ''): ?>
-    <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/<?= htmlspecialchars($pageCss, ENT_QUOTES, 'UTF-8') ?>">
-  <?php endif; ?>
-  <?= $extraHead ?>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Bebas+Neue&amp;display=swap" rel="stylesheet">
+    <?php if ($useTailwind): ?>
+        <?php
+        $twConfigFile = __DIR__ . '/../assets/js/tailwind-config.js';
+        $twConfigVer  = file_exists($twConfigFile) ? filemtime($twConfigFile) : $deployVer;
+        ?>
+        <meta content="web_standard" name="shell-type">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/tailwind-config.js?v=<?= $twConfigVer ?>"></script>
+    <?php endif; ?>
+    <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/global.css?v=<?= $globalCssVer ?>">
+    <?php if ($pageCss !== ''): ?>
+        <?php
+        $cleanPageCss = strtok($pageCss, '?');
+        $pageCssFile  = __DIR__ . '/../assets/css/' . $cleanPageCss;
+        $pageCssVer   = file_exists($pageCssFile) ? filemtime($pageCssFile) : $deployVer;
+        ?>
+        <link rel="stylesheet" href="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/css/<?= htmlspecialchars($cleanPageCss, ENT_QUOTES, 'UTF-8') ?>?v=<?= $pageCssVer ?>">
+    <?php endif; ?>
+    <?= $extraHead ?>
 </head>
 <body<?= $bodyClass !== '' ? ' class="' . htmlspecialchars($bodyClass, ENT_QUOTES, 'UTF-8') . '"' : '' ?>>
 
