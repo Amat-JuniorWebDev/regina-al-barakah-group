@@ -171,8 +171,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Scroll Animations: Stack (Grid Katalog & Detail Unit) + Check (Badge K3)
-    if ('IntersectionObserver' in window) {
+    // Scroll Animations: Tunggu Tailwind CDN selesai merender layout (Fix Vercel)
+    const initScrollAnimations = () => {
+        if (!('IntersectionObserver' in window)) return;
+
         const stackGroups = [
             document.querySelectorAll('#katalog .grid > div'),
             document.querySelectorAll('section.bg-surface-container-low .max-w-4xl')
@@ -187,11 +189,14 @@ document.addEventListener('DOMContentLoaded', () => {
                     }
                 });
             },
-            { threshold: 0.1, rootMargin: '0px 0px -24px 0px' }
+            { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
         );
 
         stackGroups.forEach((group) => {
             group.forEach((el, index) => {
+                const rect = el.getBoundingClientRect();
+                if (rect.bottom < 0) return;
+
                 el.style.setProperty('--stack-delay', `${Math.min(index, 5) * 70}ms`);
                 el.classList.add('js-prod-stack');
                 stackObserver.observe(el);
@@ -216,5 +221,26 @@ document.addEventListener('DOMContentLoaded', () => {
             el.classList.add('js-prod-check');
             checkObserver.observe(el);
         });
-    }
+    };
+
+    // Pastikan padding Tailwind (py-20 pada #katalog) sudah aktif sebelum mengunci posisi scroll
+    const katalogSection = document.getElementById('katalog');
+    let tailwindCheckTries = 0;
+
+    const waitForTailwindLayout = () => {
+        const isTailwindReady =
+            !katalogSection ||
+            parseFloat(window.getComputedStyle(katalogSection).paddingTop) >= 40;
+
+        if (isTailwindReady || tailwindCheckTries >= 30) {
+            requestAnimationFrame(() => {
+                requestAnimationFrame(initScrollAnimations);
+            });
+        } else {
+            tailwindCheckTries += 1;
+            setTimeout(waitForTailwindLayout, 50);
+        }
+    };
+
+    waitForTailwindLayout();
 });
