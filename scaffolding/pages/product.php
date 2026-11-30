@@ -8,592 +8,592 @@ $bodyClass   = 'bg-surface font-body-base text-body-base text-on-surface antiali
 require_once __DIR__ . '/../includes/header.php';
 ?>
 
-  <main class="w-full pt-16 bg-surface min-h-screen">
+<main class="w-full pt-16 bg-surface min-h-screen">
     <div class="flex flex-col w-full">
 
-      <!-- COMPACT INDUSTRIAL HERO -->
-      <section class="relative w-full bg-[#E5EDF4] text-charcoal -mt-16 pt-28 lg:pt-32 pb-16 overflow-hidden flex flex-col justify-between border-b border-white/10">
-        <div class="absolute inset-0 z-0 opacity-40">
-          <img alt="Yard Scaffolding Regina Al Barakah" class="w-full h-full object-cover object-bottom filter saturate-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD28_KXj5hknjduGhAkG2JMnaseL1sdVjjxONcDrwnPFmxD9pnbwdQtrLX9Wh8arVAY2AsgacNCVZrwapTQjBqKBzOBMKl1XNZY_BqYZdyMM030NliFpP5klJLkSulPMux_-9aKqOm3A9ip0ciQnghGO_gpZhMt1gaQpcZRQOb8ATBgKROsTwHfGqOIPf6ROxclIFbRudiYoiDEIeJSFSJGDxTPxH0uR3-1ncBSaCGA">
-        </div>
-        <div class="absolute inset-0 z-[1] bg-gradient-to-b from-[#F5F8FC]/95 via-[#F5F8FC]/60 to-charcoal/90"></div>
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 pb-6">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div class="lg:col-span-7 flex flex-col items-start gap-4">
-              <div class="inline-flex items-center gap-2 bg-charcoal/90 border border-primary-container/30 px-3.5 py-1.5 rounded-full shadow-md">
-                <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
-                <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-widest text-primary-container">• STOK READY GUDANG BAU-BAU</span>
-              </div>
-              <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight drop-shadow-sm" style="font-size: clamp(2.75rem, 5.5vw, 4.5rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
-              <p class="font-body-base text-body-base text-charcoal/90 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
-              <div class="flex flex-wrap items-center gap-3 pt-2">
-                <a class="inline-flex items-center gap-2 h-12 px-7 rounded-full bg-primary-container hover:bg-yellow-hover text-on-primary-fixed font-label-btn text-label-btn shadow-[0_10px_25px_rgba(243,194,67,0.3)] transition-all" href="#katalog">
-                  <span>Lihat Katalog</span>
-                  <span class="material-symbols-outlined text-lg">arrow_downward</span>
-                </a>
-                <div class="flex flex-wrap gap-2">
-                  <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Main Frame</a>
-                  <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Jack Base</a>
-                  <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Catwalk Plat</a>
-                  <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Roda Caster</a>
+        <!-- COMPACT INDUSTRIAL HERO -->
+        <section class="relative w-full bg-[#E5EDF4] text-charcoal -mt-16 pt-28 lg:pt-32 pb-16 overflow-hidden flex flex-col justify-between border-b border-white/10">
+            <div class="absolute inset-0 z-0 opacity-40">
+                <img alt="Yard Scaffolding Regina Al Barakah" class="w-full h-full object-cover object-bottom filter saturate-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD28_KXj5hknjduGhAkG2JMnaseL1sdVjjxONcDrwnPFmxD9pnbwdQtrLX9Wh8arVAY2AsgacNCVZrwapTQjBqKBzOBMKl1XNZY_BqYZdyMM030NliFpP5klJLkSulPMux_-9aKqOm3A9ip0ciQnghGO_gpZhMt1gaQpcZRQOb8ATBgKROsTwHfGqOIPf6ROxclIFbRudiYoiDEIeJSFSJGDxTPxH0uR3-1ncBSaCGA">
+            </div>
+            <div class="absolute inset-0 z-[1] bg-gradient-to-b from-[#F5F8FC]/95 via-[#F5F8FC]/60 to-charcoal/90"></div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 pb-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 flex flex-col items-start gap-4">
+                        <div class="inline-flex items-center gap-2 bg-charcoal/90 border border-primary-container/30 px-3.5 py-1.5 rounded-full shadow-md">
+                            <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
+                            <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-widest text-primary-container">• STOK READY GUDANG BAU-BAU</span>
+                        </div>
+                        <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight drop-shadow-sm" style="font-size: clamp(2.75rem, 5.5vw, 4.5rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
+                        <p class="font-body-base text-body-base text-charcoal/90 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
+                        <div class="flex flex-wrap items-center gap-3 pt-2">
+                            <a class="inline-flex items-center gap-2 h-12 px-7 rounded-full bg-primary-container hover:bg-yellow-hover text-on-primary-fixed font-label-btn text-label-btn shadow-[0_10px_25px_rgba(243,194,67,0.3)] transition-all" href="#katalog">
+                                <span>Lihat Katalog</span>
+                                <span class="material-symbols-outlined text-lg">arrow_downward</span>
+                            </a>
+                            <div class="flex flex-wrap gap-2">
+                                <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Main Frame</a>
+                                <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Jack Base</a>
+                                <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Catwalk Plat</a>
+                                <a class="px-3.5 py-2.5 bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-sm border border-charcoal/10 transition-colors shadow-sm" href="#katalog">Roda Caster</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 flex flex-col gap-4">
+                        <div class="bg-charcoal/90 backdrop-blur-md p-6 rounded border-l-4 border-primary-container shadow-2xl flex flex-col gap-2.5 text-surface-container-lowest">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-status-ok shadow-[0_0_6px_#2E9E5B]"></span>
+                                    <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-wider text-primary-container">DISTRIBUSI CEPAT</span>
+                                </div>
+                                <span class="font-body-xs text-[0.68rem] font-semibold uppercase tracking-wider text-surface-container-high bg-white/10 px-2 py-0.5 rounded border border-white/10">KAPASITAS MASIF</span>
+                            </div>
+                            <div class="font-headline-sm text-headline-sm text-surface-container-lowest tracking-wide uppercase leading-none">ARMADA LOGISTIK MANDIRI</div>
+                            <p class="font-body-xs text-body-xs text-surface-container-high leading-relaxed">Pengiriman cepat Bau-Bau, Buton &amp; Muna (1-2 Jam Tiba di lokasi proyek aktif).</p>
+                        </div>
+                        <div class="bg-charcoal/90 backdrop-blur-md p-6 rounded border-l-4 border-primary-container shadow-2xl flex flex-col gap-2.5 text-surface-container-lowest">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-primary-container shadow-[0_0_6px_#F3C243]"></span>
+                                    <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-wider text-primary-container">SERTIFIKASI TEKNIS</span>
+                                </div>
+                                <span class="font-body-xs text-[0.68rem] font-semibold uppercase tracking-wider text-surface-container-high bg-white/10 px-2 py-0.5 rounded border border-white/10">K3 COMPLIANT</span>
+                            </div>
+                            <div class="font-headline-sm text-headline-sm text-surface-container-lowest tracking-wide uppercase leading-none">100% BAJA STANDAR SNI</div>
+                            <p class="font-body-xs text-body-xs text-surface-container-high leading-relaxed">Inspeksi keamanan dan fisik sebelum keberangkatan armada. Bebas risiko pipa keropos atau lock macet.</p>
+                        </div>
+                    </div>
                 </div>
-              </div>
             </div>
-            <div class="lg:col-span-5 flex flex-col gap-4">
-              <div class="bg-charcoal/90 backdrop-blur-md p-6 rounded border-l-4 border-primary-container shadow-2xl flex flex-col gap-2.5 text-surface-container-lowest">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-status-ok shadow-[0_0_6px_#2E9E5B]"></span>
-                    <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-wider text-primary-container">DISTRIBUSI CEPAT</span>
-                  </div>
-                  <span class="font-body-xs text-[0.68rem] font-semibold uppercase tracking-wider text-surface-container-high bg-white/10 px-2 py-0.5 rounded border border-white/10">KAPASITAS MASIF</span>
+        </section>
+
+        <div class="w-full bg-[#0A0A0A] border-t border-b border-white/10 shadow-lg relative z-20">
+            <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container to-transparent opacity-80"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4 text-surface-container-highest font-mono text-body-xs">
+                <div class="flex items-center gap-3 sm:gap-6 flex-wrap">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
+                        <span class="font-label-btn text-body-xs text-white uppercase tracking-wider font-semibold">UNIT TERSEDIA &amp; LOLOS UJI K3</span>
+                    </div>
+                    <span class="text-white/20 hidden sm:inline">|</span>
+                    <div class="flex items-center gap-2 text-text-muted">
+                        <span class="material-symbols-outlined text-sm text-primary-container">verified</span>
+                        <span class="tracking-wide">KATALOG RESMI PERANCAH SNI</span>
+                    </div>
                 </div>
-                <div class="font-headline-sm text-headline-sm text-surface-container-lowest tracking-wide uppercase leading-none">ARMADA LOGISTIK MANDIRI</div>
-                <p class="font-body-xs text-body-xs text-surface-container-high leading-relaxed">Pengiriman cepat Bau-Bau, Buton &amp; Muna (1-2 Jam Tiba di lokasi proyek aktif).</p>
-              </div>
-              <div class="bg-charcoal/90 backdrop-blur-md p-6 rounded border-l-4 border-primary-container shadow-2xl flex flex-col gap-2.5 text-surface-container-lowest">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-primary-container shadow-[0_0_6px_#F3C243]"></span>
-                    <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-wider text-primary-container">SERTIFIKASI TEKNIS</span>
-                  </div>
-                  <span class="font-body-xs text-[0.68rem] font-semibold uppercase tracking-wider text-surface-container-high bg-white/10 px-2 py-0.5 rounded border border-white/10">K3 COMPLIANT</span>
+                <div class="flex items-center gap-4 text-[0.7rem] uppercase tracking-widest text-[#888888]">
+                    <span class="hidden md:inline-flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-primary-container/60"></span>
+                        SULTRA REGIONAL LOGISTICS
+                    </span>
+                    <span class="text-primary-container font-semibold">BAU-BAU • BUTON • MUNA</span>
                 </div>
-                <div class="font-headline-sm text-headline-sm text-surface-container-lowest tracking-wide uppercase leading-none">100% BAJA STANDAR SNI</div>
-                <p class="font-body-xs text-body-xs text-surface-container-high leading-relaxed">Inspeksi keamanan dan fisik sebelum keberangkatan armada. Bebas risiko pipa keropos atau lock macet.</p>
-              </div>
             </div>
-          </div>
         </div>
-      </section>
 
-      <div class="w-full bg-[#0A0A0A] border-t border-b border-white/10 shadow-lg relative z-20">
-        <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container to-transparent opacity-80"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4 text-surface-container-highest font-mono text-body-xs">
-          <div class="flex items-center gap-3 sm:gap-6 flex-wrap">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
-              <span class="font-label-btn text-body-xs text-white uppercase tracking-wider font-semibold">UNIT TERSEDIA &amp; LOLOS UJI K3</span>
+        <!-- 7-ITEM COMPONENT CATALOG SECTION -->
+        <section class="w-full bg-surface-container-lowest py-20 lg:py-28 scroll-mt-20" id="katalog">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Sticky Filter Bar -->
+                <div class="sticky top-20 z-30 bg-surface-container-lowest/95 backdrop-blur-md py-4 mb-10 flex flex-wrap items-center justify-between gap-4">
+                    <div class="flex flex-wrap items-center gap-2" id="catalog-filters">
+                        <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-primary-container text-on-primary-fixed transition-all cursor-pointer" data-filter="all">
+                            Semua (7)
+                        </button>
+                        <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-surface-container-low text-charcoal hover:bg-surface-container transition-all cursor-pointer" data-filter="frame">
+                            Frame (2)
+                        </button>
+                        <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-surface-container-low text-charcoal hover:bg-surface-container transition-all cursor-pointer" data-filter="platform">
+                            Platform (1)
+                        </button>
+                        <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-surface-container-low text-charcoal hover:bg-surface-container transition-all cursor-pointer" data-filter="support">
+                            Aksesoris &amp; Penyangga (4)
+                        </button>
+                    </div>
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-surface-container-low rounded-full">
+                        <span class="material-symbols-outlined text-status-ok text-base font-bold">check_circle</span>
+                        <span class="font-body-xs text-body-xs font-semibold text-charcoal tracking-wide">Semua unit lolos uji kelayakan fisik</span>
+                    </div>
+                </div>
+
+                <!-- Balanced 3x3 Grid (9 Cells) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Cell 1: Structural Title Bento Card -->
+                    <div class="bg-surface-container p-8 rounded-sm flex flex-col justify-between shadow-sm min-h-[440px]">
+                        <div class="space-y-4">
+                            <span class="font-headline-md text-headline-md text-primary-container block leading-none">01</span>
+                            <h2 class="font-headline-md text-headline-md text-charcoal tracking-wide uppercase leading-tight">
+                                KOMPONEN SCAFFOLDING SIAP SEWA
+                            </h2>
+                            <p class="font-body-base text-body-base text-text-muted leading-relaxed">
+                                Perancah pipa baja galvanis SNI presisi, tanpa batasan minimum sewa. Tersedia untuk proyek gedung bertingkat, ruko komersial, perbaikan dermaga pelabuhan Buton, hingga pemeliharaan smelter di wilayah Sulawesi Tenggara.
+                            </p>
+                        </div>
+                        <div class="pt-6">
+                            <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface-container-lowest rounded-sm">
+                                <span class="w-2.5 h-2.5 rounded-full bg-status-ok"></span>
+                                <span class="font-body-xs text-body-xs font-semibold uppercase tracking-wider text-charcoal">PERALATAN TERKALIBRASI &amp; BERSIH</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cell 2: Scaffolding T170 / T190 (Frame Utama) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="frame">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-300" data-alt="High quality studio shot of a heavy duty galvanized steel scaffolding main frame ladder section standing upright against pure neutral background, clean metallic sheen, industrial precision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb1Wr3u23VaTvgxs54ShFeUqtq9B8IZqbmqMhn0RJ8s9atwfoFDvE5y1wUufYpmPSZy2xokUty6J8BKvkEZcviw8hB35BoGj9tF1SV3qtlZd4LYuppBk2WDJ4Yk_Q0MrJ2LiKU7NU0jFxLecv4HVSsrLNOLKb3pQ5SxR5HTRBY4gxYYe26lVwXNZEdDKizz2YbaatE5gUFx7x7KDG5LvvY0kwGoYHXHZ64p2Zcu_16">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">FRAME UTAMA</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">SCAFFOLDING T170 / T190</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Tipe Dimensi</span>
+                                        <span class="font-semibold">T170 cm / T190 cm</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Material</span>
+                                        <span class="font-semibold">Pipa Galvanis SNI 1¼"</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" onclick="openSpecDialog('mf170')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('mf170')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 3: Jack Base T60 (Aksesoris Kaki) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Technical product photography of heavy duty scaffolding solid steel jack base screw jack with wide square base plate and threaded rod, isolated on neutral grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfbHNHN3u3gBtOk4dwbeJ9wuTAZPdYk5pDlTrJjTLrMzHlyfxvL3D3FzrzgfC3BzAjW46urgSalvLm_wVgRv5-4jeroIjhI7pqQD2QNes-2tFlG1KojbPysfhtSz8RyF_vWZ7IgUzmg2AxcS0bU3hZczTrTc0eDPbZep7Ux8HqR4ojDdQGIDkWw9Jmno03hV11CiVZSd2e6QILBpKiOnmf3RkhzVrpMYOt06XSq7nM">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">AKSESORIS KAKI</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">JACK BASE T60</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Tinggi Efektif</span>
+                                        <span class="font-semibold">60 cm (Solid / Hollow)</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Fungsi</span>
+                                        <span class="font-semibold">Perata Kontur Tanah / Level</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('jb60')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('jb60')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 4: Catwalk Plat Besi (Platform) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="platform">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Perforated steel catwalk plank scaffolding platform board with safety side hooks and anti-slip surface texture photographed on neutral studio light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVA2ieRVsEKGwTjxx8wzyJeUdaG57OFtrD63PMnr6McFSfv2cBBw2J9A_g9w9DC9dU3_RwjCPCVxP-pmrhdR0hRMxd3MQQoT5i1RUDtNk6wGC_HHgkOR-dt1HOEPTdQqQtGNHRYRfzi4zc3JQKF5mq0m0VLVybZuekOqwkhR08-j8YCC9EJjSaD6KcVGsnDi9FOXCwOwlOvgrDvo3DIasOtT32QZ9yUNTq5ffhQX9_">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">PLATFORM LANTAI KERJA</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">CATWALK PLAT BESI</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Konstruksi</span>
+                                        <span class="font-semibold">Plat Baja Berlubang Anti-Slip</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Sistem Kait</span>
+                                        <span class="font-semibold">Double Lock Hook Otomatis</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('catwalk')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('catwalk')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 5: Roda Nylon 6 Inch (Mobilisasi) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Heavy-duty 6 inch industrial black nylon castor wheel for mobile scaffolding with galvanized metal bracket and red safety dual foot brake lever isolated on crisp neutral studio surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWj4DIUaD8bYTn3-NGJwvMvbe-XYejIIjmGsWCQrPmriQEqIkcCehi2nS4Gl5z8EXbmEcvjkPLbFZWNk0GUpz9PFwV9hlkwFCD-E2pfcRnUK0fib1SA3jgLSqvq9ANH3p5RaO2NXouJkwiaiZ2b1tqVOZW3aM-y39L43StIE9cKCm9rZCEAgAocjjsmNIdTJAxZfXw9yo5KyAphUCbT3sW9bNHiQ5ZrvRoZ-nYXB9n">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">AKSESORIS MOBILISASI</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">RODA NYLON 6 INCH</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Diameter</span>
+                                        <span class="font-semibold">6 Inci Heavy-Duty Poly/Nylon</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Fitur Keamanan</span>
+                                        <span class="font-semibold">Brake Lock Ganda (Rem Pijak)</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('wheel')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('wheel')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 6: Ladder Frame T90 (Frame Tambahan) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="frame">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Galvanized steel ladder frame 90 cm scaffolding extension component clean product studio photo on paper gray backdrop, solid engineering welds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVUjw3NVXpgs8RNlMHXSVG32Kv31mrSPJqQErhA4Ql1x-mWbn2Ax-903sVAIzqQEXkJyA264urkZK34sVRkvm0jDB2r6sCMFf6KvuOV2emB-VvEqR9Di7fXDU1Aphw94Jh709Y0Z8h3nhCdGweLnoYlWsiG0yTqDH-4CTRK8nmFyMlJ2VP7QjwlPEPrpwur9A8YcO3-qIr1mGNt18s6tHoAO9zgNPqn9hRGbPPhr7S">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">FRAME TAMBAHAN</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">LADDER FRAME T90</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Tinggi Efektif</span>
+                                        <span class="font-semibold">90 cm (Akses Naik / Turun)</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Standar K3</span>
+                                        <span class="font-semibold">Anak Tangga Rapat Anti-Slip</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('ladder')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('ladder')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 7: U-Head T60 (Aksesoris Atas) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Adjustable scaffolding U head jack 60 cm screw support with heavy steel U-channel cradle for timber support beam concrete formwork, industrial studio photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9HKctz8uJ7_kkVKQYSUPFWEc8F33tEf3veDG_OYvbpEef2-hB9truJKnty94lU6nChipwKGZhdiKFB48IezQQC0QCPrlSJQDRojkOdxkoEmEa_q16pRwFlqyTvi9eU4nl6IpgZr5fIqbmizQoy-M_IAe7FyG58TfRQvM8yKZ_X0GaBumHqe5LjnDV-wVkhhRX84bI7Drt1GG9TDLbRMetkaozZRJCTejXZsohui7h">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">AKSESORIS ATAS</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">U-HEAD T60</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Tinggi Efektif</span>
+                                        <span class="font-semibold">60 cm Adjustable Ulir</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Aplikasi</span>
+                                        <span class="font-semibold">Penahan Balok Gelagar Dak Cor</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('uhead')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('uhead')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 8: Pipe Support TS-90 (Penyangga Tunggal / Prop) -->
+                    <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
+                        <div>
+                            <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Heavy duty adjustable telescopic steel acrow prop pipe support TS-90 for structural beam shoring with safety pin pin locking collar, isolated on light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS7K_peZYSYxHQCF78PIbjKW5Hd2apajtmcBsJlfI0CvAzaP6pV6_wPm5Wqd_4Nj7UtYVBoH-3Aq2SibEwjqrRsnpKutkNq4qV1-cFLD8ep9-qjAtVxG4DBo6jKyYBZ3xy7wEd7YrXpGjkaLtTBl_3D7jCRDSCevB-leL1_eWY5uLoALlau-F2L8MRnl-PUU20bgxhazJvT-lfqDFf5cYTaKBTjJ82ZGXYhh1gUfCW">
+                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    <span>READY STOCK</span>
+                                </div>
+                            </div>
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">PENYANGGA TUNGGAL / PROP</span>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">PIPE SUPPORT TS-90</h3>
+                                </div>
+                                <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Tipe Teleskopik</span>
+                                        <span class="font-semibold">TS-90 Adjustable (Hingga 3.8m)</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 px-2">
+                                        <span class="text-text-muted">Kapasitas Beban</span>
+                                        <span class="font-semibold">Cor Beton &amp; Balok Struktur</span>
+                                    </div>
+                                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
+                                        <span class="text-text-muted">Skema Sewa</span>
+                                        <span class="font-semibold">Harian · Mingguan · Bulanan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between">
+                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('pipesupport')">
+                                <span>Lihat Detail Teknis</span>
+                            </button>
+                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('pipesupport')">
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cell 9: CTA Calculation Cell -->
+                    <div class="bg-charcoal text-surface-container-lowest p-8 rounded-sm flex flex-col justify-between shadow-xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+                        <div class="space-y-4 relative z-10">
+                            <div class="w-12 h-12 rounded-sm bg-primary-container flex items-center justify-center text-on-primary-fixed">
+                                <span class="material-symbols-outlined text-2xl">request_quote</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-surface-container-lowest tracking-wide uppercase leading-tight">
+                                BUTUH ESTIMASI KUBIKASI &amp; SPH RESMI?
+                            </h3>
+                            <p class="font-body-sm text-body-sm text-surface-container-high leading-relaxed">
+                                Kirimkan gambar elevasi kerja atau rincian dimensi proyek Anda. Tim logistik teknis kami menyusun rincian Surat Penawaran Harga (SPH) resmi lengkap dengan jadwal mobilisasi armada ke site Buton Raya.
+                            </p>
+                        </div>
+                        <div class="pt-6 relative z-10">
+                            <a class="w-full inline-flex items-center justify-between h-12 px-6 rounded-full bg-primary-container text-on-primary-fixed hover:bg-yellow-hover font-label-btn text-label-btn transition-all duration-150 shadow-md" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20butuh%20estimasi%20hitung%20set%20scaffolding%20dan%20SPH%20resmi">
+                                <span>KONSULTASI HITUNG SET GRATIS</span>
+                                <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-            <span class="text-white/20 hidden sm:inline">|</span>
-            <div class="flex items-center gap-2 text-text-muted">
-              <span class="material-symbols-outlined text-sm text-primary-container">verified</span>
-              <span class="tracking-wide">KATALOG RESMI PERANCAH SNI</span>
+        </section>
+
+        <!-- PRODUCT DETAIL MODAL UI PREVIEW SECTION -->
+        <section class="w-full bg-surface-container-low py-20 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+                    <span class="font-label-eyebrow text-body-xs font-semibold uppercase tracking-widest text-primary">SPESIFIKASI TEKNIS &amp; INSPEKSI FISIK</span>
+                    <h2 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight">
+                        DETAIL UNIT MAIN FRAME SNI
+                    </h2>
+                    <p class="font-body-base text-body-base text-text-muted">
+                        Standar toleransi ketebalan pipa, penguncian kancing snap-pin presisi, dan rekomendasi K3 untuk kestabilan struktur di lapangan.
+                    </p>
+                </div>
+
+                <!-- High-Fidelity Dialog/Modal Container -->
+                <div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-sm shadow-2xl overflow-hidden">
+                    <!-- Top Window Bar -->
+                    <div class="h-12 bg-charcoal px-6 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <span class="w-3 h-3 rounded-full bg-status-error"></span>
+                            <span class="w-3 h-3 rounded-full bg-primary-container"></span>
+                            <span class="w-3 h-3 rounded-full bg-status-ok"></span>
+                            <span class="font-label-btn text-body-xs text-surface-container-highest tracking-widest uppercase ml-2">LEMBAR SPESIFIKASI: SKU-RAB-MF170</span>
+                        </div>
+                        <span class="text-surface-container-highest font-mono text-body-xs">STANDAR K3 / SNI</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
+                        <!-- Left Column Image Panel -->
+                        <div class="lg:col-span-5 bg-panel p-8 flex flex-col justify-between items-center relative min-h-[360px]">
+                            <div class="w-full flex justify-between items-center">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-full shadow-sm">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    READY STOCK GUDANG
+                                </span>
+                                <span class="font-mono text-body-xs text-text-muted">ID: MF-170-SNI</span>
+                            </div>
+                            <div class="my-6 w-full max-h-72 flex items-center justify-center">
+                                <img class="max-h-64 object-contain" data-alt="Detailed studio technical photograph of industrial main frame scaffolding component standing vertical showing reinforced corner joints and galvanized finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJEK9MOcGhue_3U5XvsXO_2XEkdJmW_NEfRFuXC-kbZWZpf4qBj8_QHwmPZRN6duFgrPlLk11FW1UGEFebi-P6rVUOAS7HhR4j1mHK8LC44Dtz8CgNeyg1q7IeVIcaLTiec_vaNdyZNntdz3xQ2x2DrYwBZ5z_47T0gdxqQMxeuvaR44JcxVQrsJy-N0j0wGTNfelZ-iSnmqkxXo8Ybz_LWld6a5tDtHytHRjAGYUl">
+                            </div>
+                            <div class="w-full bg-surface-container-lowest/80 backdrop-blur-sm p-3 rounded-sm text-center">
+                                <p class="font-mono text-body-xs text-charcoal font-semibold">DIMENSI TERPASANG: 170 cm × 121.9 cm × 182.9 cm</p>
+                            </div>
+                        </div>
+
+                        <!-- Right Column Specification Data -->
+                        <div class="lg:col-span-7 p-8 lg:p-10 flex flex-col justify-between space-y-6">
+                            <div>
+                                <div class="flex items-center justify-between mb-1">
+                                    <span class="font-label-eyebrow text-body-xs uppercase tracking-widest text-primary font-bold">ITEM UTAMA PERANCAH</span>
+                                    <span class="text-body-xs font-semibold text-status-ok bg-surface-container px-2.5 py-0.5 rounded-sm">Lolos Uji Beban</span>
+                                </div>
+                                <h3 class="font-headline-md text-headline-md text-charcoal uppercase tracking-wide leading-tight mb-4">
+                                    SCAFFOLDING T170 / T190
+                                </h3>
+
+                                <!-- 4-Row Specs Table with soft backgrounds -->
+                                <div class="space-y-1.5 text-body-sm font-body-sm">
+                                    <div class="flex items-center justify-between p-2.5 bg-surface-container-low rounded-sm">
+                                        <span class="text-text-muted">Diameter Pipa Utama</span>
+                                        <span class="font-semibold text-charcoal">1¼ Inch Galvanis Hot-Dip</span>
+                                    </div>
+                                    <div class="flex items-center justify-between p-2.5 bg-surface-container-lowest rounded-sm">
+                                        <span class="text-text-muted">Toleransi Ketebalan Dinding</span>
+                                        <span class="font-semibold text-charcoal">1.8 mm – 2.0 mm (SNI Mutu Baja)</span>
+                                    </div>
+                                    <div class="flex items-center justify-between p-2.5 bg-surface-container-low rounded-sm">
+                                        <span class="text-text-muted">Maksimal Beban Aman</span>
+                                        <span class="font-semibold text-charcoal">1.800 kg / Tower Terangkai</span>
+                                    </div>
+                                    <div class="flex items-center justify-between p-2.5 bg-surface-container-lowest rounded-sm">
+                                        <span class="text-text-muted">Kelengkapan 1 Set</span>
+                                        <span class="font-semibold text-charcoal">2 Mainframe + 2 Cross Brace + 4 Joint Pin</span>
+                                    </div>
+                                </div>
+
+                                <p class="font-body-sm text-body-sm text-text-muted mt-4 leading-relaxed">
+                                    Main Frame Regina Al Barakah diproduksi dengan presisi sambungan kancing snap-pin yang memudahkan pemasangan mandor di lapangan tanpa risiko goyang, longgar, atau deformasi saat menahan beban cor beton basah.
+                                </p>
+
+                                <!-- K3 Recommendations -->
+                                <div class="mt-4 pt-4 flex flex-wrap gap-2">
+                                    <span class="px-2.5 py-1 bg-surface-container-low text-charcoal text-body-xs font-semibold rounded-sm">✓ Wajib Base Plate</span>
+                                    <span class="px-2.5 py-1 bg-surface-container-low text-charcoal text-body-xs font-semibold rounded-sm">✓ Ikatan Tie-Back &gt; 4m</span>
+                                    <span class="px-2.5 py-1 bg-surface-container-low text-charcoal text-body-xs font-semibold rounded-sm">✓ Inspeksi Rutin Penguncian</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-2">
+                                <a class="w-full inline-flex items-center justify-center gap-3 h-12 px-6 rounded-full bg-primary-container text-on-primary-fixed hover:bg-yellow-hover font-label-btn text-label-btn transition-all shadow-md" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20sewa%20Mainframe%20Scaffolding%20T170/T190" rel="noopener noreferrer" target="_blank">
+                                    <span class="material-symbols-outlined text-xl">chat</span>
+                                    <span>Pesan via WhatsApp (Admin 1)</span>
+                                </a>
+                                <p class="text-center font-body-xs text-body-xs text-text-muted">Respon cepat estimasi biaya dan ketersediaan &lt; 15 menit</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-          </div>
-          <div class="flex items-center gap-4 text-[0.7rem] uppercase tracking-widest text-[#888888]">
-            <span class="hidden md:inline-flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 rounded-full bg-primary-container/60"></span>
-              SULTRA REGIONAL LOGISTICS
-            </span>
-            <span class="text-primary-container font-semibold">BAU-BAU • BUTON • MUNA</span>
-          </div>
-        </div>
-      </div>
+        </section>
 
-      <!-- 7-ITEM COMPONENT CATALOG SECTION -->
-      <section class="w-full bg-surface-container-lowest py-20 lg:py-28 scroll-mt-20" id="katalog">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <!-- Sticky Filter Bar -->
-          <div class="sticky top-20 z-30 bg-surface-container-lowest/95 backdrop-blur-md py-4 mb-10 flex flex-wrap items-center justify-between gap-4">
-            <div class="flex flex-wrap items-center gap-2" id="catalog-filters">
-              <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-primary-container text-on-primary-fixed transition-all cursor-pointer" data-filter="all">
-                Semua (7)
-              </button>
-              <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-surface-container-low text-charcoal hover:bg-surface-container transition-all cursor-pointer" data-filter="frame">
-                Frame (2)
-              </button>
-              <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-surface-container-low text-charcoal hover:bg-surface-container transition-all cursor-pointer" data-filter="platform">
-                Platform (1)
-              </button>
-              <button class="filter-btn h-10 px-5 rounded-sm font-label-btn text-label-btn bg-surface-container-low text-charcoal hover:bg-surface-container transition-all cursor-pointer" data-filter="support">
-                Aksesoris &amp; Penyangga (4)
-              </button>
-            </div>
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-surface-container-low rounded-full">
-              <span class="material-symbols-outlined text-status-ok text-base font-bold">check_circle</span>
-              <span class="font-body-xs text-body-xs font-semibold text-charcoal tracking-wide">Semua unit lolos uji kelayakan fisik</span>
-            </div>
-          </div>
-
-          <!-- Balanced 3x3 Grid (9 Cells) -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-            <!-- Cell 1: Structural Title Bento Card -->
-            <div class="bg-surface-container p-8 rounded-sm flex flex-col justify-between shadow-sm min-h-[440px]">
-              <div class="space-y-4">
-                <span class="font-headline-md text-headline-md text-primary-container block leading-none">01</span>
-                <h2 class="font-headline-md text-headline-md text-charcoal tracking-wide uppercase leading-tight">
-                  KOMPONEN SCAFFOLDING SIAP SEWA
+        <!-- CLOSING ACTION BAND -->
+        <section class="w-full bg-surface-container-lowest py-20 lg:py-24">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+                <span class="font-label-eyebrow text-body-xs font-semibold uppercase tracking-widest text-primary">SIAP KIRIM BAU-BAU &amp; KEPULAUAN BUTON</span>
+                <h2 class="font-headline-lg text-headline-lg text-charcoal uppercase tracking-tight leading-none">
+                    SIAP SEWA SCAFFOLDING UNTUK PROYEK ANDA?
                 </h2>
-                <p class="font-body-base text-body-base text-text-muted leading-relaxed">
-                  Perancah pipa baja galvanis SNI presisi, tanpa batasan minimum sewa. Tersedia untuk proyek gedung bertingkat, ruko komersial, perbaikan dermaga pelabuhan Buton, hingga pemeliharaan smelter di wilayah Sulawesi Tenggara.
+                <p class="font-lead text-lead text-text-muted max-w-2xl mx-auto leading-relaxed">
+                    Konsultasikan rencana struktur scaffolding, perhitungan jumlah set, dan jadwal mobilisasi armada ke lokasi proyek Anda hari ini.
                 </p>
-              </div>
-              <div class="pt-6">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface-container-lowest rounded-sm">
-                  <span class="w-2.5 h-2.5 rounded-full bg-status-ok"></span>
-                  <span class="font-body-xs text-body-xs font-semibold uppercase tracking-wider text-charcoal">PERALATAN TERKALIBRASI &amp; BERSIH</span>
+                <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a class="w-full sm:w-auto inline-flex items-center justify-center h-12 px-8 rounded-full bg-primary-container text-on-primary-fixed hover:bg-yellow-hover font-label-btn text-label-btn transition-all shadow-[0_12px_32px_rgba(243,194,67,0.3)]" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding">
+                        Konsultasi Sewa (Admin 1)
+                    </a>
+                    <a class="w-full sm:w-auto inline-flex items-center justify-center h-12 px-8 rounded-full bg-charcoal text-surface-container-lowest hover:bg-black font-label-btn text-label-btn transition-all" href="#katalog">
+                        Lihat Panduan Spesifikasi
+                    </a>
                 </div>
-              </div>
             </div>
+        </section>
 
-            <!-- Cell 2: Scaffolding T170 / T190 (Frame Utama) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="frame">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-300" data-alt="High quality studio shot of a heavy duty galvanized steel scaffolding main frame ladder section standing upright against pure neutral background, clean metallic sheen, industrial precision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb1Wr3u23VaTvgxs54ShFeUqtq9B8IZqbmqMhn0RJ8s9atwfoFDvE5y1wUufYpmPSZy2xokUty6J8BKvkEZcviw8hB35BoGj9tF1SV3qtlZd4LYuppBk2WDJ4Yk_Q0MrJ2LiKU7NU0jFxLecv4HVSsrLNOLKb3pQ5SxR5HTRBY4gxYYe26lVwXNZEdDKizz2YbaatE5gUFx7x7KDG5LvvY0kwGoYHXHZ64p2Zcu_16">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
+        <!-- DYNAMIC SPECIFICATION DETAIL DIALOG MODAL -->
+        <dialog class="p-0 rounded-sm bg-transparent backdrop:bg-black/60 max-w-2xl w-full mx-auto my-auto shadow-2xl" id="technicalSpecDialog">
+            <div class="bg-surface-container-lowest rounded-sm overflow-hidden flex flex-col">
+                <div class="h-12 bg-charcoal px-6 flex items-center justify-between text-surface-container-lowest">
+                    <span class="font-headline-sm text-headline-sm uppercase tracking-wider" id="dialogTitle">SPESIFIKASI PRODUK</span>
+                    <button class="w-8 h-8 flex items-center justify-center text-surface-container-lowest hover:text-primary-container text-2xl font-bold cursor-pointer" onclick="closeSpecDialog()">×</button>
                 </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">FRAME UTAMA</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">SCAFFOLDING T170 / T190</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Tipe Dimensi</span>
-                      <span class="font-semibold">T170 cm / T190 cm</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Material</span>
-                      <span class="font-semibold">Pipa Galvanis SNI 1¼"</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
+                <div class="p-6 sm:p-8 space-y-4" id="dialogContent">
+                    <!-- Content will be rendered dynamically -->
                 </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" onclick="openSpecDialog('mf170')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('mf170')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
+                <div class="p-6 bg-surface-container-low flex justify-end gap-3">
+                    <button class="h-10 px-5 rounded-full bg-surface-container-highest text-charcoal font-label-btn text-label-btn hover:bg-surface-dim cursor-pointer" onclick="closeSpecDialog()">Tutup</button>
+                    <a class="h-10 px-6 rounded-full bg-primary-container text-on-primary-fixed font-label-btn text-label-btn hover:bg-yellow-hover inline-flex items-center gap-2" href="#" id="dialogWaLink" rel="noopener noreferrer" target="_blank">
+                        <span>Booking via WhatsApp</span>
+                        <span class="material-symbols-outlined text-base">arrow_forward</span>
+                    </a>
+                </div>
             </div>
-
-            <!-- Cell 3: Jack Base T60 (Aksesoris Kaki) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Technical product photography of heavy duty scaffolding solid steel jack base screw jack with wide square base plate and threaded rod, isolated on neutral grey background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfbHNHN3u3gBtOk4dwbeJ9wuTAZPdYk5pDlTrJjTLrMzHlyfxvL3D3FzrzgfC3BzAjW46urgSalvLm_wVgRv5-4jeroIjhI7pqQD2QNes-2tFlG1KojbPysfhtSz8RyF_vWZ7IgUzmg2AxcS0bU3hZczTrTc0eDPbZep7Ux8HqR4ojDdQGIDkWw9Jmno03hV11CiVZSd2e6QILBpKiOnmf3RkhzVrpMYOt06XSq7nM">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
-                </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">AKSESORIS KAKI</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">JACK BASE T60</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Tinggi Efektif</span>
-                      <span class="font-semibold">60 cm (Solid / Hollow)</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Fungsi</span>
-                      <span class="font-semibold">Perata Kontur Tanah / Level</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('jb60')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('jb60')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Cell 4: Catwalk Plat Besi (Platform) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="platform">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Perforated steel catwalk plank scaffolding platform board with safety side hooks and anti-slip surface texture photographed on neutral studio light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVA2ieRVsEKGwTjxx8wzyJeUdaG57OFtrD63PMnr6McFSfv2cBBw2J9A_g9w9DC9dU3_RwjCPCVxP-pmrhdR0hRMxd3MQQoT5i1RUDtNk6wGC_HHgkOR-dt1HOEPTdQqQtGNHRYRfzi4zc3JQKF5mq0m0VLVybZuekOqwkhR08-j8YCC9EJjSaD6KcVGsnDi9FOXCwOwlOvgrDvo3DIasOtT32QZ9yUNTq5ffhQX9_">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
-                </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">PLATFORM LANTAI KERJA</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">CATWALK PLAT BESI</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Konstruksi</span>
-                      <span class="font-semibold">Plat Baja Berlubang Anti-Slip</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Sistem Kait</span>
-                      <span class="font-semibold">Double Lock Hook Otomatis</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('catwalk')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('catwalk')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Cell 5: Roda Nylon 6 Inch (Mobilisasi) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Heavy-duty 6 inch industrial black nylon castor wheel for mobile scaffolding with galvanized metal bracket and red safety dual foot brake lever isolated on crisp neutral studio surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWj4DIUaD8bYTn3-NGJwvMvbe-XYejIIjmGsWCQrPmriQEqIkcCehi2nS4Gl5z8EXbmEcvjkPLbFZWNk0GUpz9PFwV9hlkwFCD-E2pfcRnUK0fib1SA3jgLSqvq9ANH3p5RaO2NXouJkwiaiZ2b1tqVOZW3aM-y39L43StIE9cKCm9rZCEAgAocjjsmNIdTJAxZfXw9yo5KyAphUCbT3sW9bNHiQ5ZrvRoZ-nYXB9n">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
-                </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">AKSESORIS MOBILISASI</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">RODA NYLON 6 INCH</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Diameter</span>
-                      <span class="font-semibold">6 Inci Heavy-Duty Poly/Nylon</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Fitur Keamanan</span>
-                      <span class="font-semibold">Brake Lock Ganda (Rem Pijak)</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('wheel')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('wheel')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Cell 6: Ladder Frame T90 (Frame Tambahan) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="frame">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Galvanized steel ladder frame 90 cm scaffolding extension component clean product studio photo on paper gray backdrop, solid engineering welds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVUjw3NVXpgs8RNlMHXSVG32Kv31mrSPJqQErhA4Ql1x-mWbn2Ax-903sVAIzqQEXkJyA264urkZK34sVRkvm0jDB2r6sCMFf6KvuOV2emB-VvEqR9Di7fXDU1Aphw94Jh709Y0Z8h3nhCdGweLnoYlWsiG0yTqDH-4CTRK8nmFyMlJ2VP7QjwlPEPrpwur9A8YcO3-qIr1mGNt18s6tHoAO9zgNPqn9hRGbPPhr7S">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
-                </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">FRAME TAMBAHAN</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">LADDER FRAME T90</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Tinggi Efektif</span>
-                      <span class="font-semibold">90 cm (Akses Naik / Turun)</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Standar K3</span>
-                      <span class="font-semibold">Anak Tangga Rapat Anti-Slip</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('ladder')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('ladder')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Cell 7: U-Head T60 (Aksesoris Atas) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Adjustable scaffolding U head jack 60 cm screw support with heavy steel U-channel cradle for timber support beam concrete formwork, industrial studio photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9HKctz8uJ7_kkVKQYSUPFWEc8F33tEf3veDG_OYvbpEef2-hB9truJKnty94lU6nChipwKGZhdiKFB48IezQQC0QCPrlSJQDRojkOdxkoEmEa_q16pRwFlqyTvi9eU4nl6IpgZr5fIqbmizQoy-M_IAe7FyG58TfRQvM8yKZ_X0GaBumHqe5LjnDV-wVkhhRX84bI7Drt1GG9TDLbRMetkaozZRJCTejXZsohui7h">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
-                </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">AKSESORIS ATAS</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">U-HEAD T60</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Tinggi Efektif</span>
-                      <span class="font-semibold">60 cm Adjustable Ulir</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Aplikasi</span>
-                      <span class="font-semibold">Penahan Balok Gelagar Dak Cor</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('uhead')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('uhead')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Cell 8: Pipe Support TS-90 (Penyangga Tunggal / Prop) -->
-            <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
-              <div>
-                <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                  <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Heavy duty adjustable telescopic steel acrow prop pipe support TS-90 for structural beam shoring with safety pin pin locking collar, isolated on light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS7K_peZYSYxHQCF78PIbjKW5Hd2apajtmcBsJlfI0CvAzaP6pV6_wPm5Wqd_4Nj7UtYVBoH-3Aq2SibEwjqrRsnpKutkNq4qV1-cFLD8ep9-qjAtVxG4DBo6jKyYBZ3xy7wEd7YrXpGjkaLtTBl_3D7jCRDSCevB-leL1_eWY5uLoALlau-F2L8MRnl-PUU20bgxhazJvT-lfqDFf5cYTaKBTjJ82ZGXYhh1gUfCW">
-                  <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    <span>READY STOCK</span>
-                  </div>
-                </div>
-                <div class="p-6 space-y-4">
-                  <div>
-                    <span class="font-body-xs text-body-xs uppercase tracking-widest text-text-muted">PENYANGGA TUNGGAL / PROP</span>
-                    <h3 class="font-headline-sm text-headline-sm text-charcoal tracking-wide uppercase">PIPE SUPPORT TS-90</h3>
-                  </div>
-                  <div class="space-y-2 text-body-sm font-body-sm text-charcoal">
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Tipe Teleskopik</span>
-                      <span class="font-semibold">TS-90 Adjustable (Hingga 3.8m)</span>
-                    </div>
-                    <div class="flex justify-between py-1 px-2">
-                      <span class="text-text-muted">Kapasitas Beban</span>
-                      <span class="font-semibold">Cor Beton &amp; Balok Struktur</span>
-                    </div>
-                    <div class="flex justify-between py-1 bg-surface-container-low px-2 rounded-sm">
-                      <span class="text-text-muted">Skema Sewa</span>
-                      <span class="font-semibold">Harian · Mingguan · Bulanan</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('pipesupport')">
-                  <span>Lihat Detail Teknis</span>
-                </button>
-                <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('pipesupport')">
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Cell 9: CTA Calculation Cell -->
-            <div class="bg-charcoal text-surface-container-lowest p-8 rounded-sm flex flex-col justify-between shadow-xl relative overflow-hidden">
-              <div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
-              <div class="space-y-4 relative z-10">
-                <div class="w-12 h-12 rounded-sm bg-primary-container flex items-center justify-center text-on-primary-fixed">
-                  <span class="material-symbols-outlined text-2xl">request_quote</span>
-                </div>
-                <h3 class="font-headline-md text-headline-md text-surface-container-lowest tracking-wide uppercase leading-tight">
-                  BUTUH ESTIMASI KUBIKASI &amp; SPH RESMI?
-                </h3>
-                <p class="font-body-sm text-body-sm text-surface-container-high leading-relaxed">
-                  Kirimkan gambar elevasi kerja atau rincian dimensi proyek Anda. Tim logistik teknis kami menyusun rincian Surat Penawaran Harga (SPH) resmi lengkap dengan jadwal mobilisasi armada ke site Buton Raya.
-                </p>
-              </div>
-              <div class="pt-6 relative z-10">
-                <a class="w-full inline-flex items-center justify-between h-12 px-6 rounded-full bg-primary-container text-on-primary-fixed hover:bg-yellow-hover font-label-btn text-label-btn transition-all duration-150 shadow-md" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20butuh%20estimasi%20hitung%20set%20scaffolding%20dan%20SPH%20resmi">
-                  <span>KONSULTASI HITUNG SET GRATIS</span>
-                  <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- PRODUCT DETAIL MODAL UI PREVIEW SECTION -->
-      <section class="w-full bg-surface-container-low py-20 lg:py-24">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
-            <span class="font-label-eyebrow text-body-xs font-semibold uppercase tracking-widest text-primary">SPESIFIKASI TEKNIS &amp; INSPEKSI FISIK</span>
-            <h2 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight">
-              DETAIL UNIT MAIN FRAME SNI
-            </h2>
-            <p class="font-body-base text-body-base text-text-muted">
-              Standar toleransi ketebalan pipa, penguncian kancing snap-pin presisi, dan rekomendasi K3 untuk kestabilan struktur di lapangan.
-            </p>
-          </div>
-
-          <!-- High-Fidelity Dialog/Modal Container -->
-          <div class="max-w-4xl mx-auto bg-surface-container-lowest rounded-sm shadow-2xl overflow-hidden">
-            <!-- Top Window Bar -->
-            <div class="h-12 bg-charcoal px-6 flex items-center justify-between">
-              <div class="flex items-center gap-3">
-                <span class="w-3 h-3 rounded-full bg-status-error"></span>
-                <span class="w-3 h-3 rounded-full bg-primary-container"></span>
-                <span class="w-3 h-3 rounded-full bg-status-ok"></span>
-                <span class="font-label-btn text-body-xs text-surface-container-highest tracking-widest uppercase ml-2">LEMBAR SPESIFIKASI: SKU-RAB-MF170</span>
-              </div>
-              <span class="text-surface-container-highest font-mono text-body-xs">STANDAR K3 / SNI</span>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-0">
-              <!-- Left Column Image Panel -->
-              <div class="lg:col-span-5 bg-panel p-8 flex flex-col justify-between items-center relative min-h-[360px]">
-                <div class="w-full flex justify-between items-center">
-                  <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-full shadow-sm">
-                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                    READY STOCK GUDANG
-                  </span>
-                  <span class="font-mono text-body-xs text-text-muted">ID: MF-170-SNI</span>
-                </div>
-                <div class="my-6 w-full max-h-72 flex items-center justify-center">
-                  <img class="max-h-64 object-contain" data-alt="Detailed studio technical photograph of industrial main frame scaffolding component standing vertical showing reinforced corner joints and galvanized finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJEK9MOcGhue_3U5XvsXO_2XEkdJmW_NEfRFuXC-kbZWZpf4qBj8_QHwmPZRN6duFgrPlLk11FW1UGEFebi-P6rVUOAS7HhR4j1mHK8LC44Dtz8CgNeyg1q7IeVIcaLTiec_vaNdyZNntdz3xQ2x2DrYwBZ5z_47T0gdxqQMxeuvaR44JcxVQrsJy-N0j0wGTNfelZ-iSnmqkxXo8Ybz_LWld6a5tDtHytHRjAGYUl">
-                </div>
-                <div class="w-full bg-surface-container-lowest/80 backdrop-blur-sm p-3 rounded-sm text-center">
-                  <p class="font-mono text-body-xs text-charcoal font-semibold">DIMENSI TERPASANG: 170 cm × 121.9 cm × 182.9 cm</p>
-                </div>
-              </div>
-
-              <!-- Right Column Specification Data -->
-              <div class="lg:col-span-7 p-8 lg:p-10 flex flex-col justify-between space-y-6">
-                <div>
-                  <div class="flex items-center justify-between mb-1">
-                    <span class="font-label-eyebrow text-body-xs uppercase tracking-widest text-primary font-bold">ITEM UTAMA PERANCAH</span>
-                    <span class="text-body-xs font-semibold text-status-ok bg-surface-container px-2.5 py-0.5 rounded-sm">Lolos Uji Beban</span>
-                  </div>
-                  <h3 class="font-headline-md text-headline-md text-charcoal uppercase tracking-wide leading-tight mb-4">
-                    SCAFFOLDING T170 / T190
-                  </h3>
-
-                  <!-- 4-Row Specs Table with soft backgrounds -->
-                  <div class="space-y-1.5 text-body-sm font-body-sm">
-                    <div class="flex items-center justify-between p-2.5 bg-surface-container-low rounded-sm">
-                      <span class="text-text-muted">Diameter Pipa Utama</span>
-                      <span class="font-semibold text-charcoal">1¼ Inch Galvanis Hot-Dip</span>
-                    </div>
-                    <div class="flex items-center justify-between p-2.5 bg-surface-container-lowest rounded-sm">
-                      <span class="text-text-muted">Toleransi Ketebalan Dinding</span>
-                      <span class="font-semibold text-charcoal">1.8 mm – 2.0 mm (SNI Mutu Baja)</span>
-                    </div>
-                    <div class="flex items-center justify-between p-2.5 bg-surface-container-low rounded-sm">
-                      <span class="text-text-muted">Maksimal Beban Aman</span>
-                      <span class="font-semibold text-charcoal">1.800 kg / Tower Terangkai</span>
-                    </div>
-                    <div class="flex items-center justify-between p-2.5 bg-surface-container-lowest rounded-sm">
-                      <span class="text-text-muted">Kelengkapan 1 Set</span>
-                      <span class="font-semibold text-charcoal">2 Mainframe + 2 Cross Brace + 4 Joint Pin</span>
-                    </div>
-                  </div>
-
-                  <p class="font-body-sm text-body-sm text-text-muted mt-4 leading-relaxed">
-                    Main Frame Regina Al Barakah diproduksi dengan presisi sambungan kancing snap-pin yang memudahkan pemasangan mandor di lapangan tanpa risiko goyang, longgar, atau deformasi saat menahan beban cor beton basah.
-                  </p>
-
-                  <!-- K3 Recommendations -->
-                  <div class="mt-4 pt-4 flex flex-wrap gap-2">
-                    <span class="px-2.5 py-1 bg-surface-container-low text-charcoal text-body-xs font-semibold rounded-sm">✓ Wajib Base Plate</span>
-                    <span class="px-2.5 py-1 bg-surface-container-low text-charcoal text-body-xs font-semibold rounded-sm">✓ Ikatan Tie-Back &gt; 4m</span>
-                    <span class="px-2.5 py-1 bg-surface-container-low text-charcoal text-body-xs font-semibold rounded-sm">✓ Inspeksi Rutin Penguncian</span>
-                  </div>
-                </div>
-
-                <div class="space-y-2 pt-2">
-                  <a class="w-full inline-flex items-center justify-center gap-3 h-12 px-6 rounded-full bg-primary-container text-on-primary-fixed hover:bg-yellow-hover font-label-btn text-label-btn transition-all shadow-md" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20sewa%20Mainframe%20Scaffolding%20T170/T190" rel="noopener noreferrer" target="_blank">
-                    <span class="material-symbols-outlined text-xl">chat</span>
-                    <span>Pesan via WhatsApp (Admin 1)</span>
-                  </a>
-                  <p class="text-center font-body-xs text-body-xs text-text-muted">Respon cepat estimasi biaya dan ketersediaan &lt; 15 menit</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CLOSING ACTION BAND -->
-      <section class="w-full bg-surface-container-lowest py-20 lg:py-24">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-          <span class="font-label-eyebrow text-body-xs font-semibold uppercase tracking-widest text-primary">SIAP KIRIM BAU-BAU &amp; KEPULAUAN BUTON</span>
-          <h2 class="font-headline-lg text-headline-lg text-charcoal uppercase tracking-tight leading-none">
-            SIAP SEWA SCAFFOLDING UNTUK PROYEK ANDA?
-          </h2>
-          <p class="font-lead text-lead text-text-muted max-w-2xl mx-auto leading-relaxed">
-            Konsultasikan rencana struktur scaffolding, perhitungan jumlah set, dan jadwal mobilisasi armada ke lokasi proyek Anda hari ini.
-          </p>
-          <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a class="w-full sm:w-auto inline-flex items-center justify-center h-12 px-8 rounded-full bg-primary-container text-on-primary-fixed hover:bg-yellow-hover font-label-btn text-label-btn transition-all shadow-[0_12px_32px_rgba(243,194,67,0.3)]" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding">
-              Konsultasi Sewa (Admin 1)
-            </a>
-            <a class="w-full sm:w-auto inline-flex items-center justify-center h-12 px-8 rounded-full bg-charcoal text-surface-container-lowest hover:bg-black font-label-btn text-label-btn transition-all" href="#katalog">
-              Lihat Panduan Spesifikasi
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- DYNAMIC SPECIFICATION DETAIL DIALOG MODAL -->
-      <dialog class="p-0 rounded-sm bg-transparent backdrop:bg-black/60 max-w-2xl w-full mx-auto my-auto shadow-2xl" id="technicalSpecDialog">
-        <div class="bg-surface-container-lowest rounded-sm overflow-hidden flex flex-col">
-          <div class="h-12 bg-charcoal px-6 flex items-center justify-between text-surface-container-lowest">
-            <span class="font-headline-sm text-headline-sm uppercase tracking-wider" id="dialogTitle">SPESIFIKASI PRODUK</span>
-            <button class="w-8 h-8 flex items-center justify-center text-surface-container-lowest hover:text-primary-container text-2xl font-bold cursor-pointer" onclick="closeSpecDialog()">×</button>
-          </div>
-          <div class="p-6 sm:p-8 space-y-4" id="dialogContent">
-            <!-- Content will be rendered dynamically -->
-          </div>
-          <div class="p-6 bg-surface-container-low flex justify-end gap-3">
-            <button class="h-10 px-5 rounded-full bg-surface-container-highest text-charcoal font-label-btn text-label-btn hover:bg-surface-dim cursor-pointer" onclick="closeSpecDialog()">Tutup</button>
-            <a class="h-10 px-6 rounded-full bg-primary-container text-on-primary-fixed font-label-btn text-label-btn hover:bg-yellow-hover inline-flex items-center gap-2" href="#" id="dialogWaLink" rel="noopener noreferrer" target="_blank">
-              <span>Booking via WhatsApp</span>
-              <span class="material-symbols-outlined text-base">arrow_forward</span>
-            </a>
-          </div>
-        </div>
-      </dialog>
+        </dialog>
 
     </div>
-  </main>
+</main>
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>
