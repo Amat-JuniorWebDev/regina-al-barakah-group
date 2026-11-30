@@ -26,3 +26,179 @@
 .site-footer .container {
     max-width: var(--container);
 }
+
+/* =========================================================
+   MICRO-ANIMATIONS HALAMAN PRODUK (ADAPTASI ANIMATION LIBRARY)
+   ========================================================= */
+
+/* 1. KEYFRAMES */
+@keyframes product-pulse-ok {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(46, 158, 91, 0.65);
+    }
+    70% {
+        box-shadow: 0 0 0 7px rgba(46, 158, 91, 0);
+    }
+}
+
+@keyframes product-stack-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes product-swap-in {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes product-bounce-right {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(4px);
+    }
+}
+
+@keyframes product-bounce-down {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(4px);
+    }
+}
+
+@keyframes product-check-pop {
+    0% {
+        opacity: 0;
+        transform: scale(0.75);
+    }
+    65% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes product-dialog-in {
+    from {
+        opacity: 0;
+        transform: translateY(16px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* 2. HERO ENTRANCE (Stack halus saat halaman dibuka) */
+main section:first-of-type h1 {
+    animation: product-stack-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+main section:first-of-type .lg\:col-span-5 > div:nth-child(1) {
+    animation: product-stack-in 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) 0.12s both;
+}
+
+main section:first-of-type .lg\:col-span-5 > div:nth-child(2) {
+    animation: product-stack-in 0.65s cubic-bezier(0.2, 0.7, 0.2, 1) 0.24s both;
+}
+
+/* 3. PULSE (Titik hijau status Ready Stock, kecuali dot window bar w-3) */
+main span.bg-status-ok.rounded-full:not(.w-3) {
+    animation: product-pulse-ok 2.2s infinite;
+}
+
+/* 4. STACK ON SCROLL (Diaktifkan aman lewat product.js) */
+.js-prod-stack {
+    opacity: 0;
+}
+
+.js-prod-stack.is-visible {
+    animation: product-stack-in 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) var(--stack-delay, 0ms) both;
+}
+
+/* 5. SWAP (Transisi kartu saat tombol filter kategori diklik) */
+.catalog-card.is-swapping {
+    opacity: 1;
+    animation: product-swap-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* 6. TRACK / PROGRESS LINE (Garis progres kuning mengalir di bawah kartu produk) */
+.catalog-card {
+    position: relative;
+}
+
+.catalog-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--c-yellow);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.catalog-card:hover::after {
+    transform: scaleX(1);
+}
+
+/* 7. BOUNCE (Pantulan ringan ikon panah saat hover) */
+main section:first-of-type a[href="#katalog"]:hover .material-symbols-outlined {
+    animation: product-bounce-down 0.45s ease-in-out;
+}
+
+.catalog-card:hover button .material-symbols-outlined,
+#katalog a:hover .material-symbols-outlined {
+    animation: product-bounce-right 0.45s ease-in-out;
+}
+
+/* 8. CHECK (Pop halus untuk ikon lolos uji & badge K3) */
+.js-prod-check.is-checked {
+    animation: product-check-pop 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) var(--check-delay, 0ms) both;
+}
+
+/* 9. MODAL SPEC DIALOG (Stack pop-in saat dibuka) */
+dialog#technicalSpecDialog[open] {
+    animation: product-dialog-in 0.28s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+/* 10. AKSESIBILITAS (Matikan animasi jika user mengaktifkan Reduce Motion) */
+@media (prefers-reduced-motion: reduce) {
+    main section:first-of-type h1,
+    main section:first-of-type .lg\:col-span-5 > div,
+    main span.bg-status-ok.rounded-full:not(.w-3),
+    .js-prod-stack.is-visible,
+    .catalog-card.is-swapping,
+    .js-prod-check.is-checked,
+    dialog#technicalSpecDialog[open] {
+        animation: none !important;
+    }
+
+    .js-prod-stack {
+        opacity: 1 !important;
+    }
+
+    .catalog-card::after {
+        transition: none !important;
+    }
+}
