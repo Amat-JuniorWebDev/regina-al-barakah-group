@@ -489,7 +489,7 @@ require_once __DIR__ . '/../includes/header.php';
                                 <span class="font-mono text-body-xs text-text-muted">ID: MF-170-SNI</span>
                             </div>
                             <div class="my-6 w-full max-h-72 flex items-center justify-center">
-                                <img class="max-h-64 object-contain" data-alt="Detailed studio technical photograph of industrial main frame scaffolding component standing vertical showing reinforced corner joints and galvanized finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJEK9MOcGhue_3U5XvsXO_2XEkdJmW_NEfRFuXC-kbZWZpf4qBj8_QHwmPZRN6duFgrPlLk11FW1UGEFebi-P6rVUOAS7HhR4j1mHK8LC44Dtz8CgNeyg1q7IeVIcaLTiec_vaNdyZNntdz3xQ2x2DrYwBZ5z_47T0gdxqQMxeuvaR44JcxVQrsJy-N0j0wGTNfelZ-iSnmqkxXo8Ybz_LWld6a5tDtHytHRjAGYUl">
+                                <img class="max-h-64 object-contain" data-alt="Detailed studio technical photograph of industrial main frame scaffolding component standing vertical showing reinforced corner joints and galvanized finish" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/mf17.jpg">
                             </div>
                             <div class="w-full bg-surface-container-lowest/80 backdrop-blur-sm p-3 rounded-sm text-center">
                                 <p class="font-mono text-body-xs text-charcoal font-semibold">DIMENSI TERPASANG: 170 cm × 121.9 cm × 182.9 cm</p>
