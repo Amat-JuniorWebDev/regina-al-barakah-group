@@ -76,7 +76,7 @@ $globalCssVer  = file_exists($globalCssFile) ? filemtime($globalCssFile) : $depl
 <nav class="nav-center-pill" aria-label="Navigasi Utama" style="display: inline-flex; align-items: center; padding: 0.25rem 0.4rem;">
   <ul class="nav-links" style="display: flex; align-items: center; list-style: none; gap: 0.25rem; margin: 0; padding: 0;">
     <li><a href="index.php"<?= $currentPage === 'index.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Beranda</span></a></li>
-    <li><a href="product.php"<?= $currentPage === 'product.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Produk &amp; Komponen</span></a></li>
+    <li><a href="product.php"<?= in_array($currentPage, ['product.php', 'product-detail.php'], true) ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Produk &amp; Komponen</span></a></li>
     <li><a href="about.php"<?= $currentPage === 'about.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Tentang Kami</span></a></li>
     <li><a href="contact.php"<?= $currentPage === 'contact.php' ? ' class="active" aria-current="page"' : '' ?> style="display: inline-flex; align-items: center; justify-content: center; line-height: 1; padding: 0.6rem 1.15rem; height: 100%; position: relative;"><span style="display: inline-block; transform: translateY(-0.5px);">Kontak</span></a></li>
   </ul>
@@ -112,7 +112,7 @@ $globalCssVer  = file_exists($globalCssFile) ? filemtime($globalCssFile) : $depl
 
 <nav class="mobile-drawer__nav" aria-label="Navigasi Mobile">
   <a href="index.php"<?= $currentPage === 'index.php' ? ' class="active" aria-current="page"' : '' ?>>Beranda</a>
-  <a href="product.php"<?= $currentPage === 'product.php' ? ' class="active" aria-current="page"' : '' ?>>Produk &amp; Komponen</a>
+ <a href="product.php"<?= in_array($currentPage, ['product.php', 'product-detail.php'], true) ? ' class="active" aria-current="page"' : '' ?>>Produk &amp; Komponen</a>
   <a href="about.php"<?= $currentPage === 'about.php' ? ' class="active" aria-current="page"' : '' ?>>Tentang Kami</a>
   <a href="contact.php"<?= $currentPage === 'contact.php' ? ' class="active" aria-current="page"' : '' ?>>Kontak</a>
 </nav>
