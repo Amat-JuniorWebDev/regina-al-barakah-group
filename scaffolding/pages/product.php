@@ -225,7 +225,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="platform">
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Perforated steel catwalk plank scaffolding platform board with safety side hooks and anti-slip surface texture photographed on neutral studio light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVA2ieRVsEKGwTjxx8wzyJeUdaG57OFtrD63PMnr6McFSfv2cBBw2J9A_g9w9DC9dU3_RwjCPCVxP-pmrhdR0hRMxd3MQQoT5i1RUDtNk6wGC_HHgkOR-dt1HOEPTdQqQtGNHRYRfzi4zc3JQKF5mq0m0VLVybZuekOqwkhR08-j8YCC9EJjSaD6KcVGsnDi9FOXCwOwlOvgrDvo3DIasOtT32QZ9yUNTq5ffhQX9_">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Perforated steel catwalk plank scaffolding platform board with safety side hooks and anti-slip surface texture photographed on neutral studio light background" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/catwalk.jpg">
                                 <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
                                     <span class="w-2 h-2 rounded-full bg-status-ok"></span>
                                     <span>READY STOCK</span>
