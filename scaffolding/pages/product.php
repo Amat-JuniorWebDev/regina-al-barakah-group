@@ -171,12 +171,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" onclick="openSpecDialog('mf170')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('mf170')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
@@ -212,12 +212,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('jb60')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('jb60')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
@@ -253,12 +253,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('catwalk')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('catwalk')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
@@ -294,12 +294,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('wheel')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('wheel')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
@@ -335,12 +335,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('ladder')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('ladder')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
@@ -376,12 +376,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('uhead')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('uhead')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
@@ -417,12 +417,12 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <button class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer" onclick="openSpecDialog('pipesupport')">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
                                 <span>Lihat Detail Teknis</span>
-                            </button>
-                            <button class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" onclick="openSpecDialog('pipesupport')">
+                            </a>
+                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
-                            </button>
+                            </a>
                         </div>
                     </div>
 
