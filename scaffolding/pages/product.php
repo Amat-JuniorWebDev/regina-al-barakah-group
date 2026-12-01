@@ -307,7 +307,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="frame">
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Galvanized steel ladder frame 90 cm scaffolding extension component clean product studio photo on paper gray backdrop, solid engineering welds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVUjw3NVXpgs8RNlMHXSVG32Kv31mrSPJqQErhA4Ql1x-mWbn2Ax-903sVAIzqQEXkJyA264urkZK34sVRkvm0jDB2r6sCMFf6KvuOV2emB-VvEqR9Di7fXDU1Aphw94Jh709Y0Z8h3nhCdGweLnoYlWsiG0yTqDH-4CTRK8nmFyMlJ2VP7QjwlPEPrpwur9A8YcO3-qIr1mGNt18s6tHoAO9zgNPqn9hRGbPPhr7S">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Galvanized steel ladder frame 90 cm scaffolding extension component clean product studio photo on paper gray backdrop, solid engineering welds" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/lf90.jpg">
                                 <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
                                     <span class="w-2 h-2 rounded-full bg-status-ok"></span>
                                     <span>READY STOCK</span>
