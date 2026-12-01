@@ -348,7 +348,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <div class="catalog-card group bg-surface-container-lowest rounded-sm shadow-md hover:shadow-xl transition-all duration-200 flex flex-col justify-between overflow-hidden" data-category="support">
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
-                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Adjustable scaffolding U head jack 60 cm screw support with heavy steel U-channel cradle for timber support beam concrete formwork, industrial studio photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9HKctz8uJ7_kkVKQYSUPFWEc8F33tEf3veDG_OYvbpEef2-hB9truJKnty94lU6nChipwKGZhdiKFB48IezQQC0QCPrlSJQDRojkOdxkoEmEa_q16pRwFlqyTvi9eU4nl6IpgZr5fIqbmizQoy-M_IAe7FyG58TfRQvM8yKZ_X0GaBumHqe5LjnDV-wVkhhRX84bI7Drt1GG9TDLbRMetkaozZRJCTejXZsohui7h">
+                                <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Adjustable scaffolding U head jack 60 cm screw support with heavy steel U-channel cradle for timber support beam concrete formwork, industrial studio photo" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/uh60.jpg">
                                 <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
                                     <span class="w-2 h-2 rounded-full bg-status-ok"></span>
                                     <span>READY STOCK</span>
