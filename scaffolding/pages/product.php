@@ -14,7 +14,7 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- COMPACT INDUSTRIAL HERO -->
         <section class="relative w-full bg-[#E5EDF4] text-charcoal -mt-16 pt-28 lg:pt-32 pb-16 overflow-hidden flex flex-col justify-between border-b border-white/10">
             <div class="absolute inset-0 z-0 opacity-40">
-                <img alt="Yard Scaffolding Regina Al Barakah" class="w-full h-full object-cover object-bottom filter saturate-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD28_KXj5hknjduGhAkG2JMnaseL1sdVjjxONcDrwnPFmxD9pnbwdQtrLX9Wh8arVAY2AsgacNCVZrwapTQjBqKBzOBMKl1XNZY_BqYZdyMM030NliFpP5klJLkSulPMux_-9aKqOm3A9ip0ciQnghGO_gpZhMt1gaQpcZRQOb8ATBgKROsTwHfGqOIPf6ROxclIFbRudiYoiDEIeJSFSJGDxTPxH0uR3-1ncBSaCGA">
+                <img alt="Yard Scaffolding Regina Al Barakah" class="w-full h-full object-cover object-bottom filter saturate-110" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/general/hero-section.jpg">
             </div>
             <div class="absolute inset-0 z-[1] bg-gradient-to-b from-[#F5F8FC]/95 via-[#F5F8FC]/60 to-charcoal/90"></div>
             <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 pb-6">
