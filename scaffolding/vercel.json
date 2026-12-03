@@ -14,6 +14,8 @@
     { "src": "/contact", "dest": "/pages/contact.php" },
     { "src": "/contact.php", "dest": "/pages/contact.php" },
     { "src": "/product", "dest": "/pages/product.php" },
-    { "src": "/product.php", "dest": "/pages/product.php" }
+    { "src": "/product.php", "dest": "/pages/product.php" },
+    { "src": "/product-detail", "dest": "/pages/product-detail.php" },
+    { "src": "/product-detail.php", "dest": "/pages/product-detail.php" }
   ]
 }
