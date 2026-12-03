@@ -112,7 +112,7 @@ $globalCssVer  = file_exists($globalCssFile) ? filemtime($globalCssFile) : $depl
 
 <nav class="mobile-drawer__nav" aria-label="Navigasi Mobile">
   <a href="index.php"<?= $currentPage === 'index.php' ? ' class="active" aria-current="page"' : '' ?>>Beranda</a>
- <a href="product.php"<?= in_array($currentPage, ['product.php', 'product-detail.php'], true) ? ' class="active" aria-current="page"' : '' ?>>Produk &amp; Komponen</a>
+  <a href="product.php"<?= in_array($currentPage, ['product.php', 'product-detail.php'], true) ? ' class="active" aria-current="page"' : '' ?>>Produk &amp; Komponen</a>
   <a href="about.php"<?= $currentPage === 'about.php' ? ' class="active" aria-current="page"' : '' ?>>Tentang Kami</a>
   <a href="contact.php"<?= $currentPage === 'contact.php' ? ' class="active" aria-current="page"' : '' ?>>Kontak</a>
 </nav>
