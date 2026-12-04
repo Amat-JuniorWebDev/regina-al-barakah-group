@@ -11,88 +11,183 @@ require_once __DIR__ . '/../includes/header.php';
 <main class="w-full pt-16 bg-surface min-h-screen">
     <div class="flex flex-col w-full">
 
-        <!-- COMPACT INDUSTRIAL HERO -->
-        <section class="relative w-full bg-[#E5EDF4] text-charcoal -mt-16 pt-28 lg:pt-32 pb-16 overflow-hidden flex flex-col justify-between border-b border-white/10">
+    <!-- COMPACT INDUSTRIAL HERO -->
+        <section class="relative w-full bg-[#E5EDF4] text-charcoal -mt-16 pt-7 sm:pt-10 lg:pt-32 pb-10 lg:pb-14 overflow-hidden flex flex-col justify-between border-b border-charcoal/10">
             <div class="absolute inset-0 z-0 opacity-40">
                 <img alt="Yard Scaffolding Regina Al Barakah" class="w-full h-full object-cover object-bottom filter saturate-110" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/general/hero-section.jpg">
             </div>
-            <div class="absolute inset-0 z-[1] bg-gradient-to-b from-[#F5F8FC]/95 via-[#F5F8FC]/60 to-charcoal/90"></div>
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 pb-4 flex flex-col gap-10">
-                <!-- Header Teks & Tombol Aksi -->
-                <div class="max-w-3xl flex flex-col items-start gap-4">
-                    <div class="inline-flex items-center gap-2 bg-charcoal text-surface-container-lowest px-3.5 py-1.5 rounded-full shadow-sm">
-                        <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                        <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-widest text-primary-container">STOK READY GUDANG BAU-BAU</span>
+            <div class="absolute inset-0 z-[1] bg-gradient-to-b from-[#F5F8FC]/95 via-[#F5F8FC]/65 to-charcoal/90"></div>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-0 lg:pt-6 pb-0 lg:pb-2 flex flex-col gap-6 lg:gap-8">
+                <!-- Header Teks -->
+                <div class="max-w-3xl flex flex-col items-start gap-3.5">
+                    <div class="inline-flex items-center gap-2 bg-[#17151A] text-surface-container-lowest px-3.5 py-1.5 rounded-md border border-white/10 shadow-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-status-ok"></span>
+                        <span class="font-body-xs text-[0.68rem] font-bold uppercase tracking-[0.14em] text-primary-container">STOK READY GUDANG BAU-BAU</span>
                     </div>
-                    <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight" style="font-size: clamp(2.75rem, 5.5vw, 4.5rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
-                    <p class="font-body-base text-body-base text-charcoal/90 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
-                    <div class="flex flex-wrap items-center gap-3 pt-1">
-                        <a class="inline-flex items-center gap-2 h-11 px-6 rounded-md bg-primary-container hover:bg-yellow-hover text-on-primary-fixed font-label-btn text-body-xs uppercase tracking-wider shadow-md transition-all" href="#katalog">
-                            <span>Lihat Katalog</span>
-                            <span class="material-symbols-outlined text-base">arrow_downward</span>
-                        </a>
-                        <div class="flex flex-wrap gap-2">
-                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=mf170">Main Frame</a>
-                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=jb60">Jack Base</a>
-                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=catwalk">Catwalk Plat</a>
-                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=wheel">Roda Caster</a>
-                        </div>
-                    </div>
+                    <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-[0.98]" style="font-size: clamp(2.5rem, 5.2vw, 4.35rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
+                    <p class="font-body-base text-[0.94rem] sm:text-body-base text-charcoal/85 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
                 </div>
 
-                <!-- 3-Card Asymmetric Bento Strip -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3.5 items-stretch">
-                    <!-- Kartu 1: Jangkar Gelap -->
-                    <a class="lg:col-span-3 bg-[#17151A] text-white rounded-xl p-5 border border-white/10 hover:border-primary-container/60 shadow-xl flex flex-col justify-between min-h-[146px] transition-all hover:-translate-y-0.5" href="#katalog">
-                        <div>
-                            <div class="font-headline-lg text-white leading-none tracking-wide" style="font-size: 2.6rem;">7 UNIT</div>
-                            <div class="font-body-xs text-[#D1D0D4] font-medium mt-1">Komponen Perancah Lengkap</div>
-                        </div>
-                        <div class="flex items-start gap-2 mt-4 font-body-xs text-[0.72rem] text-[#9A989E] leading-snug">
-                            <span class="w-1.5 h-1.5 rounded-full bg-primary-container shrink-0 mt-1.5"></span>
-                            <span>Sewa harian, mingguan &amp; bulanan tanpa minimum</span>
-                        </div>
-                    </a>
-
-                    <!-- Kartu 2: Putih Standar Mutu -->
-                    <a class="lg:col-span-4 bg-white text-charcoal rounded-xl p-5 border border-charcoal/10 hover:border-charcoal/25 shadow-xl flex flex-col justify-between min-h-[146px] transition-all hover:-translate-y-0.5" href="#katalog">
-                        <div class="flex items-start justify-between gap-3">
-                            <div class="font-body-base text-[0.95rem] font-semibold leading-snug text-charcoal">
-                                Bekerja sesuai<br>standar keselamatan:
-                            </div>
-                            <span class="w-8 h-8 rounded-full bg-[#FEF7E0] text-[#B8820E] inline-flex items-center justify-center shrink-0">
-                                <span class="material-symbols-outlined text-lg">workspace_premium</span>
+                <!-- Action Bar & 3-Card Bento Wrapper (Sejajar Penuh Desktop & Mobile) -->
+                <div class="flex flex-col gap-3.5">
+                    <!-- Baris Tombol Utama + Quick-Jump Dock -->
+                    <div class="flex flex-col lg:flex-row lg:items-stretch lg:justify-between gap-2.5 lg:gap-3.5">
+                        <!-- Tombol Split-Cap (Seragam dengan Beranda) -->
+                        <a class="group inline-flex items-center justify-between gap-4 w-full lg:w-auto h-[46px] lg:h-[44px] pl-5 pr-1.5 bg-primary-container hover:bg-yellow-hover text-[#17151A] rounded-[7px] border border-[#17151A]/15 shadow-[0_10px_24px_rgba(23,21,26,0.16)] transition-all hover:-translate-y-0.5 shrink-0" href="#katalog">
+                            <span class="font-body-xs text-[0.8125rem] font-bold uppercase tracking-[0.06em] leading-none">Lihat Katalog</span>
+                            <span class="w-[34px] h-[34px] rounded-[5px] bg-[#17151A] text-primary-container inline-flex items-center justify-center shrink-0">
+                                <svg class="transition-transform duration-200 group-hover:translate-y-0.5" fill="none" height="14" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" viewBox="0 0 24 24" width="14" aria-hidden="true">
+                                    <path d="M12 5v14M6 13l6 6 6-6"></path>
+                                </svg>
                             </span>
-                        </div>
-                        <div class="flex flex-wrap items-center gap-1.5 mt-5 font-body-xs text-body-xs font-semibold text-[#3A3840]">
-                            <span>SNI</span>
-                            <span class="text-primary-container font-bold">•</span>
-                            <span>Galvanis</span>
-                            <span class="text-primary-container font-bold">•</span>
-                            <span>Lolos Uji K3</span>
-                            <span class="text-primary-container font-bold">•</span>
-                            <span>Anti Karat</span>
-                        </div>
-                    </a>
+                        </a>
 
-                    <!-- Kartu 3: Putih Alur & Visual Produk -->
-                    <a class="md:col-span-2 lg:col-span-5 bg-white text-charcoal rounded-xl p-5 border border-charcoal/10 hover:border-charcoal/25 shadow-xl flex flex-col justify-between min-h-[146px] overflow-hidden transition-all hover:-translate-y-0.5" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20katalog%20dan%20pengiriman%20scaffolding." rel="noopener noreferrer" target="_blank">
-                        <div class="flex items-center gap-2 font-body-xs text-body-xs font-semibold text-[#5C5A63]">
-                            <span class="text-[#B8820E] font-bold whitespace-nowrap">Pilih Unit</span>
-                            <span class="flex-1 h-px bg-[#E2E0E6]"></span>
-                            <span class="whitespace-nowrap">Hitung Set</span>
-                            <span class="flex-1 h-px bg-[#E2E0E6]"></span>
-                            <span class="text-[#A09EA6] whitespace-nowrap">Kirim 1–2 Jam</span>
-                        </div>
-                        <div class="flex items-end justify-between gap-3 mt-3">
-                            <p class="font-body-sm text-[0.84rem] font-medium text-[#3A3840] leading-snug max-w-[62%]">
-                                Pengiriman armada mandiri ke lokasi proyek Bau-Bau, Buton &amp; Muna.
-                            </p>
-                            <img alt="Main Frame Scaffolding SNI" class="w-24 h-[74px] object-contain mix-blend-multiply shrink-0 -mb-1 -mr-1" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/mf17.jpg">
-                        </div>
-                    </a>
+                        <!-- Dock 4 Pintasan Komponen (Grid 2x2 di Mobile, 1 Baris Rapi di Desktop) -->
+                        <nav aria-label="Pintasan Komponen Utama" class="grid grid-cols-2 lg:flex lg:items-center gap-px bg-[#17151A]/12 border border-[#17151A]/12 rounded-[7px] overflow-hidden shadow-[0_10px_24px_rgba(10,10,10,0.08)]">
+                            <a class="group bg-white/95 hover:bg-[#17151A] text-[#17151A] hover:text-white px-3.5 lg:px-4 h-[42px] lg:h-[44px] inline-flex items-center justify-between lg:justify-center gap-2 transition-colors" href="product-detail.php?item=mf170">
+                                <span class="font-body-xs text-[0.78rem] font-semibold whitespace-nowrap">Main Frame</span>
+                                <span class="font-mono text-[0.65rem] font-semibold text-[#8C8A94] group-hover:text-primary-container">01</span>
+                            </a>
+                            <a class="group bg-white/95 hover:bg-[#17151A] text-[#17151A] hover:text-white px-3.5 lg:px-4 h-[42px] lg:h-[44px] inline-flex items-center justify-between lg:justify-center gap-2 transition-colors" href="product-detail.php?item=jb60">
+                                <span class="font-body-xs text-[0.78rem] font-semibold whitespace-nowrap">Jack Base</span>
+                                <span class="font-mono text-[0.65rem] font-semibold text-[#8C8A94] group-hover:text-primary-container">02</span>
+                            </a>
+                            <a class="group bg-white/95 hover:bg-[#17151A] text-[#17151A] hover:text-white px-3.5 lg:px-4 h-[42px] lg:h-[44px] inline-flex items-center justify-between lg:justify-center gap-2 transition-colors" href="product-detail.php?item=catwalk">
+                                <span class="font-body-xs text-[0.78rem] font-semibold whitespace-nowrap">Catwalk Plat</span>
+                                <span class="font-mono text-[0.65rem] font-semibold text-[#8C8A94] group-hover:text-primary-container">03</span>
+                            </a>
+                            <a class="group bg-white/95 hover:bg-[#17151A] text-[#17151A] hover:text-white px-3.5 lg:px-4 h-[42px] lg:h-[44px] inline-flex items-center justify-between lg:justify-center gap-2 transition-colors" href="product-detail.php?item=wheel">
+                                <span class="font-body-xs text-[0.78rem] font-semibold whitespace-nowrap">Roda Caster</span>
+                                <span class="font-mono text-[0.65rem] font-semibold text-[#8C8A94] group-hover:text-primary-container">04</span>
+                            </a>
+                        </nav>
+                    </div>
+
+                    <!-- 3-Card Asymmetric Bento Strip (Ikon Arsitektural Seragam dengan Beranda) -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3 lg:gap-3.5 items-stretch">
+                        <!-- Kartu 1: Jangkar Gelap -->
+                        <a class="group lg:col-span-3 bg-[#17151A] text-white rounded-[10px] p-4 sm:p-5 border border-white/10 hover:border-primary-container/55 shadow-[0_14px_32px_rgba(10,10,10,0.24)] flex flex-col justify-between min-h-[138px] lg:min-h-[148px] transition-all hover:-translate-y-0.5" href="#katalog">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <div class="font-headline-lg text-white leading-[0.92] tracking-wide" style="font-size: 2.6rem;">7 UNIT</div>
+                                    <div class="font-body-xs text-[0.8125rem] text-[#D1D0D4] font-medium mt-1">Komponen Perancah Lengkap</div>
+                                </div>
+                                <span class="w-9 h-9 rounded-[7px] bg-white/[0.05] border border-white/12 group-hover:border-primary-container/50 group-hover:bg-primary-container/10 text-primary-container inline-flex items-center justify-center shrink-0 transition-colors" aria-hidden="true">
+                                    <svg fill="none" height="18" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.6" viewBox="0 0 24 24" width="18">
+                                        <path d="M5 4v16M19 4v16M5 7h14M5 17h14M5 7l14 10M19 7L5 17"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="flex items-center gap-2 mt-4 font-body-xs text-[0.72rem] text-[#A09EA6] leading-snug">
+                                <svg class="text-primary-container shrink-0" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="13" aria-hidden="true">
+                                    <rect height="16" rx="1.5" width="18" x="3" y="5"></rect>
+                                    <path d="M8 3v4M16 3v4M3 10h18"></path>
+                                </svg>
+                                <span>Sewa harian, mingguan &amp; bulanan tanpa minimum</span>
+                            </div>
+                        </a>
+
+                        <!-- Kartu 2: Putih Standar Keselamatan -->
+                        <a class="group lg:col-span-4 bg-white text-[#17151A] rounded-[10px] p-4 sm:p-5 border border-[#17151A]/10 hover:border-[#17151A]/25 shadow-[0_14px_32px_rgba(10,10,10,0.14)] flex flex-col justify-between min-h-[138px] lg:min-h-[148px] transition-all hover:-translate-y-0.5" href="#katalog">
+                            <div class="flex items-start justify-between gap-3">
+                                <div class="font-body-base text-[0.94rem] font-semibold leading-snug text-[#17151A]">
+                                    Bekerja sesuai<br>standar keselamatan:
+                                </div>
+                                <span class="w-9 h-9 rounded-[7px] bg-[#F5F5F7] border border-[#17151A]/12 group-hover:border-[#17151A]/25 group-hover:bg-[#EFEFF2] text-[#17151A] inline-flex items-center justify-center shrink-0 transition-colors" aria-hidden="true">
+                                    <svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="18">
+                                        <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                        <path d="M9.2 12.2l2 2 3.8-4" stroke="#B8820E" stroke-width="1.8"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-1.5 mt-4 font-body-xs text-[0.75rem] font-semibold text-[#3A3840]">
+                                <span>SNI</span>
+                                <span class="text-primary-container font-bold">•</span>
+                                <span>Galvanis</span>
+                                <span class="text-primary-container font-bold">•</span>
+                                <span>Lolos Uji K3</span>
+                                <span class="text-primary-container font-bold">•</span>
+                                <span>Anti Karat</span>
+                            </div>
+                        </a>
+
+                        <!-- Kartu 3: Putih Alur & Visual Produk -->
+                        <a class="group md:col-span-2 lg:col-span-5 bg-white text-[#17151A] rounded-[10px] p-4 sm:p-5 border border-[#17151A]/10 hover:border-[#17151A]/25 shadow-[0_14px_32px_rgba(10,10,10,0.14)] flex flex-col justify-between min-h-[138px] lg:min-h-[148px] overflow-hidden transition-all hover:-translate-y-0.5" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20katalog%20dan%20pengiriman%20scaffolding." rel="noopener noreferrer" target="_blank">
+                            <div class="flex items-center gap-1.5 sm:gap-2 font-body-xs text-[0.6875rem] sm:text-[0.75rem] font-semibold text-[#4A4852]">
+                                <span class="inline-flex items-center gap-1 text-[#B8820E] font-bold whitespace-nowrap">
+                                    <svg class="shrink-0" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="13" aria-hidden="true">
+                                        <rect height="7" rx="1" width="7" x="3" y="3"></rect>
+                                        <rect height="7" rx="1" width="7" x="14" y="3"></rect>
+                                        <rect height="7" rx="1" width="7" x="3" y="14"></rect>
+                                        <rect height="7" rx="1" width="7" x="14" y="14"></rect>
+                                    </svg>
+                                    <span>Pilih Unit</span>
+                                </span>
+                                <span class="flex-1 h-px bg-[#E2E0E6] min-w-[8px]"></span>
+                                <span class="inline-flex items-center gap-1 whitespace-nowrap">
+                                    <svg class="shrink-0 opacity-80" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="13" aria-hidden="true">
+                                        <rect height="16" rx="1" width="16" x="4" y="4"></rect>
+                                        <path d="M4 10h16M10 10v10"></path>
+                                    </svg>
+                                    <span>Hitung Set</span>
+                                </span>
+                                <span class="flex-1 h-px bg-[#E2E0E6] min-w-[8px]"></span>
+                                <span class="inline-flex items-center gap-1 text-[#8C8A94] whitespace-nowrap">
+                                    <svg class="shrink-0 opacity-80" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="14" aria-hidden="true">
+                                        <path d="M3 6h11v10H3V6Zm11 4h4l3 3v3h-7v-6Z"></path>
+                                        <circle cx="7.5" cy="17.5" r="1.75"></circle>
+                                        <circle cx="17.5" cy="17.5" r="1.75"></circle>
+                                    </svg>
+                                    <span>Kirim 1–2 Jam</span>
+                                </span>
+                            </div>
+                            <div class="flex items-center sm:items-end justify-between gap-3 mt-3">
+                                <p class="font-body-sm text-[0.82rem] sm:text-[0.84rem] font-medium text-[#3A3840] leading-snug max-w-[66%] sm:max-w-[62%]">
+                                    Pengiriman armada mandiri ke lokasi proyek Bau-Bau, Buton &amp; Muna.
+                                </p>
+                                <img alt="Main Frame Scaffolding SNI" class="w-[78px] h-[62px] sm:w-24 sm:h-[74px] object-contain mix-blend-multiply shrink-0 sm:-mb-1 sm:-mr-1" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/mf17.jpg">
+                            </div>
+                        </a>
+                    </div>
                 </div>
             </div>
+        </section>
+
+        <!-- INDUSTRIAL SPEC DIVIDER BAND -->
+        <div class="w-full bg-[#111014] border-t-2 border-primary-container/80 border-b border-white/10 relative z-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+                <div class="grid grid-cols-2 lg:flex lg:items-center lg:justify-between gap-x-4 gap-y-2.5 text-[0.6875rem] sm:text-xs font-body-xs">
+                    <!-- Kiri: Status K3 & Sertifikasi -->
+                    <div class="col-span-2 sm:col-span-1 lg:col-span-auto flex flex-wrap items-center gap-x-4 gap-y-2 lg:gap-x-5">
+                        <div class="inline-flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-status-ok shrink-0"></span>
+                            <span class="font-semibold uppercase tracking-[0.11em] text-white whitespace-nowrap">Unit Tersedia &amp; Uji K3</span>
+                        </div>
+                        <span class="hidden sm:inline-block w-px h-3.5 bg-white/15" aria-hidden="true"></span>
+                        <div class="inline-flex items-center gap-1.5 text-[#A8A6B0]">
+                            <svg class="text-primary-container shrink-0" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="14" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                <path d="M9.2 12.2l2 2 3.8-4"></path>
+                            </svg>
+                            <span class="font-medium uppercase tracking-[0.1em] whitespace-nowrap">Katalog Resmi Perancah SNI</span>
+                        </div>
+                    </div>
+
+                    <!-- Kanan: Area Layanan Logistik -->
+                    <div class="col-span-2 sm:col-span-1 lg:col-span-auto pt-2.5 sm:pt-0 border-t border-white/10 sm:border-t-0 flex items-center justify-between lg:justify-end gap-3">
+                        <span class="inline-flex items-center gap-1.5 text-[#8C8A94] uppercase tracking-[0.12em] font-medium whitespace-nowrap">
+                            <svg class="text-primary-container/80 shrink-0" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="13" aria-hidden="true">
+                                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"></path>
+                                <circle cx="12" cy="11" r="2"></circle>
+                            </svg>
+                            <span class="hidden xl:inline">Logistik Sultra</span>
+                            <span class="xl:hidden">Area Kirim</span>
+                        </span>
+                        <span class="text-primary-container font-semibold uppercase tracking-[0.12em] whitespace-nowrap">Bau-Bau · Buton · Muna</span>
+                    </div>
+                </div>
+            </div>
+        </div>
         </section>
 
         <div class="w-full bg-[#0A0A0A] border-t border-b border-white/10 shadow-lg relative z-20">
