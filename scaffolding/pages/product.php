@@ -191,7 +191,7 @@ require_once __DIR__ . '/../includes/header.php';
         </section>
 
         <!-- 7-ITEM COMPONENT CATALOG SECTION -->
-        <section class="w-full bg-surface-container-lowest py-20 lg:py-28 scroll-mt-20" id="katalog">
+        <section class="w-full bg-surface-container-lowest pt-5 pb-16 lg:pt-7 lg:pb-24 scroll-mt-20" id="katalog">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
                 <!-- Sticky Filter Bar -->
