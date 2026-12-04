@@ -154,26 +154,37 @@ require_once __DIR__ . '/../includes/header.php';
         </section>
 
         <!-- INDUSTRIAL SPEC DIVIDER BAND -->
-        <div class="w-full bg-[#0A0A0A] border-t border-b border-white/10 shadow-lg relative z-20">
-            <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container to-transparent opacity-80"></div>
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4 text-surface-container-highest font-mono text-body-xs">
-                <div class="flex items-center gap-3 sm:gap-6 flex-wrap">
-                    <div class="flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
-                        <span class="font-label-btn text-body-xs text-white uppercase tracking-wider font-semibold">UNIT TERSEDIA &amp; LOLOS UJI K3</span>
+        <div class="w-full bg-[#111014] border-t-2 border-primary-container/80 border-b border-white/10 relative z-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+                <div class="grid grid-cols-2 lg:flex lg:items-center lg:justify-between gap-x-4 gap-y-2.5 text-[0.6875rem] sm:text-xs font-body-xs">
+                    <!-- Kiri: Status K3 & Sertifikasi -->
+                    <div class="col-span-2 sm:col-span-1 lg:col-span-auto flex flex-wrap items-center gap-x-4 gap-y-2 lg:gap-x-5">
+                        <div class="inline-flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-status-ok shrink-0"></span>
+                            <span class="font-semibold uppercase tracking-[0.11em] text-white whitespace-nowrap">Unit Tersedia &amp; Uji K3</span>
+                        </div>
+                        <span class="hidden sm:inline-block w-px h-3.5 bg-white/15" aria-hidden="true"></span>
+                        <div class="inline-flex items-center gap-1.5 text-[#A8A6B0]">
+                            <svg class="text-primary-container shrink-0" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="14" aria-hidden="true">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                <path d="M9.2 12.2l2 2 3.8-4"></path>
+                            </svg>
+                            <span class="font-medium uppercase tracking-[0.1em] whitespace-nowrap">Katalog Resmi Perancah SNI</span>
+                        </div>
                     </div>
-                    <span class="text-white/20 hidden sm:inline">|</span>
-                    <div class="flex items-center gap-2 text-text-muted">
-                        <span class="material-symbols-outlined text-sm text-primary-container">verified</span>
-                        <span class="tracking-wide">KATALOG RESMI PERANCAH SNI</span>
+
+                    <!-- Kanan: Area Layanan Logistik -->
+                    <div class="col-span-2 sm:col-span-1 lg:col-span-auto pt-2.5 sm:pt-0 border-t border-white/10 sm:border-t-0 flex items-center justify-between lg:justify-end gap-3">
+                        <span class="inline-flex items-center gap-1.5 text-[#8C8A94] uppercase tracking-[0.12em] font-medium whitespace-nowrap">
+                            <svg class="text-primary-container/80 shrink-0" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="13" aria-hidden="true">
+                                <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"></path>
+                                <circle cx="12" cy="11" r="2"></circle>
+                            </svg>
+                            <span class="hidden xl:inline">Logistik Sultra</span>
+                            <span class="xl:hidden">Area Kirim</span>
+                        </span>
+                        <span class="text-primary-container font-semibold uppercase tracking-[0.12em] whitespace-nowrap">Bau-Bau · Buton · Muna</span>
                     </div>
-                </div>
-                <div class="flex items-center gap-4 text-[0.7rem] uppercase tracking-widest text-[#888888]">
-                    <span class="hidden md:inline-flex items-center gap-1.5">
-                        <span class="w-1.5 h-1.5 rounded-full bg-primary-container/60"></span>
-                        SULTRA REGIONAL LOGISTICS
-                    </span>
-                    <span class="text-primary-container font-semibold">BAU-BAU • BUTON • MUNA</span>
                 </div>
             </div>
         </div>
