@@ -93,6 +93,9 @@ require_once __DIR__ . '/../includes/header.php';
                     </a>
                 </div>
             </div>
+        </section>
+
+        <div class="w-full bg-[#0A0A0A] border-t border-b border-white/10 shadow-lg relative z-20">
                         <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight drop-shadow-sm" style="font-size: clamp(2.75rem, 5.5vw, 4.5rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
                         <p class="font-body-base text-body-base text-charcoal/90 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
                         <div class="flex flex-wrap items-center gap-3 pt-2">
