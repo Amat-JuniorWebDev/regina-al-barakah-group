@@ -1628,3 +1628,293 @@
     padding-right: 0;
   }
 }
+
+/* =========================================================
+   HERO 3-CARD ASYMMETRIC BENTO STRIP (ANTI-AI SLOP)
+   ========================================================= */
+.hero-bento-wrap {
+  position: relative;
+  z-index: 15;
+  margin-top: 0;
+  padding-bottom: 2.25rem;
+}
+
+.hero-bento-cta {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.9rem;
+}
+
+.hero-cta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background-color: var(--c-yellow);
+  color: #17151A;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.7rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(23, 21, 26, 0.16);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.hero-cta-pill:hover {
+  background-color: var(--c-yellow-hover);
+  transform: translateY(-1px);
+}
+
+.hero-cta-pill__arrow {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.hero-cta-meta {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1B191E;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 0.42rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid rgba(27, 25, 30, 0.1);
+}
+
+.hero-bento-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.25fr 1.85fr;
+  gap: 0.85rem;
+  align-items: stretch;
+}
+
+.hero-bento-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 148px;
+  padding: 1.2rem 1.3rem;
+  border-radius: 10px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-bento-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Kartu 1: Dark Anchor */
+.hero-bento-card--dark {
+  background-color: #17151A;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 14px 32px rgba(10, 10, 10, 0.24);
+}
+
+.hero-bento-card--dark:hover {
+  border-color: rgba(243, 194, 67, 0.55);
+}
+
+.hero-bento-metric {
+  font-family: var(--font-display);
+  font-size: 2.65rem;
+  line-height: 0.92;
+  letter-spacing: 0.02em;
+  color: #FFFFFF;
+}
+
+.hero-bento-sub {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #D1D0D4;
+  margin-top: 0.3rem;
+}
+
+.hero-bento-foot {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: #9A989E;
+  margin-top: 1rem;
+}
+
+.hero-bento-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--c-yellow);
+  flex-shrink: 0;
+  margin-top: 0.35rem;
+}
+
+/* Kartu 2 & 3: Solid Crisp White */
+.hero-bento-card--light,
+.hero-bento-card--wide {
+  background-color: #FFFFFF;
+  color: #17151A;
+  border: 1px solid rgba(23, 21, 26, 0.09);
+  box-shadow: 0 14px 32px rgba(10, 10, 10, 0.14);
+}
+
+.hero-bento-card--light:hover,
+.hero-bento-card--wide:hover {
+  border-color: rgba(23, 21, 26, 0.24);
+  box-shadow: 0 18px 36px rgba(10, 10, 10, 0.18);
+}
+
+.hero-bento-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.hero-bento-title {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #17151A;
+}
+
+.hero-bento-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background-color: #FEF7E0;
+  color: #B8820E;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hero-bento-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.25rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #3A3840;
+}
+
+.hero-bento-tags i {
+  font-style: normal;
+  color: var(--c-yellow);
+  font-weight: 700;
+}
+
+/* Kartu 3: Stepper & Product Visual */
+.hero-bento-stepper {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #5C5A63;
+}
+
+.hero-bento-stepper .is-active {
+  color: #B8820E;
+  font-weight: 700;
+}
+
+.hero-bento-stepper .is-muted {
+  color: #A09EA6;
+}
+
+.hero-bento-line {
+  flex: 1;
+  height: 1px;
+  background-color: #E2E0E6;
+  min-width: 16px;
+}
+
+.hero-bento-wide-body {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.hero-bento-desc {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #3A3840;
+  margin: 0;
+  max-width: 60%;
+}
+
+.hero-bento-thumb {
+  width: 96px;
+  height: 76px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  flex-shrink: 0;
+  margin-bottom: -0.35rem;
+  margin-right: -0.25rem;
+}
+
+/* Tablet (<= 1023px) */
+@media (max-width: 1023px) {
+  .hero-bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-bento-card--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile (<= 767px) */
+@media (max-width: 767px) {
+  .hero-bento-wrap {
+    padding-bottom: 1.5rem;
+  }
+
+  .hero-bento-cta {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .hero-bento-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .hero-bento-card {
+    min-height: auto;
+    padding: 1.05rem 1.15rem;
+  }
+
+  .hero-bento-wide-body {
+    align-items: center;
+  }
+
+  .hero-bento-desc {
+    max-width: 66%;
+  }
+
+  .hero-bento-thumb {
+    width: 76px;
+    height: 62px;
+    margin: 0;
+  }
+}

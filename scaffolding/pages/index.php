@@ -19,11 +19,66 @@ require_once __DIR__ . '/../includes/header.php';
     <!-- Scaffolding Cutout overlapping lower section -->
     
 
-    <!-- Lower Floating Content -->
-    <div class="container hero-bottom-grid" style="margin-top: 0px; padding-bottom: 2.5rem;">
-      <div class="hero-bottom-left" style="max-width: 440px; background: rgba(23, 21, 26, 0.88); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); padding: 1.75rem 1.75rem 1.6rem; border-radius: 4px; border-right: 1px solid rgba(255, 255, 255, 0.1); border-bottom: 1px solid rgba(255, 255, 255, 0.1); border-left: 1px solid rgba(255, 255, 255, 0.1); border-image: none; border-top: 3px solid var(--c-yellow); box-shadow: rgba(0, 0, 0, 0.35) 0px 16px 36px; display: flex; flex-direction: column; gap: 1rem;"><div style="display: inline-flex; align-items: center; gap: 0.5rem; width: fit-content; background: rgba(243, 194, 67, 0.12); border: 1px solid rgba(243, 194, 67, 0.3); border-radius: 9999px; padding: 0.25rem 0.75rem;"><span style="width: 6px; height: 6px; border-radius: 50%; background-color: #2E9E5B; display: inline-block; box-shadow: 0 0 6px #2E9E5B;"></span><span style="font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgb(243, 194, 67); font-family: var(--font-body);">READY STOCK GUDANG SULTRA</span></div><p style="color: rgb(237, 237, 237); font-size: 0.95rem; line-height: 1.55; margin: 0px; font-family: var(--font-body); font-weight: 400;">Penyedia pipa baja scaffolding <strong style="color: #FFFFFF; font-weight: 600;">standar SNI</strong> siap kirim cepat untuk kebutuhan proyek di <span style="color: rgb(243, 194, 67); font-weight: 500;">Kota Bau-Bau, Kab. Buton, Kab. Muna</span>, hingga seluruh wilayah Sulawesi Tenggara.</p><div style="display: flex; align-items: center; gap: 1rem; padding-top: 0.35rem;"><a href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding." target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="font-family: var(--font-body); font-weight: 700; font-size: 0.875rem; letter-spacing: 0.02em; padding: 0.7rem 1.5rem; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: rgba(243, 194, 67, 0.25) 0px 4px 14px;"><svg class="icon-inline" viewBox="0 0 24 24" style="width: 15px; height: 15px;"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 01-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.07-.11-.23-.18-.47-.3z"></path></svg>Konsultasi Sewa</a><div style="font-size: 0.75rem; color: rgb(156, 154, 158); line-height: 1.3;"><span style="color: rgb(226, 174, 35); font-weight: 600;">Respon Cepat</span><br>Dalam &lt;15 Menit</div></div></div>
+    <!-- Lower Asymmetric 3-Card Bento Strip -->
+    <div class="container hero-bento-wrap">
+      <div class="hero-bento-cta">
+        <a href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding." target="_blank" rel="noopener noreferrer" class="hero-cta-pill">
+          <span>Konsultasi Sewa</span>
+          <span class="hero-cta-pill__arrow" aria-hidden="true">→</span>
+        </a>
+        <span class="hero-cta-meta">Respon &lt; 15 menit · Gudang Bau-Bau</span>
+      </div>
 
-      <div class="hero-bottom-right"><div class="highlight-card" style="background: rgba(23, 21, 26, 0.9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-radius: 4px; border-width: 2px 1px 1px; border-style: solid; border-color: rgb(243, 194, 67) rgba(255, 255, 255, 0.12) rgba(255, 255, 255, 0.12); box-shadow: rgba(0, 0, 0, 0.38) 0px 14px 30px; padding: 0.9rem 1.15rem; display: flex; flex-direction: column; gap: 0.45rem;"><div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;"><div style="display: flex; align-items: center; gap: 0.5rem;"><span style="width: 6px; height: 6px; border-radius: 50%; background-color: #2E9E5B; box-shadow: 0 0 6px rgba(46, 158, 91, 0.8); display: inline-block;"></span><span style="font-size: 0.65rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(243, 194, 67); font-family: var(--font-body);">RUTE UTAMA</span></div><span style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(160, 160, 160); font-family: var(--font-body); background: rgba(255, 255, 255, 0.06); padding: 0.15rem 0.45rem; border-radius: 2px; border: 1px solid rgba(255, 255, 255, 0.08);">ARMADA MANDIRI</span></div><div style="font-family: var(--font-display); font-size: 1.25rem; color: rgb(255, 255, 255); letter-spacing: 0.04em; line-height: 1;">BAU-BAU <span style="color: rgb(243, 194, 67); font-size: 1.05rem;">➔</span> PASARWAJO</div><p style="font-size: 0.8rem; color: rgb(198, 198, 200); line-height: 1.35; margin: 0px; font-family: var(--font-body); font-weight: 400;">Pengiriman armada langsung ke lokasi proyek.</p><div style="border-top: 1px solid rgba(255, 255, 255, 0.09); padding-top: 0.45rem; margin-top: 0.1rem; display: flex; align-items: center; justify-content: space-between;"><span style="font-size: 0.68rem; color: rgb(154, 152, 158); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600;">Waktu Tempuh</span><span style="font-size: 0.72rem; font-weight: 700; color: rgb(243, 194, 67); font-family: var(--font-body); letter-spacing: 0.03em;">⚡ 1–2 JAM TIBA</span></div></div><div class="highlight-card" style="background: rgba(23, 21, 26, 0.9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-radius: 4px; border-width: 2px 1px 1px; border-style: solid; border-color: rgb(243, 194, 67) rgba(255, 255, 255, 0.12) rgba(255, 255, 255, 0.12); box-shadow: rgba(0, 0, 0, 0.38) 0px 14px 30px; padding: 0.9rem 1.15rem; display: flex; flex-direction: column; gap: 0.45rem;"><div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;"><div style="display: flex; align-items: center; gap: 0.5rem;"><span style="width: 6px; height: 6px; border-radius: 50%; background-color: #F3C243; box-shadow: 0 0 6px rgba(243, 194, 67, 0.8); display: inline-block;"></span><span style="font-size: 0.65rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgb(243, 194, 67); font-family: var(--font-body);">DISTRIBUSI PROYEK</span></div><span style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(160, 160, 160); font-family: var(--font-body); background: rgba(255, 255, 255, 0.06); padding: 0.15rem 0.45rem; border-radius: 2px; border: 1px solid rgba(255, 255, 255, 0.08);">STANDAR K3</span></div><div style="font-family: var(--font-display); font-size: 1.25rem; color: rgb(255, 255, 255); letter-spacing: 0.04em; line-height: 1;">KAWASAN PROYEK BUTON</div><p style="font-size: 0.8rem; color: rgb(198, 198, 200); line-height: 1.35; margin: 0px; font-family: var(--font-body); font-weight: 400;">Ready stock masif &amp; tim teknisi bersertifikat K3.</p><div style="border-top: 1px solid rgba(255, 255, 255, 0.09); padding-top: 0.45rem; margin-top: 0.1rem; display: flex; align-items: center; justify-content: space-between;"><span style="font-size: 0.68rem; color: rgb(154, 152, 158); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600;">Status Layanan</span><span style="font-size: 0.72rem; font-weight: 700; color: rgb(243, 194, 67); font-family: var(--font-body); letter-spacing: 0.03em;">READY + TEKNISI K3</span></div></div></div>
+      <div class="hero-bento-grid">
+        <!-- Kartu 1 (Kiri — Jangkar Gelap) -->
+        <a href="product.php#katalog" class="hero-bento-card hero-bento-card--dark">
+          <div class="hero-bento-top">
+            <div class="hero-bento-metric">500+</div>
+            <div class="hero-bento-sub">Set Ready Stock Gudang</div>
+          </div>
+          <div class="hero-bento-foot">
+            <span class="hero-bento-dot" aria-hidden="true"></span>
+            <span>Mitra proyek Bau-Bau, Buton &amp; Muna</span>
+          </div>
+        </a>
+
+        <!-- Kartu 2 (Tengah — Putih Standar Mutu) -->
+        <a href="product.php#katalog" class="hero-bento-card hero-bento-card--light">
+          <div class="hero-bento-head">
+            <div class="hero-bento-title">Bekerja sesuai<br>standar mutu:</div>
+            <span class="hero-bento-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="5"></circle>
+                <path d="M9.5 13 8 21l4-2 4 2-1.5-8"></path>
+              </svg>
+            </span>
+          </div>
+          <div class="hero-bento-tags">
+            <span>SNI</span>
+            <i>•</i>
+            <span>Galvanis</span>
+            <i>•</i>
+            <span>Uji K3</span>
+            <i>•</i>
+            <span>T170 / T190</span>
+          </div>
+        </a>
+
+        <!-- Kartu 3 (Kanan — Putih Alur & Visual Produk) -->
+        <a href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20cek%20jadwal%20pengiriman%20armada%20scaffolding." target="_blank" rel="noopener noreferrer" class="hero-bento-card hero-bento-card--wide">
+          <div class="hero-bento-stepper">
+            <span class="is-active">Konsultasi</span>
+            <span class="hero-bento-line"></span>
+            <span>Hitung Set</span>
+            <span class="hero-bento-line"></span>
+            <span class="is-muted">Kirim 1–2 Jam</span>
+          </div>
+          <div class="hero-bento-wide-body">
+            <p class="hero-bento-desc">Armada mandiri langsung dari yard ke lokasi proyek Anda.</p>
+            <img src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/mf17.jpg" alt="Unit Scaffolding SNI" class="hero-bento-thumb">
+          </div>
+        </a>
+      </div>
     </div>
 
     <!-- Bottom Solid Charcoal Strip -->
