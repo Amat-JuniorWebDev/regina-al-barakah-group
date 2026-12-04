@@ -17,13 +17,82 @@ require_once __DIR__ . '/../includes/header.php';
                 <img alt="Yard Scaffolding Regina Al Barakah" class="w-full h-full object-cover object-bottom filter saturate-110" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/general/hero-section.jpg">
             </div>
             <div class="absolute inset-0 z-[1] bg-gradient-to-b from-[#F5F8FC]/95 via-[#F5F8FC]/60 to-charcoal/90"></div>
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 pb-6">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    <div class="lg:col-span-7 flex flex-col items-start gap-4">
-                        <div class="inline-flex items-center gap-2 bg-charcoal/90 border border-primary-container/30 px-3.5 py-1.5 rounded-full shadow-md">
-                            <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
-                            <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-widest text-primary-container">• STOK READY GUDANG BAU-BAU</span>
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-6 pb-4 flex flex-col gap-10">
+                <!-- Header Teks & Tombol Aksi -->
+                <div class="max-w-3xl flex flex-col items-start gap-4">
+                    <div class="inline-flex items-center gap-2 bg-charcoal text-surface-container-lowest px-3.5 py-1.5 rounded-full shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                        <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-widest text-primary-container">STOK READY GUDANG BAU-BAU</span>
+                    </div>
+                    <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight" style="font-size: clamp(2.75rem, 5.5vw, 4.5rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
+                    <p class="font-body-base text-body-base text-charcoal/90 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <a class="inline-flex items-center gap-2 h-11 px-6 rounded-md bg-primary-container hover:bg-yellow-hover text-on-primary-fixed font-label-btn text-body-xs uppercase tracking-wider shadow-md transition-all" href="#katalog">
+                            <span>Lihat Katalog</span>
+                            <span class="material-symbols-outlined text-base">arrow_downward</span>
+                        </a>
+                        <div class="flex flex-wrap gap-2">
+                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=mf170">Main Frame</a>
+                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=jb60">Jack Base</a>
+                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=catwalk">Catwalk Plat</a>
+                            <a class="px-3 py-2 bg-surface-container-lowest/95 hover:bg-surface-container-lowest text-charcoal text-body-xs font-semibold rounded-md border border-charcoal/10 transition-colors shadow-sm" href="product-detail.php?item=wheel">Roda Caster</a>
                         </div>
+                    </div>
+                </div>
+
+                <!-- 3-Card Asymmetric Bento Strip (Konsisten dengan Beranda) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3.5 items-stretch">
+                    <!-- Kartu 1: Jangkar Gelap -->
+                    <a class="lg:col-span-3 bg-[#17151A] text-white rounded-xl p-5 border border-white/10 hover:border-primary-container/60 shadow-xl flex flex-col justify-between min-h-[146px] transition-all hover:-translate-y-0.5" href="#katalog">
+                        <div>
+                            <div class="font-headline-lg text-white leading-none tracking-wide" style="font-size: 2.6rem;">7 UNIT</div>
+                            <div class="font-body-xs text-[#D1D0D4] font-medium mt-1">Komponen Perancah Lengkap</div>
+                        </div>
+                        <div class="flex items-start gap-2 mt-4 font-body-xs text-[0.72rem] text-[#9A989E] leading-snug">
+                            <span class="w-1.5 h-1.5 rounded-full bg-primary-container shrink-0 mt-1.5"></span>
+                            <span>Sewa harian, mingguan &amp; bulanan tanpa minimum</span>
+                        </div>
+                    </a>
+
+                    <!-- Kartu 2: Putih Standar Mutu -->
+                    <a class="lg:col-span-4 bg-white text-charcoal rounded-xl p-5 border border-charcoal/10 hover:border-charcoal/25 shadow-xl flex flex-col justify-between min-h-[146px] transition-all hover:-translate-y-0.5" href="#katalog">
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="font-body-base text-[0.95rem] font-semibold leading-snug text-charcoal">
+                                Bekerja sesuai<br>standar keselamatan:
+                            </div>
+                            <span class="w-8 h-8 rounded-full bg-[#FEF7E0] text-[#B8820E] inline-flex items-center justify-center shrink-0">
+                                <span class="material-symbols-outlined text-lg">workspace_premium</span>
+                            </span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-1.5 mt-5 font-body-xs text-body-xs font-semibold text-[#3A3840]">
+                            <span>SNI</span>
+                            <span class="text-primary-container font-bold">•</span>
+                            <span>Galvanis</span>
+                            <span class="text-primary-container font-bold">•</span>
+                            <span>Lolos Uji K3</span>
+                            <span class="text-primary-container font-bold">•</span>
+                            <span>Anti Karat</span>
+                        </div>
+                    </a>
+
+                    <!-- Kartu 3: Putih Alur & Visual Produk -->
+                    <a class="md:col-span-2 lg:col-span-5 bg-white text-charcoal rounded-xl p-5 border border-charcoal/10 hover:border-charcoal/25 shadow-xl flex flex-col justify-between min-h-[146px] overflow-hidden transition-all hover:-translate-y-0.5" href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20katalog%20dan%20pengiriman%20scaffolding." rel="noopener noreferrer" target="_blank">
+                        <div class="flex items-center gap-2 font-body-xs text-body-xs font-semibold text-[#5C5A63]">
+                            <span class="text-[#B8820E] font-bold whitespace-nowrap">Pilih Unit</span>
+                            <span class="flex-1 h-px bg-[#E2E0E6]"></span>
+                            <span class="whitespace-nowrap">Hitung Set</span>
+                            <span class="flex-1 h-px bg-[#E2E0E6]"></span>
+                            <span class="text-[#A09EA6] whitespace-nowrap">Kirim 1–2 Jam</span>
+                        </div>
+                        <div class="flex items-end justify-between gap-3 mt-3">
+                            <p class="font-body-sm text-[0.84rem] font-medium text-[#3A3840] leading-snug max-w-[62%]">
+                                Pengiriman armada mandiri ke lokasi proyek Bau-Bau, Buton &amp; Muna.
+                            </p>
+                            <img alt="Main Frame Scaffolding SNI" class="w-24 h-[74px] object-contain mix-blend-multiply shrink-0 -mb-1 -mr-1" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/mf17.jpg">
+                        </div>
+                    </a>
+                </div>
+            </div>
                         <h1 class="font-headline-lg text-headline-lg text-charcoal tracking-wide uppercase leading-tight drop-shadow-sm" style="font-size: clamp(2.75rem, 5.5vw, 4.5rem);">KATALOG PRODUK &amp; STANDAR INDUSTRI</h1>
                         <p class="font-body-base text-body-base text-charcoal/90 leading-relaxed max-w-2xl font-medium">7 komponen utama perancah pipa baja galvanis standar SNI, siap kirim cepat untuk proyek di Kota Bau-Bau, Kab. Buton, Muna, dan seluruh Sulawesi Tenggara.</p>
                         <div class="flex flex-wrap items-center gap-3 pt-2">
