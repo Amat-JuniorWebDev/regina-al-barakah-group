@@ -190,30 +190,6 @@ require_once __DIR__ . '/../includes/header.php';
         </div>
         </section>
 
-        <div class="w-full bg-[#0A0A0A] border-t border-b border-white/10 shadow-lg relative z-20">
-            <div class="h-[2px] w-full bg-gradient-to-r from-transparent via-primary-container to-transparent opacity-80"></div>
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4 text-surface-container-highest font-mono text-body-xs">
-                <div class="flex items-center gap-3 sm:gap-6 flex-wrap">
-                    <div class="flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_8px_#2E9E5B]"></span>
-                        <span class="font-label-btn text-body-xs text-white uppercase tracking-wider font-semibold">UNIT TERSEDIA &amp; LOLOS UJI K3</span>
-                    </div>
-                    <span class="text-white/20 hidden sm:inline">|</span>
-                    <div class="flex items-center gap-2 text-text-muted">
-                        <span class="material-symbols-outlined text-sm text-primary-container">verified</span>
-                        <span class="tracking-wide">KATALOG RESMI PERANCAH SNI</span>
-                    </div>
-                </div>
-                <div class="flex items-center gap-4 text-[0.7rem] uppercase tracking-widest text-[#888888]">
-                    <span class="hidden md:inline-flex items-center gap-1.5">
-                        <span class="w-1.5 h-1.5 rounded-full bg-primary-container/60"></span>
-                        SULTRA REGIONAL LOGISTICS
-                    </span>
-                    <span class="text-primary-container font-semibold">BAU-BAU • BUTON • MUNA</span>
-                </div>
-            </div>
-        </div>
-
         <!-- 7-ITEM COMPONENT CATALOG SECTION -->
         <section class="w-full bg-surface-container-lowest py-20 lg:py-28 scroll-mt-20" id="katalog">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
