@@ -40,7 +40,7 @@ require_once __DIR__ . '/../includes/header.php';
                     </div>
                 </div>
 
-                <!-- 3-Card Asymmetric Bento Strip (Konsisten dengan Beranda) -->
+                <!-- 3-Card Asymmetric Bento Strip -->
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3.5 items-stretch">
                     <!-- Kartu 1: Jangkar Gelap -->
                     <a class="lg:col-span-3 bg-[#17151A] text-white rounded-xl p-5 border border-white/10 hover:border-primary-container/60 shadow-xl flex flex-col justify-between min-h-[146px] transition-all hover:-translate-y-0.5" href="#katalog">
