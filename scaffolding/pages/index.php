@@ -23,21 +23,53 @@ require_once __DIR__ . '/../includes/header.php';
     <div class="container hero-bento-wrap">
       <div class="hero-bento-cta">
         <a href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding." target="_blank" rel="noopener noreferrer" class="hero-cta-pill">
-          <span>Konsultasi Sewa</span>
-          <span class="hero-cta-pill__arrow" aria-hidden="true">→</span>
+          <span class="hero-cta-pill__label">Konsultasi Sewa</span>
+          <span class="hero-cta-pill__cap" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+              <path d="M7 17L17 7M9 7h8v8"></path>
+            </svg>
+          </span>
         </a>
-        <span class="hero-cta-meta">Respon &lt; 15 menit · Gudang Bau-Bau</span>
+
+        <div class="hero-cta-meta" aria-label="Informasi Layanan Gudang">
+          <span class="hero-cta-meta__item">
+            <span class="hero-cta-meta__live" aria-hidden="true"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+            <span>Respon <strong>&lt; 15 Menit</strong></span>
+          </span>
+          <span class="hero-cta-meta__sep" aria-hidden="true"></span>
+          <span class="hero-cta-meta__item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9.5L12 4l9 5.5V20H3V9.5Z"></path>
+              <path d="M9 20v-6h6v6"></path>
+            </svg>
+            <span>Gudang <strong>Bau-Bau</strong></span>
+          </span>
+        </div>
       </div>
 
       <div class="hero-bento-grid">
         <!-- Kartu 1 (Kiri — Jangkar Gelap) -->
         <a href="product.php#katalog" class="hero-bento-card hero-bento-card--dark">
-          <div class="hero-bento-top">
-            <div class="hero-bento-metric">500+</div>
-            <div class="hero-bento-sub">Set Ready Stock Gudang</div>
+          <div class="hero-bento-head">
+            <div class="hero-bento-top">
+              <div class="hero-bento-metric">500+</div>
+              <div class="hero-bento-sub">Set Ready Stock Gudang</div>
+            </div>
+            <span class="hero-bento-icon hero-bento-icon--dark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter">
+                <path d="M5 4v16M19 4v16M5 7h14M5 17h14M5 7l14 10M19 7L5 17"></path>
+              </svg>
+            </span>
           </div>
           <div class="hero-bento-foot">
-            <span class="hero-bento-dot" aria-hidden="true"></span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="hero-bento-foot-icon" aria-hidden="true">
+              <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"></path>
+              <circle cx="12" cy="11" r="2"></circle>
+            </svg>
             <span>Mitra proyek Bau-Bau, Buton &amp; Muna</span>
           </div>
         </a>
@@ -46,10 +78,10 @@ require_once __DIR__ . '/../includes/header.php';
         <a href="product.php#katalog" class="hero-bento-card hero-bento-card--light">
           <div class="hero-bento-head">
             <div class="hero-bento-title">Bekerja sesuai<br>standar mutu:</div>
-            <span class="hero-bento-badge" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="5"></circle>
-                <path d="M9.5 13 8 21l4-2 4 2-1.5-8"></path>
+            <span class="hero-bento-icon hero-bento-icon--light" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                <path d="M9.2 12.2l2 2 3.8-4" stroke="#B8820E" stroke-width="1.8"></path>
               </svg>
             </span>
           </div>
@@ -67,11 +99,29 @@ require_once __DIR__ . '/../includes/header.php';
         <!-- Kartu 3 (Kanan — Putih Alur & Visual Produk) -->
         <a href="https://wa.me/6281242207221?text=Halo%20Admin%20Regina%20Al%20Barakah,%20saya%20ingin%20cek%20jadwal%20pengiriman%20armada%20scaffolding." target="_blank" rel="noopener noreferrer" class="hero-bento-card hero-bento-card--wide">
           <div class="hero-bento-stepper">
-            <span class="is-active">Konsultasi</span>
+            <span class="hero-bento-step is-active">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 5h16v11H8l-4 4V5Z"></path>
+              </svg>
+              <span>Konsultasi</span>
+            </span>
             <span class="hero-bento-line"></span>
-            <span>Hitung Set</span>
+            <span class="hero-bento-step">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="1"></rect>
+                <path d="M4 10h16M10 10v10"></path>
+              </svg>
+              <span>Hitung Set</span>
+            </span>
             <span class="hero-bento-line"></span>
-            <span class="is-muted">Kirim 1–2 Jam</span>
+            <span class="hero-bento-step is-muted">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h11v10H3V6Zm11 4h4l3 3v3h-7v-6Z"></path>
+                <circle cx="7.5" cy="17.5" r="1.75"></circle>
+                <circle cx="17.5" cy="17.5" r="1.75"></circle>
+              </svg>
+              <span>Kirim 1–2 Jam</span>
+            </span>
           </div>
           <div class="hero-bento-wide-body">
             <p class="hero-bento-desc">Armada mandiri langsung dari yard ke lokasi proyek Anda.</p>
