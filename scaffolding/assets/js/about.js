@@ -1,41 +1,36 @@
-/* Konfigurasi Tailwind CSS Custom untuk Halaman About (Mobile & Desktop) */
-tailwind.config = {
-    theme: {
-        extend: {
-            colors: {
-                brand: {
-                    red: '#E53935',
-                    crimson: '#BE123C',
-                    dark: '#1E1E1E',
-                    card: '#2C2C2C',
-                    surface: '#1A1D20',
-                    accent: '#5084C4',
-                    muted: '#757575',
-                    border: '#E0E0E0'
+(function () {
+    const initAboutPage = () => {
+        const anchorLinks = document.querySelectorAll('main a[href^="#"]');
+        if (!anchorLinks.length) return;
+
+        anchorLinks.forEach((link) => {
+            link.addEventListener('click', (e) => {
+                const targetId = link.getAttribute('href');
+                if (!targetId || targetId === '#') return;
+
+                const targetEl = document.querySelector(targetId);
+                if (!targetEl) return;
+
+                e.preventDefault();
+                const navEl = document.querySelector('.site-nav-wrapper');
+                const offset = navEl ? navEl.offsetHeight + 16 : 80;
+                const targetTop = targetEl.getBoundingClientRect().top + window.scrollY - offset;
+
+                window.scrollTo({
+                    top: Math.max(0, targetTop),
+                    behavior: 'smooth',
+                });
+
+                if (history.replaceState) {
+                    history.replaceState(null, '', targetId);
                 }
-            },
-            fontFamily: {
-                sans: ['Inter', 'sans-serif'],
-                display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-                body: ['Inter', 'sans-serif']
-            },
-            borderRadius: {
-                '3xl': '1.5rem',
-                '4xl': '2rem',
-                '5xl': '2.5rem',
-            }
-        }
-    }
-};
-
-/* Logic Menu Mobile Hamburger */
-document.addEventListener("DOMContentLoaded", () => {
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-
-    if (mobileMenuBtn && mobileMenu) {
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+            });
         });
+    };
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAboutPage, { once: true });
+    } else {
+        initAboutPage();
     }
-});
+})();
