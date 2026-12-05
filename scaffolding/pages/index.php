@@ -183,9 +183,14 @@ require_once __DIR__ . '/../includes/header.php';
                 <span class="spec-val">Pipa Baja Galvanis</span>
               </div>
             </div>
+            <div class="spec-row">
+                <span class="spec-label">Skema Sewa</span>
+                <span class="spec-val">Harian · Mingguan · Bulanan</span>
+              </div>
+            </div>
             <div class="spec-card__footer">
-              <div class="schema-text">Skema Sewa: <span>Harian · Mingguan · Bulanan</span></div>
-              <a href="https://wa.me/6281242207221?text=Halo%20Admin,%20saya%20ingin%20sewa%20Scaffolding%20T170/T190" target="_blank" rel="noopener noreferrer" class="sq-btn" aria-label="Detail Scaffolding T170">
+              <a href="product-detail.php?item=mf170" class="spec-card__detail-link">Lihat Detail Teknis</a>
+              <a href="product-detail.php?item=mf170" class="sq-btn" aria-label="Lihat Detail Scaffolding T170 / T190">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
               </a>
             </div>
@@ -214,9 +219,14 @@ require_once __DIR__ . '/../includes/header.php';
                 <span class="spec-val">Anti-Slip + Pengait Ganda</span>
               </div>
             </div>
+            <div class="spec-row">
+                <span class="spec-label">Skema Sewa</span>
+                <span class="spec-val">Harian · Mingguan · Bulanan</span>
+              </div>
+            </div>
             <div class="spec-card__footer">
-              <div class="schema-text">Skema Sewa: <span>Harian · Mingguan · Bulanan</span></div>
-              <a href="https://wa.me/6281242207221?text=Halo%20Admin,%20saya%20ingin%20sewa%20Catwalk%20Plat%20Besi" target="_blank" rel="noopener noreferrer" class="sq-btn" aria-label="Detail Catwalk Plat Besi">
+              <a href="product-detail.php?item=catwalk" class="spec-card__detail-link">Lihat Detail Teknis</a>
+              <a href="product-detail.php?item=catwalk" class="sq-btn" aria-label="Lihat Detail Catwalk Plat Besi">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
               </a>
             </div>
@@ -245,9 +255,14 @@ require_once __DIR__ . '/../includes/header.php';
                 <span class="spec-val">Brake Lock Ganda</span>
               </div>
             </div>
+            <div class="spec-row">
+                <span class="spec-label">Skema Sewa</span>
+                <span class="spec-val">Harian · Mingguan · Bulanan</span>
+              </div>
+            </div>
             <div class="spec-card__footer">
-              <div class="schema-text">Skema Sewa: <span>Harian · Mingguan · Bulanan</span></div>
-              <a href="https://wa.me/6281242207221?text=Halo%20Admin,%20saya%20ingin%20sewa%20Roda%20Nylon%206%20Inch" target="_blank" rel="noopener noreferrer" class="sq-btn" aria-label="Detail Roda Nylon">
+              <a href="product-detail.php?item=wheel" class="spec-card__detail-link">Lihat Detail Teknis</a>
+              <a href="product-detail.php?item=wheel" class="sq-btn" aria-label="Lihat Detail Roda Caster">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
               </a>
             </div>

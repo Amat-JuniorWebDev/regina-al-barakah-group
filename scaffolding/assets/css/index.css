@@ -262,28 +262,38 @@
 }
 
 .stock-chip {
-  position: absolute;
-  top: 1rem;
-  left: 1rem;
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  background-color: var(--c-charcoal);
-  color: var(--c-white);
-  font-size: 0.6875rem;
-  font-weight: 600;
-  padding: 0.25rem 0.6rem;
-  border-radius: var(--r);
+  gap: 0.45rem;
+  background-color: rgba(255, 255, 255, 0.96);
+  color: #17151A;
+  border: 1px solid rgba(23, 21, 26, 0.12);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.38rem 0.72rem 0.38rem 0.6rem;
+  border-radius: 3px;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.14em;
+  line-height: 1;
+}
+
+.spec-card__panel .stock-chip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  border-top: 0;
+  border-left: 0;
+  border-radius: 0 0 4px 0;
 }
 
 .status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background-color: var(--c-ok);
-  display: inline-block;
+  width: 3px;
+  height: 10px;
+  border-radius: 0;
+  background-color: #2E9E5B;
+  flex-shrink: 0;
 }
 
 .spec-card__body {
@@ -333,6 +343,34 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.spec-card__detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--c-charcoal);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: color 0.15s ease;
+}
+
+.spec-card__detail-link:hover {
+  color: #B8820E;
+}
+
+@media (max-width: 767px) {
+  .spec-card__footer {
+    gap: 0.75rem;
+    padding-top: 0.75rem;
+  }
+
+  .spec-card__detail-link {
+    font-size: 0.78rem;
+  }
 }
 
 .schema-text {
@@ -1404,27 +1442,6 @@
 
 .spec-card__panel {
   cursor: zoom-in;
-}
-
-.spec-card__panel::after {
-  content: "LIHAT DETAIL ↗";
-  position: absolute;
-  right: 0.75rem;
-  bottom: 0.75rem;
-  background-color: rgba(27, 25, 30, 0.88);
-  color: var(--c-yellow);
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  padding: 0.3rem 0.6rem;
-  border-radius: var(--r);
-  pointer-events: none;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.spec-card__panel:hover::after {
-  background-color: var(--c-yellow);
-  color: var(--c-black);
 }
 
 /* Wadah Modal */
