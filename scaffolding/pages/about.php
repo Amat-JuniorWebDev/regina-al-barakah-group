@@ -186,97 +186,104 @@ require_once __DIR__ . '/../includes/header.php';
             </div>
         </div>
 
-        <!-- 2. 4-METRIC TABULAR STRIP (Hairline Architectural Grid) -->
+       <!-- 2. 4-METRIC TABULAR STRIP (Editorial Architectural Ledger) -->
         <section class="w-full bg-surface-container-lowest border-b border-line">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-line py-2">
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-line flex items-center justify-center text-charcoal group-hover:border-primary-container transition-colors">
-                                <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
-                                    <rect height="18" rx="2" width="18" x="3" y="4"></rect>
-                                    <line x1="16" x2="16" y1="2" y2="6"></line>
-                                    <line x1="8" x2="8" y1="2" y2="6"></line>
-                                    <line x1="3" x2="21" y1="10" y2="10"></line>
-                                    <path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01" stroke="#F3C243" stroke-width="2"></path>
-                                </svg>
-                            </div>
-                            <span class="font-mono text-[0.6875rem] font-semibold text-text-muted tracking-widest uppercase">SEJAK 2021</span>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-line border-x border-line">
+                    <!-- Metrik 01 -->
+                    <div class="group relative bg-surface-container-lowest hover:bg-surface-container-low/40 px-4 py-6 sm:px-7 sm:py-8 flex flex-col justify-between min-h-[164px] sm:min-h-[188px] transition-colors">
+                        <span class="absolute top-0 inset-x-0 h-[2px] bg-transparent group-hover:bg-primary-container transition-colors" aria-hidden="true"></span>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-text-muted">
+                                <span class="text-primary mr-1">01</span>/ SEJAK 2021
+                            </span>
+                            <svg class="w-4 h-4 text-charcoal/50 group-hover:text-charcoal transition-colors shrink-0" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+                                <rect height="16" rx="1.5" width="18" x="3" y="5"></rect>
+                                <path d="M8 3v4M16 3v4M3 10h18"></path>
+                                <path d="M8 14h4" stroke="#775a00"></path>
+                            </svg>
                         </div>
-                        <div>
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-charcoal leading-none tracking-tight">5+ THN</div>
-                            <div class="flex items-center gap-1.5 mt-2">
-                                <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Berjalan Sejak 2021</span>
-                            </div>
+                        <div class="my-4 sm:my-5 flex items-baseline gap-1.5">
+                            <span class="font-headline-lg text-charcoal leading-none tracking-[0.01em]" style="font-size: clamp(2.35rem, 3.6vw, 3.35rem);">5+</span>
+                            <span class="font-headline-sm text-[1.35rem] sm:text-[1.6rem] text-text-muted leading-none tracking-[0.04em]">THN</span>
                         </div>
-                    </div>
-
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-line flex items-center justify-center text-charcoal group-hover:border-primary-container transition-colors">
-                                <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
-                                    <path d="M12 2l7 4v6c0 5-3.5 9.5-7 10-3.5-.5-7-5-7-10V6l7-4z"></path>
-                                    <path d="m9 12 2 2 4-4" stroke="#F3C243" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-                                </svg>
-                            </div>
-                            <span class="font-mono text-[0.6875rem] font-semibold text-primary-container tracking-widest uppercase bg-charcoal px-2 py-0.5 rounded-[2px]">MUTU SNI</span>
-                        </div>
-                        <div>
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-primary-container leading-none tracking-tight">100%</div>
-                            <div class="flex items-center gap-1.5 mt-2">
-                                <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Beban Standar SNI</span>
-                            </div>
+                        <div class="border-t border-line/70 pt-3">
+                            <div class="font-body-xs text-[0.78rem] sm:text-[0.82rem] font-semibold text-charcoal leading-snug">Berjalan Sejak 2021</div>
+                            <div class="font-body-xs text-[0.7rem] text-text-muted leading-snug mt-0.5 hidden sm:block">Pionir layanan sewa Pulau Buton</div>
                         </div>
                     </div>
 
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-line flex items-center justify-center text-charcoal group-hover:border-primary-container transition-colors">
-                                <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
-                                    <rect height="18" rx="1" width="16" x="4" y="3"></rect>
-                                    <line x1="4" x2="20" y1="9" y2="9"></line>
-                                    <line x1="4" x2="20" y1="15" y2="15"></line>
-                                    <line stroke="#F3C243" stroke-width="1.5" x1="4" x2="20" y1="3" y2="21"></line>
-                                    <line stroke="#F3C243" stroke-width="1.5" x1="20" x2="4" y1="3" y2="21"></line>
-                                </svg>
-                            </div>
-                            <span class="font-mono text-[0.6875rem] font-semibold text-text-muted tracking-widest uppercase">IN-STOCK READY</span>
+                    <!-- Metrik 02 -->
+                    <div class="group relative bg-surface-container-lowest hover:bg-surface-container-low/40 px-4 py-6 sm:px-7 sm:py-8 flex flex-col justify-between min-h-[164px] sm:min-h-[188px] transition-colors">
+                        <span class="absolute top-0 inset-x-0 h-[2px] bg-transparent group-hover:bg-primary-container transition-colors" aria-hidden="true"></span>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-text-muted">
+                                <span class="text-primary mr-1">02</span>/ MUTU SNI
+                            </span>
+                            <svg class="w-4 h-4 text-charcoal/50 group-hover:text-charcoal transition-colors shrink-0" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+                                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                <path d="M9.2 12.2l2 2 3.8-4" stroke="#775a00" stroke-width="1.8"></path>
+                            </svg>
                         </div>
-                        <div>
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-charcoal leading-none tracking-tight">1.000+ SET</div>
-                            <div class="flex items-center gap-1.5 mt-2">
-                                <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Unit Ready Stock</span>
-                            </div>
+                        <div class="my-4 sm:my-5 flex items-baseline gap-0.5">
+                            <span class="font-headline-lg text-charcoal leading-none tracking-[0.01em]" style="font-size: clamp(2.35rem, 3.6vw, 3.35rem);">100</span>
+                            <span class="font-headline-sm text-[1.5rem] sm:text-[1.8rem] text-primary leading-none">%</span>
+                        </div>
+                        <div class="border-t border-line/70 pt-3">
+                            <div class="font-body-xs text-[0.78rem] sm:text-[0.82rem] font-semibold text-charcoal leading-snug">Beban Standar SNI</div>
+                            <div class="font-body-xs text-[0.7rem] text-text-muted leading-snug mt-0.5 hidden sm:block">Pipa galvanis teruji kelayakan fisik</div>
                         </div>
                     </div>
 
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-10 h-10 rounded-sm bg-surface-container-low border border-line flex items-center justify-center text-charcoal group-hover:border-status-ok transition-colors">
-                                <svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24">
-                                    <path d="M12 3a9 9 0 0 0-9 9v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4a9 9 0 0 0-9-9z"></path>
-                                    <path d="M2 18h20v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-2z" fill="#1B191E"></path>
-                                    <path d="M12 3v5" stroke="#2E9E5B" stroke-width="2"></path>
-                                </svg>
-                            </div>
-                            <span class="font-mono text-[0.6875rem] font-semibold text-status-ok tracking-widest uppercase bg-status-ok/10 px-2 py-0.5 rounded-[2px]">ZERO ACCIDENT</span>
+                    <!-- Metrik 03 -->
+                    <div class="group relative bg-surface-container-lowest hover:bg-surface-container-low/40 px-4 py-6 sm:px-7 sm:py-8 flex flex-col justify-between min-h-[164px] sm:min-h-[188px] transition-colors">
+                        <span class="absolute top-0 inset-x-0 h-[2px] bg-transparent group-hover:bg-primary-container transition-colors" aria-hidden="true"></span>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-text-muted">
+                                <span class="text-primary mr-1">03</span>/ IN-STOCK
+                            </span>
+                            <svg class="w-4 h-4 text-charcoal/50 group-hover:text-charcoal transition-colors shrink-0" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.6" viewBox="0 0 24 24">
+                                <path d="M5 4v16M19 4v16M5 7h14M5 17h14"></path>
+                                <path d="M5 7l14 10M19 7L5 17" stroke="#775a00"></path>
+                            </svg>
                         </div>
-                        <div>
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-status-ok leading-none tracking-tight">0 KASUS</div>
-                            <div class="flex items-center gap-1.5 mt-2">
-                                <span class="w-1.5 h-1.5 rounded-full bg-status-ok"></span>
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Insiden Keselamatan</span>
-                            </div>
+                        <div class="my-4 sm:my-5 flex items-baseline gap-1.5">
+                            <span class="font-headline-lg text-charcoal leading-none tracking-[0.01em]" style="font-size: clamp(2.35rem, 3.6vw, 3.35rem);">1.000+</span>
+                            <span class="font-headline-sm text-[1.35rem] sm:text-[1.6rem] text-text-muted leading-none tracking-[0.04em]">SET</span>
+                        </div>
+                        <div class="border-t border-line/70 pt-3">
+                            <div class="font-body-xs text-[0.78rem] sm:text-[0.82rem] font-semibold text-charcoal leading-snug">Unit Ready Stock</div>
+                            <div class="font-body-xs text-[0.7rem] text-text-muted leading-snug mt-0.5 hidden sm:block">Stok langsung di yard Bau-Bau</div>
+                        </div>
+                    </div>
+
+                    <!-- Metrik 04 -->
+                    <div class="group relative bg-surface-container-lowest hover:bg-surface-container-low/40 px-4 py-6 sm:px-7 sm:py-8 flex flex-col justify-between min-h-[164px] sm:min-h-[188px] transition-colors">
+                        <span class="absolute top-0 inset-x-0 h-[2px] bg-transparent group-hover:bg-status-ok transition-colors" aria-hidden="true"></span>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.15em] text-text-muted">
+                                <span class="text-status-ok mr-1">04</span>/ ZERO ACCIDENT
+                            </span>
+                            <svg class="w-4 h-4 text-charcoal/50 group-hover:text-status-ok transition-colors shrink-0" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24">
+                                <path d="M4 15a8 8 0 0 1 16 0v2H4v-2Z"></path>
+                                <path d="M2 17h20v2H2v-2Z"></path>
+                                <path d="M12 7v5" stroke="#2E9E5B" stroke-width="1.8"></path>
+                            </svg>
+                        </div>
+                        <div class="my-4 sm:my-5 flex items-baseline gap-1.5">
+                            <span class="font-headline-lg text-charcoal leading-none tracking-[0.01em]" style="font-size: clamp(2.35rem, 3.6vw, 3.35rem);">0</span>
+                            <span class="font-headline-sm text-[1.35rem] sm:text-[1.6rem] text-status-ok leading-none tracking-[0.04em]">KASUS</span>
+                        </div>
+                        <div class="border-t border-line/70 pt-3">
+                            <div class="font-body-xs text-[0.78rem] sm:text-[0.82rem] font-semibold text-charcoal leading-snug">Insiden Keselamatan</div>
+                            <div class="font-body-xs text-[0.7rem] text-text-muted leading-snug mt-0.5 hidden sm:block">Inspeksi rutin standar K3 proyek</div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-       <!-- 3. PROFIL & SEJARAH PERUSAHAAN (Editorial Split) -->
+    <!-- 3. PROFIL & SEJARAH PERUSAHAAN (Editorial Split) -->
         <section class="w-full bg-surface-container-lowest py-space-3xl scroll-mt-20" id="profil">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-start">
