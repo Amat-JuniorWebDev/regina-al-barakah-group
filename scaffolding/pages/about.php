@@ -276,44 +276,91 @@ require_once __DIR__ . '/../includes/header.php';
             </div>
         </section>
 
-        <!-- 3. PROFIL & SEJARAH PERUSAHAAN (Editorial Split) -->
+       <!-- 3. PROFIL & SEJARAH PERUSAHAAN (Editorial Split) -->
         <section class="w-full bg-surface-container-lowest py-space-3xl scroll-mt-20" id="profil">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center">
-                    <div class="lg:col-span-5 flex flex-col">
-                        <div class="relative w-full aspect-[4/3] bg-panel rounded-[2px] overflow-hidden">
-                            <img class="w-full h-full object-cover grayscale contrast-125" data-alt="Pristine heavy equipment industrial storage yard with neatly stacked galvanized steel scaffolding main frames, joint pins, and cross braces under bright daylight, Bau-Bau Sulawesi Tenggara." src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/general/kantor.jpg" alt="Yard Scaffolding Regina Al Barakah Bau-Bau">
-                            <div class="absolute top-3 left-3 bg-charcoal/90 text-surface px-3 py-1 font-label-eyebrow text-body-xs uppercase tracking-widest rounded-[2px]">Est. 2021 • Pionir Buton</div>
-                            <div class="absolute bottom-0 inset-x-0 bg-charcoal text-surface px-space-md py-space-xs flex items-center justify-between">
-                                <span class="font-label-eyebrow text-[0.75rem] tracking-[0.2em] uppercase text-primary-container">MATERIAL AMAN &amp; TERSTANDARISASI</span>
-                                <span class="material-symbols-outlined text-primary-container text-sm">lock</span>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-start">
+                    <!-- Kolom Kiri: Photo Plate Editorial -->
+                    <div class="lg:col-span-5 flex flex-col border border-line bg-surface-container-lowest">
+                        <div class="relative w-full aspect-[4/3] bg-panel overflow-hidden">
+                            <img class="w-full h-full object-cover" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/general/kantor.jpg" alt="Yard Scaffolding Regina Al Barakah Bau-Bau">
+                            <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2.5 bg-white/95 border-r border-b border-charcoal/12 pl-3 pr-3.5 py-2">
+                                <span class="w-[3px] h-3 bg-primary-container shrink-0"></span>
+                                <span class="font-mono text-[0.68rem] font-bold uppercase tracking-[0.14em] text-charcoal leading-none">EST. 2021</span>
+                                <span class="text-charcoal/25 text-xs leading-none" aria-hidden="true">/</span>
+                                <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-text-muted leading-none">PIONIR BUTON</span>
                             </div>
                         </div>
-                        <div class="flex justify-between items-center pt-2 px-1 text-text-muted font-body-xs">
-                            <span>Logistics Yard: Kota Bau-Bau</span>
-                            <span>Ref: PT-RAB-CORP</span>
+                        <div class="border-t border-line bg-surface-container-low/60 px-4 py-2.5 flex items-center justify-between gap-2">
+                            <div class="inline-flex items-center gap-2">
+                                <svg class="text-primary shrink-0" fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="14" aria-hidden="true">
+                                    <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                    <path d="M9.2 12.2l2 2 3.8-4"></path>
+                                </svg>
+                                <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-charcoal">Material Aman &amp; Terstandarisasi</span>
+                            </div>
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-text-muted shrink-0">SNI · K3</span>
+                        </div>
+                        <div class="grid grid-cols-2 divide-x divide-line border-t border-line bg-surface-container-lowest">
+                            <div class="px-4 py-3">
+                                <span class="block font-mono text-[0.625rem] uppercase tracking-[0.14em] text-text-muted">Yard Logistik</span>
+                                <span class="block font-body-xs text-[0.8rem] font-semibold text-charcoal mt-0.5">Kota Bau-Bau, Sultra</span>
+                            </div>
+                            <div class="px-4 py-3">
+                                <span class="block font-mono text-[0.625rem] uppercase tracking-[0.14em] text-text-muted">Referensi</span>
+                                <span class="block font-mono text-[0.8rem] font-semibold text-charcoal tracking-wider mt-0.5">RAB-CORP</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="lg:col-span-7 flex flex-col gap-space-md">
-                        <div class="flex items-center gap-space-xs">
-                            <span class="w-8 h-[2px] bg-primary-container"></span>
-                            <span class="font-label-eyebrow text-label-eyebrow text-text-muted tracking-[0.28em] uppercase">PROFIL KORPORASI</span>
+                    <!-- Kolom Kanan: Narasi & 2 Kartu Editorial -->
+                    <div class="lg:col-span-7 flex flex-col gap-6">
+                        <div class="border-b border-line pb-5">
+                            <div class="flex items-center justify-between gap-4 mb-3">
+                                <span class="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-primary">01 / PROFIL KORPORASI</span>
+                                <span class="hidden sm:inline-block font-mono text-[0.68rem] uppercase tracking-[0.14em] text-text-muted">BAU-BAU · SULAWESI TENGGARA</span>
+                            </div>
+                            <h2 class="font-headline-lg text-charcoal uppercase leading-[0.95] tracking-[0.015em]" style="font-size: clamp(2.4rem, 4vw, 3.5rem);">SEJARAH &amp; KOMITMEN KAMI</h2>
                         </div>
-                        <h2 class="font-headline-lg text-headline-lg text-charcoal leading-none uppercase">SEJARAH &amp; KOMITMEN KAMI</h2>
-                        <div class="flex flex-col gap-space-sm font-body-base text-body-base text-secondary leading-relaxed">
+
+                        <div class="flex flex-col gap-3.5 font-body-base text-[0.95rem] sm:text-body-base text-secondary leading-[1.7]">
                             <p>Berdiri tegak sejak tahun 2021 di Pulau Buton, <strong class="text-charcoal font-semibold">Regina Al Barakah Group</strong> mengawali misinya sebagai jawaban atas kebutuhan infrastruktur konstruksi yang aman, presisi, dan terjangkau di kawasan Sulawesi Tenggara. Kami menyadari bahwa integritas proyek besar maupun renovasi skala mandiri bertumpu langsung pada keselamatan kerja di ketinggian.</p>
                             <p>Dengan yard terpusat di Kota Bau-Bau, kami menyediakan material scaffolding pipa baja galvanis berkualitas tinggi yang melalui inspeksi teknis berlapis. Setiap pipa, kancing pengunci, dan tangga pijakan diuji ketahanan bebannya demi mematuhi standar Keselamatan dan Kesehatan Kerja (K3) serta SNI.</p>
                             <p>Kami bangga telah menjadi mitra tepercaya berbagai kontraktor BUMN, pengembang swasta lokal, hingga pembangunan perumahan masyarakat di Kepulauan Buton, Muna, dan sekitarnya tanpa membatasi kuota minimal pemesanan.</p>
                         </div>
-                        <div class="grid grid-cols-2 gap-space-md pt-space-xs">
-                            <div class="p-space-md bg-surface-container-low rounded-[2px]">
-                                <span class="font-headline-sm text-headline-sm text-charcoal block leading-none">FLEKSIBEL &amp; ADAPTIF</span>
-                                <span class="font-body-xs text-body-xs text-secondary mt-1 block">Layanan sewa harian, bulanan, hingga tahunan disesuaikan dengan kurva cashflow proyek Anda.</span>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                            <div class="bg-surface-container-lowest border border-line border-t-2 border-t-charcoal p-5 flex flex-col gap-3 transition-colors hover:border-charcoal/30">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span class="w-9 h-9 border border-line bg-surface-container-low inline-flex items-center justify-center text-charcoal shrink-0" aria-hidden="true">
+                                        <svg fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="17">
+                                            <rect height="16" rx="1.5" width="18" x="3" y="5"></rect>
+                                            <path d="M8 3v4M16 3v4M3 10h18"></path>
+                                            <path d="M8 14h4M8 17h7" stroke="#775a00"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-text-muted">SKEMA SEWA</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal uppercase tracking-[0.02em] leading-none">FLEKSIBEL &amp; ADAPTIF</h3>
+                                    <p class="font-body-xs text-[0.82rem] text-secondary leading-relaxed mt-1.5">Layanan sewa harian, bulanan, hingga tahunan disesuaikan dengan kurva cashflow proyek Anda.</p>
+                                </div>
                             </div>
-                            <div class="p-space-md bg-surface-container-low rounded-[2px]">
-                                <span class="font-headline-sm text-headline-sm text-charcoal block leading-none">0 MINIMUM ORDER</span>
-                                <span class="font-body-xs text-body-xs text-secondary mt-1 block">Mendukung renovasi toko swadaya sampai kebutuhan ratusan set proyek gedung bertingkat.</span>
+
+                            <div class="bg-surface-container-lowest border border-line border-t-2 border-t-primary-container p-5 flex flex-col gap-3 transition-colors hover:border-charcoal/30">
+                                <div class="flex items-center justify-between gap-3">
+                                    <span class="w-9 h-9 border border-line bg-surface-container-low inline-flex items-center justify-center text-charcoal shrink-0" aria-hidden="true">
+                                        <svg fill="none" height="17" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.6" viewBox="0 0 24 24" width="17">
+                                            <path d="M5 4v16M19 4v16M5 7h14M5 17h14"></path>
+                                            <path d="M5 7l14 10M19 7L5 17" stroke="#775a00"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-text-muted">TANPA KUOTA</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-headline-sm text-headline-sm text-charcoal uppercase tracking-[0.02em] leading-none">0 MINIMUM ORDER</h3>
+                                    <p class="font-body-xs text-[0.82rem] text-secondary leading-relaxed mt-1.5">Mendukung renovasi toko swadaya sampai kebutuhan ratusan set proyek gedung bertingkat.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -325,45 +372,83 @@ require_once __DIR__ . '/../includes/header.php';
         <section class="w-full bg-charcoal text-surface py-space-3xl border-y border-line/10 scroll-mt-20" id="visi-misi">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-2xl">
-                    <div class="lg:col-span-5 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-surface/10 pb-space-xl lg:pb-0 lg:pr-space-2xl">
-                        <div class="flex flex-col gap-space-sm">
-                            <span class="font-label-eyebrow text-label-eyebrow text-primary-container tracking-[0.28em] uppercase">VISI PERUSAHAAN</span>
+                    <!-- Kolom Kiri: Visi & Metadata Target -->
+                    <div class="lg:col-span-5 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-white/10 pb-space-xl lg:pb-0 lg:pr-space-2xl">
+                        <div class="flex flex-col gap-3">
+                            <span class="font-mono text-[0.7rem] font-semibold text-primary-container tracking-[0.2em] uppercase">02 / VISI PERUSAHAAN</span>
                             <p class="font-display-statement-mobile lg:font-display-hero text-headline-lg lg:text-headline-lg text-surface leading-[0.95] uppercase">MENJADI PENYEDIA LAYANAN PENYEWAAN &amp; MODUL SCAFFOLDING NOMOR SATU DI SULAWESI TENGGARA.</p>
                         </div>
-                        <div class="pt-space-xl flex items-center gap-space-xs text-surface/50 font-body-xs">
-                            <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                            <span>Target Pencapaian • Standar Industri Nasional 2026</span>
+                        <div class="mt-10 pt-5 border-t border-white/15 flex items-center justify-between gap-4">
+                            <div class="flex items-start gap-3">
+                                <span class="w-8 h-8 rounded-[3px] border border-white/15 bg-white/[0.04] text-primary-container inline-flex items-center justify-center shrink-0 mt-0.5" aria-hidden="true">
+                                    <svg fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="15">
+                                        <circle cx="12" cy="12" r="9"></circle>
+                                        <circle cx="12" cy="12" r="4"></circle>
+                                        <path d="M12 3v3M12 18v3M3 12h3M18 12h3"></path>
+                                    </svg>
+                                </span>
+                                <div class="flex flex-col">
+                                    <span class="font-mono text-[0.65rem] uppercase tracking-[0.16em] text-white/45">TARGET PENCAPAIAN</span>
+                                    <span class="font-body-sm text-[0.85rem] font-medium text-white/90 mt-0.5">Standar Industri Nasional 2026</span>
+                                </div>
+                            </div>
+                            <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-primary-container border border-primary-container/30 px-2.5 py-1 rounded-[2px] shrink-0">SNI · K3</span>
                         </div>
                     </div>
 
+                    <!-- Kolom Kanan: Misi Bernomor Editorial -->
                     <div class="lg:col-span-7 flex flex-col justify-center">
-                        <span class="font-label-eyebrow text-label-eyebrow text-primary-container tracking-[0.28em] uppercase mb-space-md block">MISI KAMI</span>
-                        <div class="flex flex-col divide-y divide-surface/10">
-                            <div class="py-space-md flex items-start gap-space-md">
-                                <div class="w-6 h-6 rounded-[2px] bg-primary-container text-charcoal flex items-center justify-center shrink-0 mt-1">
-                                    <span class="material-symbols-outlined text-[16px] font-bold">check</span>
-                                </div>
-                                <div class="flex flex-col">
-                                    <h3 class="font-headline-sm text-headline-sm text-surface uppercase leading-none">MUTU SNI</h3>
-                                    <p class="font-body-base text-body-sm text-surface/75 mt-1 leading-relaxed">Menjamin kualitas pipa baja galvanis dan kelengkapan standar keselamatan K3 pada setiap unit perancah sebelum meninggalkan yard logistik.</p>
+                        <div class="flex items-center justify-between pb-4 border-b border-white/15 mb-2">
+                            <span class="font-mono text-[0.7rem] font-semibold text-primary-container tracking-[0.2em] uppercase">MISI KAMI</span>
+                            <span class="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-white/40">03 PILAR OPERASIONAL</span>
+                        </div>
+                        <div class="flex flex-col divide-y divide-white/10">
+                            <div class="group py-6 flex items-start gap-4 sm:gap-6">
+                                <span class="font-mono text-sm font-semibold text-primary-container/85 tracking-widest pt-1 w-7 shrink-0">01</span>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between gap-3">
+                                        <h3 class="font-headline-sm text-[1.6rem] text-white uppercase tracking-[0.03em] leading-none group-hover:text-primary-container transition-colors">MUTU SNI</h3>
+                                        <span class="w-8 h-8 rounded-[3px] border border-white/12 bg-white/[0.03] text-white/70 group-hover:border-primary-container/40 group-hover:text-primary-container inline-flex items-center justify-center shrink-0 transition-colors" aria-hidden="true">
+                                            <svg fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="15">
+                                                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                                <path d="M9.2 12.2l2 2 3.8-4"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <p class="font-body-sm text-[0.9rem] text-white/70 mt-2 leading-relaxed max-w-xl">Menjamin kualitas pipa baja galvanis dan kelengkapan standar keselamatan K3 pada setiap unit perancah sebelum meninggalkan yard logistik.</p>
                                 </div>
                             </div>
-                            <div class="py-space-md flex items-start gap-space-md">
-                                <div class="w-6 h-6 rounded-[2px] bg-primary-container text-charcoal flex items-center justify-center shrink-0 mt-1">
-                                    <span class="material-symbols-outlined text-[16px] font-bold">check</span>
-                                </div>
-                                <div class="flex flex-col">
-                                    <h3 class="font-headline-sm text-headline-sm text-surface uppercase leading-none">BIAYA TRANSPARAN</h3>
-                                    <p class="font-body-base text-body-sm text-surface/75 mt-1 leading-relaxed">Skema harga sewa fleksibel dan jelas tanpa biaya tersembunyi untuk efisiensi anggaran kontraktor serta kepastian kalkulasi tender proyek.</p>
+
+                            <div class="group py-6 flex items-start gap-4 sm:gap-6">
+                                <span class="font-mono text-sm font-semibold text-primary-container/85 tracking-widest pt-1 w-7 shrink-0">02</span>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between gap-3">
+                                        <h3 class="font-headline-sm text-[1.6rem] text-white uppercase tracking-[0.03em] leading-none group-hover:text-primary-container transition-colors">BIAYA TRANSPARAN</h3>
+                                        <span class="w-8 h-8 rounded-[3px] border border-white/12 bg-white/[0.03] text-white/70 group-hover:border-primary-container/40 group-hover:text-primary-container inline-flex items-center justify-center shrink-0 transition-colors" aria-hidden="true">
+                                            <svg fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="15">
+                                                <path d="M5 3h14v18l-3-2-4 2-4-2-3 2V3Z"></path>
+                                                <path d="M9 8h6M9 12h6M9 16h3"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <p class="font-body-sm text-[0.9rem] text-white/70 mt-2 leading-relaxed max-w-xl">Skema harga sewa fleksibel dan jelas tanpa biaya tersembunyi untuk efisiensi anggaran kontraktor serta kepastian kalkulasi tender proyek.</p>
                                 </div>
                             </div>
-                            <div class="py-space-md flex items-start gap-space-md">
-                                <div class="w-6 h-6 rounded-[2px] bg-primary-container text-charcoal flex items-center justify-center shrink-0 mt-1">
-                                    <span class="material-symbols-outlined text-[16px] font-bold">check</span>
-                                </div>
-                                <div class="flex flex-col">
-                                    <h3 class="font-headline-sm text-headline-sm text-surface uppercase leading-none">ARMADA MANDIRI</h3>
-                                    <p class="font-body-base text-body-sm text-surface/75 mt-1 leading-relaxed">Pengiriman dan penjemputan alat tepat waktu dengan armada logistik mandiri langsung ke lokasi tapak proyek di seluruh penjuru Sultra.</p>
+
+                            <div class="group py-6 flex items-start gap-4 sm:gap-6">
+                                <span class="font-mono text-sm font-semibold text-primary-container/85 tracking-widest pt-1 w-7 shrink-0">03</span>
+                                <div class="flex-1">
+                                    <div class="flex items-center justify-between gap-3">
+                                        <h3 class="font-headline-sm text-[1.6rem] text-white uppercase tracking-[0.03em] leading-none group-hover:text-primary-container transition-colors">ARMADA MANDIRI</h3>
+                                        <span class="w-8 h-8 rounded-[3px] border border-white/12 bg-white/[0.03] text-white/70 group-hover:border-primary-container/40 group-hover:text-primary-container inline-flex items-center justify-center shrink-0 transition-colors" aria-hidden="true">
+                                            <svg fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="15">
+                                                <path d="M3 6h11v10H3V6Zm11 4h4l3 3v3h-7v-6Z"></path>
+                                                <circle cx="7.5" cy="17.5" r="1.75"></circle>
+                                                <circle cx="17.5" cy="17.5" r="1.75"></circle>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                    <p class="font-body-sm text-[0.9rem] text-white/70 mt-2 leading-relaxed max-w-xl">Pengiriman dan penjemputan alat tepat waktu dengan armada logistik mandiri langsung ke lokasi tapak proyek di seluruh penjuru Sultra.</p>
                                 </div>
                             </div>
                         </div>
@@ -471,7 +556,16 @@ require_once __DIR__ . '/../includes/header.php';
                             <p class="font-body-base text-body-sm text-secondary">Inspeksi fisik ketat pada setiap sambungan pipa, kancing snap-pin, dan kunci pengaman guna menjamin stabilitas struktural mutlak.</p>
                         </div>
                         <div class="lg:w-1/4 flex lg:justify-end">
-                            <span class="px-space-md py-1 bg-charcoal text-surface font-label-eyebrow text-[0.75rem] uppercase tracking-widest rounded-full">SNI Certified</span>
+                            <div class="inline-flex items-center gap-3 pl-3.5 border-l-2 border-primary-container">
+                                <svg class="text-charcoal/75 shrink-0" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="16" aria-hidden="true">
+                                    <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"></path>
+                                    <path d="M9.2 12.2l2 2 3.8-4"></path>
+                                </svg>
+                                <div class="flex flex-col">
+                                    <span class="font-mono text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-charcoal leading-none">SNI Certified</span>
+                                    <span class="font-mono text-[0.6rem] uppercase tracking-[0.12em] text-text-muted mt-1 leading-none">Uji Fisik &amp; Beban</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
@@ -483,7 +577,17 @@ require_once __DIR__ . '/../includes/header.php';
                             <p class="font-body-base text-body-sm text-secondary">Armada angkut milik sendiri untuk respon pengiriman cepat ke lapangan tanpa perantara pihak ketiga.</p>
                         </div>
                         <div class="lg:w-1/4 flex lg:justify-end">
-                            <span class="px-space-md py-1 bg-charcoal text-surface font-label-eyebrow text-[0.75rem] uppercase tracking-widest rounded-full">Armada Mandiri</span>
+                            <div class="inline-flex items-center gap-3 pl-3.5 border-l-2 border-primary-container">
+                                <svg class="text-charcoal/75 shrink-0" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="16" aria-hidden="true">
+                                    <path d="M3 6h11v10H3V6Zm11 4h4l3 3v3h-7v-6Z"></path>
+                                    <circle cx="7.5" cy="17.5" r="1.75"></circle>
+                                    <circle cx="17.5" cy="17.5" r="1.75"></circle>
+                                </svg>
+                                <div class="flex flex-col">
+                                    <span class="font-mono text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-charcoal leading-none">Armada Mandiri</span>
+                                    <span class="font-mono text-[0.6rem] uppercase tracking-[0.12em] text-text-muted mt-1 leading-none">Tanpa Perantara</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
@@ -495,7 +599,16 @@ require_once __DIR__ . '/../includes/header.php';
                             <p class="font-body-base text-body-sm text-secondary">Pilihan sewa harian, mingguan, bulanan, hingga kontrak proyek resmi jangka panjang dengan efisiensi terukur.</p>
                         </div>
                         <div class="lg:w-1/4 flex lg:justify-end">
-                            <span class="px-space-md py-1 bg-charcoal text-surface font-label-eyebrow text-[0.75rem] uppercase tracking-widest rounded-full">Hemat Terukur</span>
+                            <div class="inline-flex items-center gap-3 pl-3.5 border-l-2 border-primary-container">
+                                <svg class="text-charcoal/75 shrink-0" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="16" aria-hidden="true">
+                                    <rect height="16" rx="1" width="16" x="4" y="4"></rect>
+                                    <path d="M4 10h16M10 10v10"></path>
+                                </svg>
+                                <div class="flex flex-col">
+                                    <span class="font-mono text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-charcoal leading-none">Hemat Terukur</span>
+                                    <span class="font-mono text-[0.6rem] uppercase tracking-[0.12em] text-text-muted mt-1 leading-none">Skema Fleksibel</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
@@ -507,11 +620,19 @@ require_once __DIR__ . '/../includes/header.php';
                             <p class="font-body-base text-body-sm text-secondary">Bantuan hitung estimasi kebutuhan set scaffolding dan konsultasi teknis gratis bersama tim ahli lapangan kami.</p>
                         </div>
                         <div class="lg:w-1/4 flex lg:justify-end">
-                            <span class="px-space-md py-1 bg-charcoal text-surface font-label-eyebrow text-[0.75rem] uppercase tracking-widest rounded-full">Konsultasi Gratis</span>
+                            <div class="inline-flex items-center gap-3 pl-3.5 border-l-2 border-primary-container">
+                                <svg class="text-charcoal/75 shrink-0" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="16" aria-hidden="true">
+                                    <path d="M4 5h16v11H8l-4 4V5Z"></path>
+                                    <path d="M8 10h8M8 13h5"></path>
+                                </svg>
+                                <div class="flex flex-col">
+                                    <span class="font-mono text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-charcoal leading-none">Konsultasi Gratis</span>
+                                    <span class="font-mono text-[0.6rem] uppercase tracking-[0.12em] text-text-muted mt-1 leading-none">Tim Ahli Lapangan</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
         </section>
 
         <!-- 8. CLOSING ARCHITECTURAL CTA BAND -->
