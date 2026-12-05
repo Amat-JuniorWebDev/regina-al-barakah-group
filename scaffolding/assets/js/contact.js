@@ -1,90 +1,85 @@
-/* Konfigurasi Tailwind CSS Custom untuk Halaman Contact (Mobile & Desktop) */
-tailwind.config = {
-    theme: {
-        extend: {
-            colors: {
-                brand: {
-                    red: '#E53935',
-                    crimson: '#BE123C',
-                    dark: '#1E1E1E',
-                    card: '#2C2C2C',
-                    surface: '#1A1D20',
-                    accent: '#5084C4',
-                    muted: '#757575',
-                    border: '#E0E0E0'
-                }
-            },
-            fontFamily: {
-                sans: ['Inter', 'sans-serif'],
-                display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-                body: ['Inter', 'sans-serif']
-            },
-            borderRadius: {
-                '3xl': '1.5rem',
-                '4xl': '2rem',
-                '5xl': '2.5rem',
-            }
+(function () {
+    window.toggleChip = function (btn) {
+        if (!btn) return;
+
+        const isActive = btn.classList.toggle('active');
+        const label = btn.getAttribute('data-val') || btn.textContent.replace(/^[✓+]\s*/, '').trim();
+
+        if (isActive) {
+            btn.classList.remove('bg-surface-container-high');
+            btn.classList.add('bg-primary-container', 'shadow-sm');
+            btn.textContent = '✓ ' + label;
+        } else {
+            btn.classList.remove('bg-primary-container', 'shadow-sm');
+            btn.classList.add('bg-surface-container-high');
+            btn.textContent = '+ ' + label;
         }
-    }
-};
+    };
 
-/* Logic Menu Mobile Hamburger & Form WhatsApp */
-document.addEventListener("DOMContentLoaded", () => {
-    // 1. Mobile Menu Logic
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
+    window.handleFormSubmit = function (event) {
+        event.preventDefault();
 
-    if (mobileMenuBtn && mobileMenu) {
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+        const fullName = (document.getElementById('fullName')?.value || '').trim();
+        const companyName = (document.getElementById('companyName')?.value || '').trim();
+        const location = (document.getElementById('location')?.value || '').trim();
+        const duration = (document.getElementById('duration')?.value || '').trim();
+        const notes = (document.getElementById('notes')?.value || '').trim();
+
+        const selectedChips = Array.from(document.querySelectorAll('#chipGroup .chip-item.active'))
+            .map((chip) => chip.getAttribute('data-val') || chip.textContent.replace(/^[✓+]\s*/, '').trim())
+            .filter(Boolean);
+
+        const lines = [
+            'Halo Admin 1 Regina Al Barakah Group,',
+            'Saya ingin konsultasi sewa scaffolding & permintaan penawaran (SPH) dengan rincian berikut:',
+            '',
+            '*Nama Lengkap:* ' + (fullName || '-'),
+            '*Perusahaan / Proyek:* ' + (companyName || '-'),
+            '*Lokasi Proyek:* ' + (location || '-'),
+            '*Estimasi Jumlah & Durasi:* ' + (duration || '-'),
+            '*Komponen Dibutuhkan:* ' + (selectedChips.length ? selectedChips.join(', ') : '-'),
+        ];
+
+        if (notes) {
+            lines.push('*Catatan Tambahan:* ' + notes);
+        }
+
+        const waUrl = 'https://wa.me/6281242207221?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+    };
+
+    const initContactPage = () => {
+        const anchorLinks = document.querySelectorAll('main a[href^="#"]');
+        if (!anchorLinks.length) return;
+
+        anchorLinks.forEach((link) => {
+            link.addEventListener('click', (e) => {
+                const targetId = link.getAttribute('href');
+                if (!targetId || targetId === '#') return;
+
+                const targetEl = document.querySelector(targetId);
+                if (!targetEl) return;
+
+                e.preventDefault();
+                const navEl = document.querySelector('.site-nav-wrapper');
+                const offset = navEl ? navEl.offsetHeight + 16 : 80;
+                const targetTop = targetEl.getBoundingClientRect().top + window.scrollY - offset;
+
+                window.scrollTo({
+                    top: Math.max(0, targetTop),
+                    behavior: 'smooth',
+                });
+
+                if (history.replaceState) {
+                    history.replaceState(null, '', targetId);
+                }
+            });
         });
+    };
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initContactPage, { once: true });
+    } else {
+        initContactPage();
     }
-
-    // Fungsi Utama Eksekusi WhatsApp
-    function handleFormSubmit(e, isDesktop = false) {
-        e.preventDefault(); // Mencegah form melakukan refresh halaman (submit tradisional)
-        
-        const suffix = isDesktop ? 'Desktop' : ''; // Membedakan ID Mobile dan Desktop
-        
-        // Mengambil nilai dari input form berdasarkan ID
-        const nama = document.getElementById('inputNama' + suffix)?.value || '-';
-        const wa = document.getElementById('inputWA' + suffix)?.value || '-';
-        const proyek = document.getElementById('inputProyek' + suffix)?.value || '-';
-        const durasi = document.getElementById('inputDurasi' + suffix)?.value || '-';
-        const lokasi = document.getElementById('inputLokasi' + suffix)?.value || '-';
-        const modul = document.getElementById('inputModul' + suffix)?.value || '-';
-
-        // Merangkai teks pesan agar rapi saat dibaca di WhatsApp
-        const textWA = `Halo Admin Regina Al Barakah, saya ingin konsultasi sewa scaffolding dengan rincian berikut:%0A%0A` +
-                       `*Nama/Perusahaan:* ${nama}%0A` +
-                       `*No. WhatsApp:* ${wa}%0A` +
-                       `*Jenis Proyek:* ${proyek}%0A` +
-                       `*Estimasi Durasi:* ${durasi}%0A` +
-                       `*Lokasi Titik Antar:* ${lokasi}%0A` +
-                       `*Kebutuhan Tambahan:* ${modul}%0A%0A` +
-                       `Mohon dibantu informasi ketersediaan dan estimasi harganya. Terima kasih.`;
-
-        // Nomor tujuan WhatsApp Admin 1 (tanpa awalan 0 atau +, langsung gunakan format 62)
-        const noTujuan = "6281242207221"; 
-
-        // Membuat link WA dan membukanya di tab/aplikasi baru
-        const waURL = `https://wa.me/${noTujuan}?text=${textWA}`;
-        window.open(waURL, '_blank');
-    }
-
-    // 2. Form Submit ke WhatsApp Logic (Mobile)
-    const formMobile = document.getElementById('sewaForm');
-    if (formMobile) {
-        formMobile.addEventListener('submit', function(e) {
-            handleFormSubmit(e, false);
-        });
-    }
-
-    // 3. Form Submit ke WhatsApp Logic (Desktop)
-    const formDesktop = document.getElementById('sewaFormDesktop');
-    if (formDesktop) {
-        formDesktop.addEventListener('submit', function(e) {
-            handleFormSubmit(e, true);
-        });
-    }
-});
+})();
