@@ -284,9 +284,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Technical product photography of heavy duty scaffolding solid steel jack base screw jack with wide square base plate and threaded rod, isolated on neutral grey background" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/jb60.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">
@@ -311,10 +311,10 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=jb60">
                                 <span>Lihat Detail Teknis</span>
                             </a>
-                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
+                            <a aria-label="Lihat Detail Jack Base T60" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=jb60">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
                             </a>
                         </div>
@@ -325,9 +325,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Perforated steel catwalk plank scaffolding platform board with safety side hooks and anti-slip surface texture photographed on neutral studio light background" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/catwalk.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">
@@ -352,10 +352,10 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=catwalk">
                                 <span>Lihat Detail Teknis</span>
                             </a>
-                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
+                            <a aria-label="Lihat Detail Catwalk Plat Besi" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=catwalk">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
                             </a>
                         </div>
@@ -366,9 +366,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Heavy-duty 6 inch industrial black nylon castor wheel for mobile scaffolding with galvanized metal bracket and red safety dual foot brake lever isolated on crisp neutral studio surface" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/roda6.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">
@@ -393,10 +393,10 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=wheel">
                                 <span>Lihat Detail Teknis</span>
                             </a>
-                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
+                            <a aria-label="Lihat Detail Roda Nylon 6 Inch" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=wheel">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
                             </a>
                         </div>
@@ -407,9 +407,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Galvanized steel ladder frame 90 cm scaffolding extension component clean product studio photo on paper gray backdrop, solid engineering welds" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/lf90.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">
@@ -434,10 +434,10 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=ladder">
                                 <span>Lihat Detail Teknis</span>
                             </a>
-                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
+                            <a aria-label="Lihat Detail Ladder Frame T90" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=ladder">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
                             </a>
                         </div>
@@ -448,9 +448,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Adjustable scaffolding U head jack 60 cm screw support with heavy steel U-channel cradle for timber support beam concrete formwork, industrial studio photo" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/uh60.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">
@@ -475,10 +475,10 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
                         </div>
                         <div class="px-6 pb-6 pt-2 flex items-center justify-between">
-                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=mf170">
+                            <a class="font-label-btn text-label-btn text-charcoal hover:text-primary transition-colors cursor-pointer flex items-center gap-1" href="product-detail.php?item=uhead">
                                 <span>Lihat Detail Teknis</span>
                             </a>
-                            <a aria-label="Lihat Detail Scaffolding T170 / T190" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=mf170">
+                            <a aria-label="Lihat Detail U-Head T60" class="w-9 h-9 rounded-sm bg-primary-container hover:bg-yellow-hover text-on-primary-fixed flex items-center justify-center transition-all cursor-pointer" href="product-detail.php?item=uhead">
                                 <span class="material-symbols-outlined text-lg">arrow_forward</span>
                             </a>
                         </div>
@@ -489,9 +489,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-300" data-alt="Heavy duty adjustable telescopic steel acrow prop pipe support TS-90 for structural beam shoring with safety pin pin locking collar, isolated on light background" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/ts90.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">

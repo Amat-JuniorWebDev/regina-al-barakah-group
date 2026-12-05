@@ -182,7 +182,6 @@ require_once __DIR__ . '/../includes/header.php';
                 <span class="spec-label">Bahan</span>
                 <span class="spec-val">Pipa Baja Galvanis</span>
               </div>
-            </div>
             <div class="spec-row">
                 <span class="spec-label">Skema Sewa</span>
                 <span class="spec-val">Harian · Mingguan · Bulanan</span>
@@ -218,7 +217,6 @@ require_once __DIR__ . '/../includes/header.php';
                 <span class="spec-label">Fitur</span>
                 <span class="spec-val">Anti-Slip + Pengait Ganda</span>
               </div>
-            </div>
             <div class="spec-row">
                 <span class="spec-label">Skema Sewa</span>
                 <span class="spec-val">Harian · Mingguan · Bulanan</span>
@@ -254,7 +252,6 @@ require_once __DIR__ . '/../includes/header.php';
                 <span class="spec-label">Fitur</span>
                 <span class="spec-val">Brake Lock Ganda</span>
               </div>
-            </div>
             <div class="spec-row">
                 <span class="spec-label">Skema Sewa</span>
                 <span class="spec-val">Harian · Mingguan · Bulanan</span>
@@ -273,7 +270,7 @@ require_once __DIR__ . '/../includes/header.php';
         <div class="catalog-action-cell">
           <div class="sub-caps" style="color: var(--c-muted);">KATALOG LENGKAP</div>
           <h4>Lihat Semua 7 Produk &amp; Komponen</h4>
-          <a href="https://wa.me/6281242207221?text=Halo%20Admin,%20saya%20ingin%20melihat%20katalog%20lengkap%207%20produk" target="_blank" rel="noopener noreferrer" class="sq-btn" style="width: 44px; height: 44px;" aria-label="Lihat Semua Produk">
+          <a href="product.php#katalog" class="sq-btn" style="width: 44px; height: 44px;" aria-label="Lihat Semua Produk">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
           </a>
         </div>
