@@ -243,9 +243,9 @@ require_once __DIR__ . '/../includes/header.php';
                         <div>
                             <div class="relative w-full aspect-[4/3] bg-panel flex items-center justify-center overflow-hidden">
                                 <img class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-300" data-alt="High quality studio shot of a heavy duty galvanized steel scaffolding main frame ladder section standing upright against pure neutral background, clean metallic sheen, industrial precision" src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/image/products/mf17.jpg">
-                                <div class="absolute top-3 left-3 px-3 py-1 bg-charcoal text-surface-container-lowest text-body-xs font-label-btn rounded-full flex items-center gap-1.5 shadow">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
-                                    <span>READY STOCK</span>
+                                <div class="absolute top-0 left-0 z-10 inline-flex items-center gap-2 bg-white/95 border-r border-b border-[#17151A]/12 rounded-br-[4px] pl-2.5 pr-3 py-1.5">
+                                    <span class="w-[3px] h-2.5 bg-status-ok shrink-0"></span>
+                                    <span class="font-mono text-[0.65rem] font-bold uppercase tracking-[0.14em] text-[#17151A] leading-none">READY STOCK</span>
                                 </div>
                             </div>
                             <div class="p-6 space-y-4">
