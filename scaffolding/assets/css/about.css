@@ -124,12 +124,63 @@ main section:first-of-type > div:first-child img {
     will-change: transform, opacity;
 }
 
-main section:first-of-type .max-w-3xl > div {
-    animation: rabHeroRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s backwards;
+@keyframes rabHeroBadgeWipe {
+    from {
+        clip-path: inset(0 100% 0 0 round 6px);
+        opacity: 0;
+    }
+    to {
+        clip-path: inset(0 0 0 0 round 6px);
+        opacity: 1;
+    }
 }
 
-main section:first-of-type .max-w-3xl > h1 {
-    animation: rabHeroRise 0.68s cubic-bezier(0.22, 1, 0.36, 1) 0.14s backwards;
+@keyframes rabHeroBadgeText {
+    from {
+        opacity: 0;
+        transform: translateX(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes rabHeroWordMask {
+    from {
+        opacity: 0;
+        transform: translateY(112%);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+main section:first-of-type .max-w-3xl > div {
+    animation: rabHeroBadgeWipe 0.68s cubic-bezier(0.16, 1, 0.3, 1) 0.06s both;
+    will-change: clip-path, opacity;
+}
+
+main section:first-of-type .max-w-3xl > div > span:last-child {
+    display: inline-block;
+    animation: rabHeroBadgeText 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both;
+}
+
+.rab-word-mask {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+    padding-top: 0.04em;
+    padding-bottom: 0.06em;
+    margin-top: -0.04em;
+    margin-bottom: -0.06em;
+}
+
+.rab-word-inner {
+    display: inline-block;
+    animation: rabHeroWordMask 0.82s cubic-bezier(0.16, 1, 0.3, 1) var(--rab-word-delay, 0ms) both;
+    will-change: transform, opacity;
 }
 
 main section:first-of-type .max-w-3xl > p {
@@ -211,6 +262,8 @@ main section:first-of-type .grid > a:nth-child(3):hover img {
 
 main section:first-of-type > div:first-child img,
     main section:first-of-type .max-w-3xl > div,
+    main section:first-of-type .max-w-3xl > div > span:last-child,
+    .rab-word-inner,
     main section:first-of-type .max-w-3xl > h1,
     main section:first-of-type .max-w-3xl > p,
     main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > a,
