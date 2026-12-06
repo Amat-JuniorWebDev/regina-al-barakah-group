@@ -18,6 +18,170 @@ main > :last-child {
     display: none;
 }
 
+/* 1. Top Reading Progress Bar (Referensi: progress) */
+.contact-read-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #F3C243;
+    transform: scaleX(0);
+    transform-origin: left center;
+    z-index: 9999;
+    pointer-events: none;
+    transition: transform 0.08s linear;
+}
+
+/* 2. Live Status Indicator (Referensi: pulse) */
+@keyframes rabContactPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(46, 158, 91, 0.55);
+    }
+    50% {
+        box-shadow: 0 0 0 6px rgba(46, 158, 91, 0);
+    }
+}
+
+main .bg-status-ok {
+    animation: rabContactPulse 2.2s ease-in-out infinite;
+}
+
+/* 3. Architectural Stack Reveal (Referensi: stack) */
+main .rab-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--rab-delay, 0ms),
+                transform 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--rab-delay, 0ms),
+                background-color 0.2s ease 0ms,
+                border-color 0.2s ease 0ms !important;
+    will-change: opacity, transform;
+}
+
+main .rab-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 4. Step Flow Track (Referensi: track) */
+.rab-step-badge {
+    transition: background-color 0.28s ease, color 0.28s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+.rab-step-item.is-step-active .rab-step-badge {
+    background-color: #F3C243 !important;
+    color: #1B191E !important;
+    transform: scale(1.06);
+}
+
+.rab-step-item.is-step-done .rab-step-badge {
+    background-color: #1B191E !important;
+    color: #F3C243 !important;
+}
+
+.rab-step-item.is-step-active .rab-step-label,
+.rab-step-item.is-step-done .rab-step-label {
+    color: #1B191E !important;
+}
+
+/* 5. Component Chip Toggle (Referensi: toggle) */
 .chip-item {
     cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease !important;
+}
+
+.chip-item:active {
+    transform: scale(0.95);
+}
+
+@keyframes rabChipPop {
+    0% {
+        transform: scale(0.95);
+    }
+    55% {
+        transform: scale(1.04);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.chip-item.is-toggled {
+    animation: rabChipPop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 6. Invalid Field Validation (Referensi: shake) */
+@keyframes rabInputShake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    20% {
+        transform: translateX(-6px);
+    }
+    40% {
+        transform: translateX(6px);
+    }
+    60% {
+        transform: translateX(-4px);
+    }
+    80% {
+        transform: translateX(4px);
+    }
+}
+
+.rab-input-error {
+    box-shadow: inset 0 0 0 2px #C23A22 !important;
+    background-color: #FFF8F7 !important;
+}
+
+.rab-shake {
+    animation: rabInputShake 0.36s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+/* 7. Submit Button Spinner & Check (Referensi: spinner & check) */
+@keyframes rabSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.rab-btn-spinner {
+    width: 18px;
+    height: 18px;
+    border: 2.25px solid rgba(27, 25, 30, 0.22);
+    border-top-color: #1B191E;
+    border-radius: 9999px;
+    display: inline-block;
+    animation: rabSpin 0.65s linear infinite;
+    flex-shrink: 0;
+}
+
+@keyframes rabCheckDraw {
+    from {
+        stroke-dashoffset: 24;
+    }
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+.rab-btn-check path {
+    stroke-dasharray: 24;
+    stroke-dashoffset: 24;
+    animation: rabCheckDraw 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    main .rab-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    main .bg-status-ok,
+    .chip-item.is-toggled,
+    .rab-shake,
+    .rab-btn-spinner {
+        animation: none !important;
+    }
 }
