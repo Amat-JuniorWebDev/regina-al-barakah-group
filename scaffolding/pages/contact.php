@@ -186,198 +186,272 @@ require_once __DIR__ . '/../includes/header.php';
             </div>
         </div>
 
-        <!-- 3. STRIP 4 STATISTIK / METRIK PERSIS SCREEN_15 -->
-        <section class="w-full bg-surface-container-lowest border-b border-line">
+       <!-- 3. STRIP 4 METRIK (ARCHITECTURAL INDEX LEDGER) -->
+        <section class="w-full bg-white border-b border-charcoal/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-line py-2">
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-baseline gap-2">
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-charcoal leading-none tracking-tight">1.000+</div>
-                            <span class="font-mono text-[0.7rem] font-bold text-primary-container uppercase bg-charcoal px-2 py-0.5 rounded-[2px] tracking-wider">SET READY</span>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-charcoal/10 border-x border-charcoal/10">
+                    <!-- Item 01 -->
+                    <div class="bg-white p-5 sm:p-6 lg:px-7 lg:py-8 flex flex-col justify-between gap-4 hover:bg-[#FAF9F6] transition-colors">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-charcoal/50">01 / STOK GUDANG</span>
+                            <span class="font-mono text-[0.62rem] font-bold uppercase tracking-[0.1em] text-[#9A6B06]">READY</span>
                         </div>
-                        <div class="flex items-center gap-1.5 mt-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-primary-container flex-shrink-0"></span>
-                            <span class="font-body-sm text-body-xs font-medium text-text-muted">Kapasitas stok gudang siap kirim</span>
-                        </div>
-                    </div>
-
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-baseline gap-2">
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-charcoal leading-none tracking-tight">AMAN</div>
-                            <span class="font-mono text-[0.7rem] font-bold text-status-ok uppercase bg-status-ok/10 px-2 py-0.5 rounded-[2px] tracking-wider">BERSERTIFIKASI</span>
-                        </div>
-                        <div class="flex items-center gap-1.5 mt-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-status-ok flex-shrink-0"></span>
-                            <span class="font-body-sm text-body-xs font-medium text-text-muted">Teruji untuk konstruksi bertingkat &amp; K3</span>
+                        <div>
+                            <div class="font-headline-lg text-charcoal leading-[0.95] tracking-wide" style="font-size: clamp(2rem, 3.2vw, 2.75rem);">1.000+ SET</div>
+                            <p class="font-body-xs text-[0.78rem] text-charcoal/65 leading-snug mt-2">Kapasitas stok gudang Bau-Bau siap kirim langsung ke proyek.</p>
                         </div>
                     </div>
 
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-baseline gap-2">
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-charcoal leading-none tracking-tight">HARGA</div>
-                            <span class="font-mono text-[0.7rem] font-bold text-primary-container uppercase bg-charcoal px-2 py-0.5 rounded-[2px] tracking-wider">FLEKSIBEL</span>
+                    <!-- Item 02 -->
+                    <div class="bg-white p-5 sm:p-6 lg:px-7 lg:py-8 flex flex-col justify-between gap-4 hover:bg-[#FAF9F6] transition-colors">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-charcoal/50">02 / STANDAR K3</span>
+                            <span class="font-mono text-[0.62rem] font-bold uppercase tracking-[0.1em] text-[#237A46]">SNI &amp; UJI BEBAN</span>
                         </div>
-                        <div class="flex items-center gap-1.5 mt-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-primary-container flex-shrink-0"></span>
-                            <span class="font-body-sm text-body-xs font-medium text-text-muted">Harian, mingguan, bulanan &amp; kontrak</span>
+                        <div>
+                            <div class="font-headline-lg text-charcoal leading-[0.95] tracking-wide" style="font-size: clamp(2rem, 3.2vw, 2.75rem);">AMAN TERUJI</div>
+                            <p class="font-body-xs text-[0.78rem] text-charcoal/65 leading-snug mt-2">Pipa galvanis teruji untuk konstruksi bertingkat dan audit K3.</p>
                         </div>
                     </div>
 
-                    <div class="py-8 px-4 sm:px-6 flex flex-col justify-between group hover:bg-surface-container-low/50 transition-colors">
-                        <div class="flex items-baseline gap-2">
-                            <div class="font-display-hero text-headline-lg lg:text-metric-stat text-charcoal leading-none tracking-tight">KONSULTASI</div>
-                            <span class="font-mono text-[0.7rem] font-bold text-primary-container uppercase bg-charcoal px-2 py-0.5 rounded-[2px] tracking-wider">GRATIS</span>
+                    <!-- Item 03 -->
+                    <div class="bg-white p-5 sm:p-6 lg:px-7 lg:py-8 flex flex-col justify-between gap-4 hover:bg-[#FAF9F6] transition-colors">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-charcoal/50">03 / SKEMA SEWA</span>
+                            <span class="font-mono text-[0.62rem] font-bold uppercase tracking-[0.1em] text-charcoal/70">0 MINIMUM</span>
                         </div>
-                        <div class="flex items-center gap-1.5 mt-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-primary-container flex-shrink-0"></span>
-                            <span class="font-body-sm text-body-xs font-medium text-text-muted">Bantuan hitung estimasi kebutuhan alat</span>
+                        <div>
+                            <div class="font-headline-lg text-charcoal leading-[0.95] tracking-wide" style="font-size: clamp(2rem, 3.2vw, 2.75rem);">HARGA FLEKSIBEL</div>
+                            <p class="font-body-xs text-[0.78rem] text-charcoal/65 leading-snug mt-2">Tersedia paket harian, mingguan, bulanan hingga kontrak proyek.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 04 -->
+                    <div class="bg-white p-5 sm:p-6 lg:px-7 lg:py-8 flex flex-col justify-between gap-4 hover:bg-[#FAF9F6] transition-colors">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-charcoal/50">04 / ESTIMASI ALAT</span>
+                            <span class="font-mono text-[0.62rem] font-bold uppercase tracking-[0.1em] text-[#9A6B06]">TANPA BIAYA</span>
+                        </div>
+                        <div>
+                            <div class="font-headline-lg text-charcoal leading-[0.95] tracking-wide" style="font-size: clamp(2rem, 3.2vw, 2.75rem);">KONSULTASI GRATIS</div>
+                            <p class="font-body-xs text-[0.78rem] text-charcoal/65 leading-snug mt-2">Bantuan hitung kebutuhan jumlah set &amp; penerbitan SPH resmi.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- SECTION 3: PUSAT OPERASIONAL & SALURAN KONTAK RESMI -->
-        <section class="w-full bg-[#F6F6F6] py-space-3xl scroll-mt-20" id="channels">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-space-2xl">
-                <div class="flex flex-col gap-space-xs max-w-2xl">
-                    <span class="font-label-eyebrow text-body-xs text-primary-container bg-charcoal px-space-sm py-0.5 rounded-[2px] w-fit uppercase font-semibold">
-                        HUBUNGI KAMI LANGSUNG
-                    </span>
-                    <h2 class="font-headline-lg text-headline-lg text-charcoal uppercase tracking-tight leading-none mt-space-xs">
-                        SALURAN KONTAK RESMI
-                    </h2>
-                    <p class="font-body-base text-body-base text-text-muted">
-                        Pilih jalur komunikasi sesuai kebutuhan untuk mendapatkan penanganan cepat dan tepat dari tim kami.
+        <!-- SECTION 3: SALURAN KONTAK RESMI (DISPATCH CONSOLE) -->
+        <section class="w-full py-14 sm:py-16 lg:py-20 bg-[#F6F6F4] border-b border-charcoal/10 scroll-mt-20" id="channels">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header Editorial Split -->
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-8 mb-8 border-b border-charcoal/12">
+                    <div class="max-w-2xl">
+                        <div class="inline-flex items-center gap-2.5 mb-3">
+                            <span class="w-5 h-[2px] bg-primary-container"></span>
+                            <span class="font-mono text-[0.7rem] font-bold uppercase tracking-[0.16em] text-charcoal/65">01 — HUBUNGI KAMI LANGSUNG</span>
+                        </div>
+                        <h2 class="font-headline-lg text-charcoal uppercase leading-[0.96] tracking-wide" style="font-size: clamp(2.15rem, 4vw, 3.25rem);">SALURAN KONTAK RESMI</h2>
+                    </div>
+                    <p class="font-body-base text-[0.9rem] text-charcoal/70 leading-relaxed max-w-md lg:text-right">
+                        Pilih jalur komunikasi sesuai kebutuhan proyek untuk penanganan cepat dan terukur langsung dari tim operasional kami.
                     </p>
                 </div>
 
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
-                    <div class="bg-primary-container text-[#0A0A0A] p-space-xl rounded-[2px] shadow-[0_10px_30px_rgba(10,10,10,0.07)] flex flex-col justify-between gap-space-lg relative overflow-hidden scroll-mt-24" id="admin-sewa">
-                        <div class="flex flex-col gap-space-md">
-                            <div class="flex items-center justify-between gap-space-sm flex-wrap">
-                                <span class="inline-flex items-center gap-space-xs bg-[#0A0A0A]/10 px-space-sm py-1 rounded-full font-label-eyebrow text-body-xs font-semibold uppercase tracking-wider">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok inline-block"></span>
-                                    <span>Online</span>
+                <!-- 2-Panel Unified Dispatch Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-px bg-charcoal/12 border border-charcoal/12 rounded-[10px] overflow-hidden shadow-[0_14px_34px_rgba(23,21,26,0.06)]">
+                    <!-- Panel 1: Admin 1 (Sewa & SPH) -->
+                    <div id="admin-sewa" class="bg-white border-t-[3px] border-t-primary-container p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-7 scroll-mt-24">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 pb-5 border-b border-charcoal/10">
+                                <span class="inline-flex items-center gap-2 font-mono text-[0.68rem] font-bold uppercase tracking-[0.14em] text-charcoal">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    ONLINE · RESPON &lt; 15 MNT
                                 </span>
-                                <span class="font-label-eyebrow text-body-xs font-bold tracking-[0.2em] uppercase text-[#0A0A0A]/70">
-                                    JALUR PRIORITAS
-                                </span>
+                                <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-[#9A6B06]">CH-01 / PRIORITAS</span>
                             </div>
-                            <div class="flex flex-col">
-                                <h3 class="font-headline-sm text-headline-sm text-[#0A0A0A] tracking-wider uppercase">
-                                    ADMIN 1 — KONSULTASI SEWA (PRIORITAS)
-                                </h3>
-                                <a class="font-metric-stat text-metric-stat text-[#0A0A0A] font-bold tracking-tight mt-space-xs hover:opacity-80 transition-opacity" href="tel:+6281242207221">
-                                    +62 812-4220-7221
-                                </a>
+
+                            <div class="mt-6">
+                                <p class="font-mono text-[0.72rem] font-bold uppercase tracking-[0.12em] text-charcoal/60">Admin 1 — Konsultasi Sewa &amp; SPH</p>
+                                <a href="tel:+6281242207221" class="block font-headline-lg text-charcoal hover:text-[#9A6B06] transition-colors tracking-wide leading-none mt-2" style="font-size: clamp(2.1rem, 3.6vw, 3rem); font-variant-numeric: tabular-nums;">+62 812-4220-7221</a>
+                                <p class="font-body-base text-[0.9rem] text-charcoal/75 leading-relaxed mt-3 max-w-lg">
+                                    Penawaran harga sewa, penerbitan Surat Penawaran Harga (SPH), kontrak sewa proyek, dan administrasi faktur resmi.
+                                </p>
                             </div>
-                            <p class="font-body-base text-body-base text-[#0A0A0A]/85 leading-relaxed">
-                                Penawaran harga, Surat Penawaran Harga (SPH), kontrak sewa &amp; faktur proyek.
-                            </p>
+
+                            <div class="grid grid-cols-2 gap-3 mt-6 pt-5 border-t border-charcoal/10">
+                                <div>
+                                    <span class="block font-mono text-[0.62rem] uppercase tracking-[0.12em] text-charcoal/45">CAKUPAN LAYANAN</span>
+                                    <span class="block font-body-xs text-[0.8rem] font-semibold text-charcoal mt-1">SPH Resmi &amp; Estimasi Set</span>
+                                </div>
+                                <div>
+                                    <span class="block font-mono text-[0.62rem] uppercase tracking-[0.12em] text-charcoal/45">ADMINISTRASI</span>
+                                    <span class="block font-body-xs text-[0.8rem] font-semibold text-charcoal mt-1">Kontrak &amp; Faktur Proyek</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="pt-space-sm">
-                            <a class="inline-flex items-center justify-center gap-space-xs bg-charcoal text-on-primary px-space-lg py-space-sm rounded-full font-label-btn text-label-btn hover:bg-tertiary transition-all shadow-[0_8px_20px_rgba(0,0,0,0.25)] w-full sm:w-auto" href="https://wa.me/6281242207221?text=Halo%20Admin%201%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding%20dan%20permintaan%20SPH%20proyek." rel="noopener noreferrer" target="_blank">
-                                <span class="material-symbols-outlined text-[20px]">chat</span>
-                                <span>Chat Admin 1 via WhatsApp</span>
+
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                            <a href="https://wa.me/6281242207221?text=Halo%20Admin%201%20Regina%20Al%20Barakah,%20saya%20ingin%20konsultasi%20sewa%20scaffolding%20dan%20permintaan%20SPH%20proyek." target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between gap-4 w-full sm:w-auto h-[46px] pl-5 pr-1.5 bg-primary-container hover:bg-yellow-hover text-[#17151A] rounded-[7px] border border-[#17151A]/15 shadow-[0_8px_20px_rgba(23,21,26,0.12)] transition-all hover:-translate-y-0.5">
+                                <span class="font-body-xs text-[0.8rem] font-bold uppercase tracking-[0.06em] leading-none">Chat Admin 1 via WhatsApp</span>
+                                <span class="w-[34px] h-[34px] rounded-[5px] bg-[#17151A] text-primary-container inline-flex items-center justify-center shrink-0">
+                                    <svg class="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                                        <path d="M7 17L17 7M9 7h8v8"></path>
+                                    </svg>
+                                </span>
                             </a>
+                            <span class="font-mono text-[0.66rem] uppercase tracking-[0.12em] text-charcoal/45">Jalur Utama Penawaran</span>
                         </div>
                     </div>
 
-                    <div class="bg-charcoal text-on-primary p-space-xl rounded-[2px] shadow-[0_10px_30px_rgba(10,10,10,0.07)] flex flex-col justify-between gap-space-lg relative overflow-hidden scroll-mt-24" id="admin-teknis">
-                        <div class="flex flex-col gap-space-md">
-                            <div class="flex items-center justify-between gap-space-sm flex-wrap">
-                                <span class="inline-flex items-center gap-space-xs bg-surface-container-highest/15 px-space-sm py-1 rounded-full font-label-eyebrow text-body-xs font-semibold uppercase tracking-wider text-surface-bright">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok inline-block"></span>
-                                    <span>Online</span>
+                    <!-- Panel 2: Admin 2 (Teknis & Armada) -->
+                    <div id="admin-teknis" class="bg-[#17151A] text-white border-t-[3px] border-t-white/15 p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-7 scroll-mt-24">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 pb-5 border-b border-white/10">
+                                <span class="inline-flex items-center gap-2 font-mono text-[0.68rem] font-bold uppercase tracking-[0.14em] text-white/90">
+                                    <span class="w-2 h-2 rounded-full bg-status-ok"></span>
+                                    ONLINE · KOORDINASI YARD
                                 </span>
-                                <span class="font-label-eyebrow text-body-xs font-bold tracking-[0.2em] uppercase text-primary-container">
-                                    TIM TEKNIS
-                                </span>
+                                <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-primary-container">CH-02 / TIM TEKNIS</span>
                             </div>
-                            <div class="flex flex-col">
-                                <h3 class="font-headline-sm text-headline-sm text-on-primary tracking-wider uppercase">
-                                    ADMIN 2 — TEKNIS &amp; ARMADA LAPANGAN
-                                </h3>
-                                <a class="font-metric-stat text-metric-stat text-on-primary font-bold tracking-tight mt-space-xs hover:text-primary-container transition-colors" href="tel:+6282188253433">
-                                    +62 821-8825-3433
-                                </a>
+
+                            <div class="mt-6">
+                                <p class="font-mono text-[0.72rem] font-bold uppercase tracking-[0.12em] text-white/55">Admin 2 — Teknis &amp; Armada Lapangan</p>
+                                <a href="tel:+6282188253433" class="block font-headline-lg text-white hover:text-primary-container transition-colors tracking-wide leading-none mt-2" style="font-size: clamp(2.1rem, 3.6vw, 3rem); font-variant-numeric: tabular-nums;">+62 821-8825-3433</a>
+                                <p class="font-body-base text-[0.9rem] text-white/70 leading-relaxed mt-3 max-w-lg">
+                                    Penjadwalan armada pengiriman, pengecekan teknis lapangan, bantuan bongkar pasang, dan penjemputan unit kembali ke yard.
+                                </p>
                             </div>
-                            <p class="font-body-base text-body-base text-surface-container-high/85 leading-relaxed">
-                                Penjadwalan armada pengiriman, bongkar pasang &amp; penjemputan alat di lokasi.
-                            </p>
+
+                            <div class="grid grid-cols-2 gap-3 mt-6 pt-5 border-t border-white/10">
+                                <div>
+                                    <span class="block font-mono text-[0.62rem] uppercase tracking-[0.12em] text-white/40">MOBILISASI</span>
+                                    <span class="block font-body-xs text-[0.8rem] font-semibold text-white/90 mt-1">Jadwal Truk &amp; Pickup</span>
+                                </div>
+                                <div>
+                                    <span class="block font-mono text-[0.62rem] uppercase tracking-[0.12em] text-white/40">DUKUNGAN LAPANGAN</span>
+                                    <span class="block font-body-xs text-[0.8rem] font-semibold text-white/90 mt-1">Bongkar Pasang &amp; Teknis</span>
+                                </div>
+                            </div>
                         </div>
-                        <div class="pt-space-sm">
-                            <a class="inline-flex items-center justify-center gap-space-xs bg-primary-container text-charcoal px-space-lg py-space-sm rounded-full font-label-btn text-label-btn hover:bg-yellow-hover transition-all shadow-[0_8px_20px_rgba(243,194,67,0.3)] w-full sm:w-auto" href="https://wa.me/6282188253433?text=Halo%20Admin%202%20Regina%20Al%20Barakah,%20saya%20ingin%20koordinasi%20teknis%20dan%20jadwal%20armada%20lapangan." rel="noopener noreferrer" target="_blank">
-                                <span class="material-symbols-outlined text-[20px]">chat</span>
-                                <span>Chat Admin 2 via WhatsApp</span>
+
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                            <a href="https://wa.me/6282188253433?text=Halo%20Admin%202%20Regina%20Al%20Barakah,%20saya%20ingin%20koordinasi%20teknis%20dan%20jadwal%20armada%20lapangan." target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between gap-4 w-full sm:w-auto h-[46px] pl-5 pr-1.5 bg-white hover:bg-[#F5F5F7] text-[#17151A] rounded-[7px] border border-white/15 shadow-[0_8px_20px_rgba(0,0,0,0.28)] transition-all hover:-translate-y-0.5">
+                                <span class="font-body-xs text-[0.8rem] font-bold uppercase tracking-[0.06em] leading-none">Chat Admin 2 via WhatsApp</span>
+                                <span class="w-[34px] h-[34px] rounded-[5px] bg-[#17151A] text-primary-container inline-flex items-center justify-center shrink-0">
+                                    <svg class="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                                        <path d="M7 17L17 7M9 7h8v8"></path>
+                                    </svg>
+                                </span>
                             </a>
+                            <span class="font-mono text-[0.66rem] uppercase tracking-[0.12em] text-white/45">Armada Bau-Bau &amp; Sultra</span>
                         </div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg bg-surface-container-lowest p-space-xl rounded-[2px] shadow-[0_10px_30px_rgba(10,10,10,0.07)] scroll-mt-24" id="lokasi-yard">
-                    <div class="lg:col-span-6 flex flex-col justify-between gap-space-lg pr-0 lg:pr-space-md">
-                        <div class="flex flex-col gap-space-sm">
-                            <div class="flex items-center gap-space-xs text-primary font-label-eyebrow text-body-xs font-semibold uppercase tracking-wider">
-                                <span class="material-symbols-outlined text-[18px]">warehouse</span>
-                                <span>LOKASI YARD &amp; KANTOR PUSAT</span>
-                            </div>
-                            <h3 class="font-headline-md text-headline-md text-charcoal uppercase tracking-wide">PUSAT LOGISTIK &amp; WORKSHOP SCAFFOLDING</h3>
-                            <p class="font-body-base text-body-base text-charcoal font-semibold flex items-center gap-1.5">
-                                <span class="material-symbols-outlined text-primary text-[20px]">pin_drop</span>
-                                <span>Kawasan Yard Baru, Kota Bau-Bau, Sulawesi Tenggara</span>
-                            </p>
-                            <p class="font-body-sm text-body-sm text-text-muted leading-relaxed">Akses mudah untuk truk logistik dan penjemputan material langsung. Lokasi strategis menjangkau Kota Bau-Bau, Kab. Buton, Buton Selatan, Buton Tengah, hingga penyeberangan Muna tanpa hambatan tonase.</p>
-                        </div>
+        <!-- SECTION 3B: LOKASI YARD & KANTOR PUSAT (ARCHITECTURAL DOSSIER) -->
+        <section class="w-full py-14 sm:py-16 lg:py-20 bg-white border-b border-charcoal/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="lokasi-yard" class="bg-white border border-charcoal/12 rounded-[10px] overflow-hidden shadow-[0_14px_34px_rgba(23,21,26,0.06)] scroll-mt-24">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                        <!-- Panel Kiri: Informasi & Ledger Operasional -->
+                        <div class="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-7">
+                            <div>
+                                <div class="inline-flex items-center gap-2.5 mb-3">
+                                    <span class="w-5 h-[2px] bg-primary-container"></span>
+                                    <span class="font-mono text-[0.7rem] font-bold uppercase tracking-[0.16em] text-charcoal/65">02 — LOKASI YARD &amp; KANTOR PUSAT</span>
+                                </div>
 
-                        <div class="flex flex-col divide-y divide-line border-t border-b border-line my-1">
-                            <div class="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Email Resmi</span>
-                                <a class="font-body-sm text-body-sm font-semibold text-charcoal hover:text-primary transition-colors" href="mailto:rulbtn5@gmail.com">rulbtn5@gmail.com</a>
-                            </div>
-                            <div class="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Jam Operasional Gudang</span>
-                                <span class="font-body-sm text-body-sm font-semibold text-charcoal">Senin – Sabtu | 08:00 – 17:00 WITA</span>
-                            </div>
-                            <div class="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                                <span class="font-body-sm text-body-xs font-semibold text-text-muted uppercase tracking-wider">Layanan Darurat</span>
-                                <div class="flex items-center gap-1.5 text-status-ok font-semibold text-body-sm">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok inline-block shadow-[0_0_6px_#2E9E5B]"></span>
-                                    <span>Emergency Proyek: 24 Jam Siaga</span>
+                                <h2 class="font-headline-lg text-charcoal uppercase leading-[0.96] tracking-wide" style="font-size: clamp(2rem, 3.6vw, 2.85rem);">PUSAT LOGISTIK &amp; WORKSHOP SCAFFOLDING</h2>
+
+                                <div class="mt-4 flex items-start gap-2.5 text-charcoal">
+                                    <svg class="text-[#9A6B06] shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10Z"></path>
+                                        <circle cx="12" cy="11" r="2"></circle>
+                                    </svg>
+                                    <span class="font-body-base text-[0.92rem] font-semibold leading-snug">Kawasan Yard Baru, Kota Bau-Bau, Sulawesi Tenggara</span>
+                                </div>
+
+                                <p class="font-body-base text-[0.875rem] text-charcoal/70 leading-relaxed mt-3">
+                                    Akses mudah untuk truk logistik dan penjemputan material langsung. Lokasi strategis menjangkau Kota Bau-Bau, Kab. Buton, Buton Selatan, Buton Tengah, hingga penyeberangan Muna tanpa hambatan tonase.
+                                </p>
+
+                                <!-- Ledger Data Operasional -->
+                                <div class="mt-6 border-y border-charcoal/10 divide-y divide-charcoal/10">
+                                    <div class="py-3.5 flex items-center justify-between gap-4">
+                                        <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-charcoal/55">EMAIL RESMI</span>
+                                        <a href="mailto:rulbtn5@gmail.com" class="font-body-xs text-[0.84rem] font-semibold text-charcoal hover:text-[#9A6B06] transition-colors">rulbtn5@gmail.com</a>
+                                    </div>
+                                    <div class="py-3.5 flex items-center justify-between gap-4">
+                                        <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-charcoal/55">JAM OPERASIONAL</span>
+                                        <span class="font-body-xs text-[0.84rem] font-semibold text-charcoal text-right">Senin – Sabtu · 08:00 – 17:00 WITA</span>
+                                    </div>
+                                    <div class="py-3.5 flex items-center justify-between gap-4">
+                                        <span class="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-charcoal/55">LAYANAN DARURAT</span>
+                                        <span class="inline-flex items-center gap-2 font-body-xs text-[0.84rem] font-semibold text-[#237A46] text-right">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-status-ok shrink-0"></span>
+                                            Emergency Proyek: 24 Jam Siaga
+                                        </span>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
-                        <div>
-                            <a class="inline-flex items-center justify-center gap-2 bg-charcoal text-surface-container-lowest px-space-lg py-space-sm rounded-full font-label-btn text-label-btn hover:bg-black transition-all shadow-[0_10px_25px_rgba(0,0,0,0.18)]" href="https://maps.google.com/?q=Bau-Bau,Sulawesi+Tenggara" rel="noopener noreferrer" target="_blank">
-                                <span>Buka Petunjuk Arah Google Maps ↗</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="lg:col-span-6 flex flex-col gap-3">
-                        <div class="relative w-full rounded-[2px] overflow-hidden border border-line bg-surface-container-high shadow-sm">
-                            <div class="flex items-center justify-between px-3.5 py-2 bg-charcoal text-surface-container-lowest border-b border-white/10">
-                                <div class="flex items-center gap-2">
-                                    <span class="w-2 h-2 rounded-full bg-status-ok shadow-[0_0_6px_#2E9E5B]"></span>
-                                    <span class="font-body-xs text-[0.7rem] font-bold uppercase tracking-wider text-primary-container">LIVE MAP • KAWASAN YARD BARU BAU-BAU</span>
-                                </div>
-                                <span class="font-mono text-[0.68rem] text-surface-container-high/80 uppercase tracking-widest hidden sm:inline">NAVIGASI GPS AKTIF</span>
-                            </div>
-                            <div class="relative w-full aspect-video min-h-[260px] bg-surface-container">
-                                <iframe allowfullscreen="" class="w-full h-full border-0 absolute inset-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Bau-Bau,+Sulawesi+Tenggara&amp;output=embed" title="Peta Lokasi Yard Regina Al Barakah Bau-Bau"></iframe>
+                            <!-- Tombol Split-Cap Google Maps -->
+                            <div>
+                                <a href="https://maps.google.com/?q=Bau-Bau,Sulawesi+Tenggara" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between gap-4 w-full sm:w-auto h-[46px] pl-5 pr-1.5 bg-[#17151A] hover:bg-[#26232B] text-white rounded-[7px] border border-[#17151A] shadow-[0_10px_24px_rgba(23,21,26,0.16)] transition-all hover:-translate-y-0.5">
+                                    <span class="font-body-xs text-[0.8rem] font-bold uppercase tracking-[0.06em] leading-none">Buka Petunjuk Arah Maps</span>
+                                    <span class="w-[34px] h-[34px] rounded-[5px] bg-primary-container text-[#17151A] inline-flex items-center justify-center shrink-0">
+                                        <svg class="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                                            <path d="M7 17L17 7M9 7h8v8"></path>
+                                        </svg>
+                                    </span>
+                                </a>
                             </div>
                         </div>
-                        <div class="flex items-center justify-between text-body-xs text-text-muted px-1">
-                            <span class="flex items-center gap-1.5 font-medium">
-                                <span class="material-symbols-outlined text-[16px] text-primary">local_shipping</span>
-                                <span>Akses Tronton &amp; Truk Colt Diesel Terbuka</span>
-                            </span>
-                            <a class="text-primary font-semibold hover:underline inline-flex items-center gap-1" href="https://maps.google.com/?q=Bau-Bau,Sulawesi+Tenggara" rel="noopener noreferrer" target="_blank">
-                                <span>Lihat Rute di Maps</span>
-                                <span class="material-symbols-outlined text-[14px]">open_in_new</span>
-                            </a>
+
+                        <!-- Panel Kanan: Edge-to-Edge Precision Map Frame -->
+                        <div class="lg:col-span-7 flex flex-col border-t lg:border-t-0 lg:border-l border-charcoal/10 bg-[#F8F8FA]">
+                            <!-- Top Telemetry Bar -->
+                            <div class="h-11 px-4 sm:px-5 bg-[#17151A] text-white flex items-center justify-between gap-3">
+                                <span class="inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-white/90">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-status-ok"></span>
+                                    LIVE MAP · KAWASAN YARD BARU BAU-BAU
+                                </span>
+                                <span class="font-mono text-[0.64rem] font-semibold uppercase tracking-[0.14em] text-primary-container hidden sm:inline">NAVIGASI GPS AKTIF</span>
+                            </div>
+
+                            <!-- Map Container -->
+                            <div class="relative flex-1 min-h-[320px] lg:min-h-[420px] bg-[#E8ECF0]">
+                                <iframe
+                                    title="Peta Lokasi Yard Regina Al Barakah Bau-Bau"
+                                    src="https://www.google.com/maps?q=Bau-Bau,+Sulawesi+Tenggara&amp;output=embed"
+                                    class="absolute inset-0 w-full h-full border-0"
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+
+                            <!-- Bottom Logistics Bar -->
+                            <div class="px-4 sm:px-5 py-3 bg-[#F8F8FA] border-t border-charcoal/10 flex flex-wrap items-center justify-between gap-3">
+                                <span class="inline-flex items-center gap-2 font-body-xs text-[0.76rem] font-medium text-charcoal/75">
+                                    <svg class="text-charcoal/65 shrink-0" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M10 17h4V5H2v12h3"></path>
+                                        <path d="M20 17h2v-5l-3-4h-5v9h2"></path>
+                                        <circle cx="7.5" cy="17.5" r="2.5"></circle>
+                                        <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                                    </svg>
+                                    Akses Tronton &amp; Truk Colt Diesel Terbuka
+                                </span>
+                                <a href="https://maps.google.com/?q=Bau-Bau,Sulawesi+Tenggara" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-[0.68rem] font-bold uppercase tracking-[0.1em] text-charcoal hover:text-[#9A6B06] transition-colors">
+                                    <span>Lihat Rute di Maps</span>
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+                                        <path d="M7 17L17 7M9 7h8v8"></path>
+                                    </svg>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
