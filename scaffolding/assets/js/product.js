@@ -242,5 +242,68 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
+    // Hero Editorial Masked Headline & Metric Count-Up (Seragam dengan Tentang Kami & Kontak)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const heroHeading = document.querySelector('main section:first-of-type .max-w-3xl > h1');
+
+    if (heroHeading && !reduceMotion) {
+        const rawHeading = heroHeading.textContent.trim();
+        const words = rawHeading.split(/\s+/).filter(Boolean);
+
+        if (words.length) {
+            heroHeading.setAttribute('aria-label', rawHeading);
+            heroHeading.textContent = '';
+
+            words.forEach((word, idx) => {
+                const mask = document.createElement('span');
+                mask.className = 'rab-word-mask';
+                mask.setAttribute('aria-hidden', 'true');
+
+                const inner = document.createElement('span');
+                inner.className = 'rab-word-inner';
+                inner.style.setProperty('--rab-word-delay', `${150 + idx * 65}ms`);
+                inner.textContent = word;
+
+                mask.appendChild(inner);
+                heroHeading.appendChild(mask);
+
+                if (idx < words.length - 1) {
+                    heroHeading.appendChild(document.createTextNode(' '));
+                }
+            });
+        }
+    }
+
+    const heroMetric = document.querySelector('main section:first-of-type .grid > a:first-child .font-headline-lg');
+    if (heroMetric && !reduceMotion) {
+        const raw = heroMetric.textContent.trim();
+        const match = raw.match(/^([\d.]+)(.*)$/);
+
+        if (match) {
+            const target = parseInt(match[1].replace(/\./g, ''), 10);
+            const suffix = match[2] || '';
+            const duration = 900;
+
+            if (!isNaN(target) && target > 0) {
+                setTimeout(() => {
+                    const startTime = performance.now();
+                    const tick = (now) => {
+                        const elapsed = Math.min(1, (now - startTime) / duration);
+                        const eased = 1 - Math.pow(1 - elapsed, 3);
+                        const current = Math.max(1, Math.round(target * eased));
+                        heroMetric.textContent = current + suffix;
+
+                        if (elapsed < 1) {
+                            requestAnimationFrame(tick);
+                        } else {
+                            heroMetric.textContent = raw;
+                        }
+                    };
+                    requestAnimationFrame(tick);
+                }, 460);
+            }
+        }
+    }
+
     waitForTailwindLayout();
 });
