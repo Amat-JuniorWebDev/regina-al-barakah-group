@@ -1415,12 +1415,208 @@
   animation: anim-faq-open 0.28s ease-out both;
 }
 
+/* Hero Architectural Entrance (Seragam dengan Tentang Kami & Kontak) */
+@keyframes rabHeroBackdrop {
+    from {
+        transform: scale(1.05);
+        opacity: 0.24;
+    }
+    to {
+        transform: scale(1);
+        opacity: 0.38;
+    }
+}
+
+@keyframes rabHeroWatermark {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(1.06);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+@keyframes rabHeroWordMask {
+    from {
+        opacity: 0;
+        transform: translateY(112%);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+@keyframes rabHeroSubtitle {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+        letter-spacing: 0.45em;
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        letter-spacing: 0.35em;
+    }
+}
+
+@keyframes rabHeroRise {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rabHeroBadgeWipe {
+    from {
+        clip-path: inset(0 100% 0 0 round 6px);
+        opacity: 0;
+    }
+    to {
+        clip-path: inset(0 0 0 0 round 6px);
+        opacity: 1;
+    }
+}
+
+@keyframes rabHeroCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes rabHeroLineDraw {
+    from {
+        transform: scaleX(0);
+        opacity: 0;
+    }
+    to {
+        transform: scaleX(1);
+        opacity: 1;
+    }
+}
+
+.hero {
+    overflow: clip;
+}
+
+.hero .hero-bg {
+    animation: rabHeroBackdrop 1.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    will-change: transform, opacity;
+}
+
+.hero .hero-watermark {
+    animation: rabHeroWatermark 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.04s both;
+    will-change: transform, opacity;
+}
+
+.hero .hero-h1 {
+    animation: none;
+}
+
+.rab-word-mask {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+    padding-top: 0.04em;
+    padding-bottom: 0.08em;
+    margin-top: -0.04em;
+    margin-bottom: -0.08em;
+}
+
+.rab-word-inner {
+    display: inline-block;
+    animation: rabHeroWordMask 0.82s cubic-bezier(0.16, 1, 0.3, 1) var(--rab-word-delay, 0ms) both;
+    will-change: transform, opacity;
+}
+
+.hero .hero-subtitle {
+    animation: rabHeroSubtitle 0.72s cubic-bezier(0.16, 1, 0.3, 1) 0.34s both;
+}
+
+.hero .hero-cta-pill {
+    position: relative;
+    overflow: hidden;
+    animation: rabHeroRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.36s backwards;
+}
+
+.hero .hero-cta-pill::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.38) 50%, transparent 75%);
+    transform: translateX(-130%);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    pointer-events: none;
+}
+
+.hero .hero-cta-pill:hover::before {
+    transform: translateX(130%);
+}
+
+.hero .hero-cta-meta {
+    animation: rabHeroBadgeWipe 0.68s cubic-bezier(0.16, 1, 0.3, 1) 0.42s both;
+    will-change: clip-path, opacity;
+}
+
+.hero .hero-bento-card:nth-child(1) {
+    animation: rabHeroCardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.46s backwards;
+}
+
+.hero .hero-bento-card:nth-child(2) {
+    animation: rabHeroCardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.56s backwards;
+}
+
+.hero .hero-bento-card:nth-child(3) {
+    animation: rabHeroCardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.66s backwards;
+}
+
+.hero .hero-bento-stepper .hero-bento-line {
+    transform-origin: left center;
+}
+
+.hero .hero-bento-stepper .hero-bento-line:nth-child(2) {
+    animation: rabHeroLineDraw 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.8s backwards;
+}
+
+.hero .hero-bento-stepper .hero-bento-line:nth-child(4) {
+    animation: rabHeroLineDraw 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.94s backwards;
+}
+
+.hero .hero-bento-card--wide img {
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero .hero-bento-card--wide:hover img {
+    transform: scale(1.05);
+}
+
 /* 9. AKSESIBILITAS (Matikan animasi otomatis jika user mengaktifkan Reduce Motion) */
 @media (prefers-reduced-motion: reduce) {
   .hero-h1,
   .hero-subtitle,
   .hero-bottom-left,
   .hero-bottom-right .highlight-card,
+  .hero .hero-bg,
+  .hero .hero-watermark,
+  .rab-word-inner,
+  .hero .hero-subtitle,
+  .hero .hero-cta-pill,
+  .hero .hero-cta-meta,
+  .hero .hero-bento-card,
+  .hero .hero-bento-stepper .hero-bento-line {
+        animation: none !important;
+    }
   .status-dot,
   .floating-wa::after,
   .spec-card.is-swapping,

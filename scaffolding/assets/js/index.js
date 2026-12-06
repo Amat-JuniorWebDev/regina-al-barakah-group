@@ -183,4 +183,72 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  // 5. Hero Editorial Masked Headline & Metric Count-Up (Seragam dengan Tentang Kami & Kontak)
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const heroHeading = document.querySelector('.hero .hero-h1');
+
+  if (heroHeading && !reduceMotion) {
+    const rawHeading = heroHeading.textContent.trim();
+    const words = rawHeading.split(/\s+/).filter(Boolean);
+
+    if (words.length) {
+      heroHeading.setAttribute('aria-label', rawHeading);
+      heroHeading.textContent = '';
+
+      words.forEach((word, idx) => {
+        const mask = document.createElement('span');
+        mask.className = 'rab-word-mask';
+        mask.setAttribute('aria-hidden', 'true');
+
+        const inner = document.createElement('span');
+        inner.className = 'rab-word-inner';
+        inner.style.setProperty('--rab-word-delay', `${120 + idx * 75}ms`);
+        inner.textContent = word;
+
+        mask.appendChild(inner);
+        heroHeading.appendChild(mask);
+
+        if (idx < words.length - 1) {
+          heroHeading.appendChild(document.createTextNode(' '));
+        }
+      });
+    }
+  }
+
+  const heroMetric = document.querySelector('.hero .hero-bento-metric');
+  if (heroMetric && !reduceMotion) {
+    const raw = heroMetric.textContent.trim();
+    const match = raw.match(/^([\d.]+)(.*)$/);
+
+    if (match) {
+      const target = parseInt(match[1].replace(/\./g, ''), 10);
+      const suffix = match[2] || '';
+      const useDot = match[1].includes('.');
+      const duration = 1050;
+
+      if (!isNaN(target) && target > 0) {
+        setTimeout(() => {
+          const startTime = performance.now();
+          const tick = (now) => {
+            const elapsed = Math.min(1, (now - startTime) / duration);
+            const eased = 1 - Math.pow(1 - elapsed, 3);
+            const current = Math.round(target * eased);
+            const formatted = useDot
+              ? current.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.')
+              : current.toString();
+
+            heroMetric.textContent = formatted + suffix;
+
+            if (elapsed < 1) {
+              requestAnimationFrame(tick);
+            } else {
+              heroMetric.textContent = raw;
+            }
+          };
+          requestAnimationFrame(tick);
+        }, 460);
+      }
+    }
+  }
 });
