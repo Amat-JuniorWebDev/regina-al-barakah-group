@@ -202,6 +202,36 @@
             });
         }
 
+        // 3b. Hero Metric Count-Up (< 15 MNT)
+        const heroMetric = document.querySelector('main section:first-of-type .grid > a:first-child .font-headline-lg');
+        if (heroMetric && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const raw = heroMetric.textContent.trim();
+            const match = raw.match(/^([^\d]*)(\d+)(.*)$/);
+            if (match) {
+                const prefix = match[1];
+                const target = parseInt(match[2], 10);
+                const suffix = match[3];
+                const duration = 950;
+
+                setTimeout(() => {
+                    const startTime = performance.now();
+                    const tick = (now) => {
+                        const elapsed = Math.min(1, (now - startTime) / duration);
+                        const eased = 1 - Math.pow(1 - elapsed, 3);
+                        const current = Math.max(1, Math.round(target * eased));
+                        heroMetric.textContent = prefix + current + suffix;
+
+                        if (elapsed < 1) {
+                            requestAnimationFrame(tick);
+                        } else {
+                            heroMetric.textContent = raw;
+                        }
+                    };
+                    requestAnimationFrame(tick);
+                }, 460);
+            }
+        }
+
         // 4. Architectural Stack Reveal (Referensi: stack)
         const revealSelectors = [
             'main section:nth-of-type(2) .grid > div',
