@@ -355,7 +355,19 @@ main section:first-of-type .grid > a:nth-child(3):hover img {
     }
 }
 
-main section:first-of-type > div:first-child img,
+@media (prefers-reduced-motion: reduce) {
+    main .rab-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    main .bg-status-ok,
+    .chip-item.is-toggled,
+    .rab-shake,
+    .rab-btn-spinner,
+    .rab-btn-check path,
+    main section:first-of-type > div:first-child img,
     main section:first-of-type .max-w-3xl > div,
     main section:first-of-type .max-w-3xl > div > span:last-child,
     .rab-word-inner,
@@ -367,3 +379,4 @@ main section:first-of-type > div:first-child img,
     main section:first-of-type .grid > a:nth-child(3) span.h-px {
         animation: none !important;
     }
+}
