@@ -24,11 +24,11 @@ main > :last-child {
     top: 0;
     left: 0;
     width: 100%;
-    height: 2px;
+    height: 3px;
     background-color: #F3C243;
     transform: scaleX(0);
     transform-origin: left center;
-    z-index: 60;
+    z-index: 9999;
     pointer-events: none;
     transition: transform 0.08s linear;
 }
@@ -39,49 +39,49 @@ main > :last-child {
         box-shadow: 0 0 0 0 rgba(46, 158, 91, 0.55);
     }
     50% {
-        box-shadow: 0 0 0 5px rgba(46, 158, 91, 0);
+        box-shadow: 0 0 0 6px rgba(46, 158, 91, 0);
     }
 }
 
 main section:first-of-type .bg-status-ok {
-    animation: rabStatusPulse 2.4s ease-in-out infinite;
+    animation: rabStatusPulse 2.2s ease-in-out infinite;
 }
 
 /* 3. Architectural Stack Reveal (Referensi: stack) */
-.rab-reveal {
+main .rab-reveal {
     opacity: 0;
-    transform: translateY(14px);
-    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-                transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-    transition-delay: var(--rab-delay, 0ms);
+    transform: translateY(22px);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--rab-delay, 0ms),
+                transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) var(--rab-delay, 0ms),
+                background-color 0.2s ease 0ms,
+                border-color 0.2s ease 0ms !important;
     will-change: opacity, transform;
 }
 
-.rab-reveal.is-visible {
+main .rab-reveal.is-visible {
     opacity: 1;
     transform: translateY(0);
 }
 
 /* 4. Checkmark SVG Stroke Draw (Referensi: check) */
-.rab-check-draw {
+main .rab-check-draw {
     stroke-dasharray: 24;
     stroke-dashoffset: 24;
-    transition: stroke-dashoffset 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+    transition: stroke-dashoffset 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.25s !important;
 }
 
-.is-visible .rab-check-draw,
-.rab-check-draw.is-drawn {
+main .is-visible .rab-check-draw {
     stroke-dashoffset: 0;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .rab-reveal {
+    main .rab-reveal {
         opacity: 1 !important;
         transform: none !important;
         transition: none !important;
     }
 
-    .rab-check-draw {
+    main .rab-check-draw {
         stroke-dashoffset: 0 !important;
         transition: none !important;
     }

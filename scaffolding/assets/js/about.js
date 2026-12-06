@@ -79,15 +79,10 @@
             requestAnimationFrame(tick);
         };
 
-        // 4. SVG Checkmark Draw (Referensi: check)
-        document.querySelectorAll('main svg path[d*="12.2l2 2"]').forEach((pathEl) => {
-            pathEl.classList.add('rab-check-draw');
-        });
-
-        // 5. Architectural Stagger Reveal (Referensi: stack)
+        // 4. Architectural Stagger Reveal & Checkmark Draw (Referensi: stack & check)
         const revealSelectors = [
             'main section:nth-of-type(2) .grid > div',
-            '#profil .grid > div',
+            '#profil .grid:first-of-type > div',
             '#visi-misi .divide-y > div',
             '#prinsip .grid > div',
             '#keunggulan .divide-y > div',
@@ -97,41 +92,57 @@
         const revealTargets = [];
         revealSelectors.forEach((selector) => {
             document.querySelectorAll(selector).forEach((el, idx) => {
+                if (el.classList.contains('rab-reveal')) return;
                 el.classList.add('rab-reveal');
-                el.style.setProperty('--rab-delay', `${(idx % 4) * 70}ms`);
+                el.style.setProperty('--rab-delay', `${(idx % 4) * 80}ms`);
+
+                el.querySelectorAll('svg path[d*="12.2l2 2"]').forEach((pathEl) => {
+                    pathEl.classList.add('rab-check-draw');
+                });
+
                 revealTargets.push(el);
             });
         });
+
+        const showElement = (target) => {
+            if (target.classList.contains('is-visible')) return;
+            target.classList.add('is-visible');
+
+            const metricEl = target.querySelector('.font-headline-lg');
+            if (metricEl) animateCounter(metricEl);
+        };
+
+        const checkVisibleOnScroll = () => {
+            const triggerBottom = window.innerHeight * 0.94;
+            revealTargets.forEach((el) => {
+                if (el.classList.contains('is-visible')) return;
+                const rect = el.getBoundingClientRect();
+                if (rect.top < triggerBottom && rect.bottom > 0) {
+                    showElement(el);
+                }
+            });
+        };
 
         if ('IntersectionObserver' in window) {
             const observer = new IntersectionObserver(
                 (entries) => {
                     entries.forEach((entry) => {
                         if (!entry.isIntersecting) return;
-                        const target = entry.target;
-                        target.classList.add('is-visible');
-
-                        const metricEl = target.querySelector('.font-headline-lg');
-                        if (metricEl) animateCounter(metricEl);
-
-                        observer.unobserve(target);
+                        showElement(entry.target);
+                        observer.unobserve(entry.target);
                     });
                 },
-                { threshold: 0.14, rootMargin: '0px 0px -30px 0px' }
+                { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
             );
 
-            revealTargets.forEach((el) => observer.observe(el));
+            requestAnimationFrame(() => {
+                revealTargets.forEach((el) => observer.observe(el));
+                checkVisibleOnScroll();
+            });
 
-            // Fallback pengaman agar elemen tidak pernah tertahan tersembunyi
-            setTimeout(() => {
-                revealTargets.forEach((el) => {
-                    if (!el.classList.contains('is-visible')) {
-                        el.classList.add('is-visible');
-                    }
-                });
-            }, 2200);
+            window.addEventListener('scroll', checkVisibleOnScroll, { passive: true });
         } else {
-            revealTargets.forEach((el) => el.classList.add('is-visible'));
+            revealTargets.forEach((el) => showElement(el));
         }
     };
 
