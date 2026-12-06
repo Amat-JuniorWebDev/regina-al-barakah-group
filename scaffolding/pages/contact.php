@@ -423,15 +423,36 @@ require_once __DIR__ . '/../includes/header.php';
                             </div>
 
                             <!-- Map Container -->
-                            <div class="relative flex-1 min-h-[320px] lg:min-h-[420px] bg-[#E8ECF0]">
+                            <div class="relative flex-1 min-h-[320px] lg:min-h-[420px] bg-[#E8ECF0] overflow-hidden">
                                 <iframe
                                     title="Peta Lokasi Regina Al Barakah Group Bau-Bau"
                                     src="https://maps.google.com/maps?q=-5.468509,122.621877&amp;ll=-5.468509,122.621877&amp;z=17&amp;output=embed"
                                     class="absolute inset-0 w-full h-full border-0"
                                     loading="lazy"
                                     referrerpolicy="no-referrer-when-downgrade"
-                                    allowfullscreen>
-                                </iframe>
+                                    allowfullscreen
+                                ></iframe>
+
+                                <!-- Tombol Langsung ke Live Location / Google Maps -->
+                                <a
+                                    href="https://maps.app.goo.gl/GXWcSESHvBGnGyS6A"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="absolute bottom-4 right-4 z-10 inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#17151A] text-[#F3C243] text-xs font-semibold tracking-wide shadow-lg hover:bg-[#26232B] transition"
+                                >
+                                    <span>Buka di Google Maps</span>
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        class="w-4 h-4"
+                                        fill="none"
+                                        viewBox="0 0 24 24"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                    >
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7m0 0v7m0-7L10 14" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 10v11h11" />
+                                    </svg>
+                                </a>
                             </div>
 
                             <!-- Bottom Logistics Bar -->
