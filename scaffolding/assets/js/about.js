@@ -79,6 +79,12 @@
             requestAnimationFrame(tick);
         };
 
+        // 3b. Hero Metric Count-Up (5+ THN)
+        const heroMetric = document.querySelector('main section:first-of-type .grid > a:first-child .font-headline-lg');
+        if (heroMetric && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            setTimeout(() => animateCounter(heroMetric), 460);
+        }
+
         // 4. Architectural Stagger Reveal & Checkmark Draw (Referensi: stack & check)
         const revealSelectors = [
             'main section:nth-of-type(2) .grid > div',

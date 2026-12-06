@@ -74,6 +74,124 @@ main .is-visible .rab-check-draw {
     stroke-dashoffset: 0;
 }
 
+/* 5. Hero Architectural Entrance & Micro-Interactions */
+@keyframes rabHeroBackdrop {
+    from {
+        transform: scale(1.06);
+        opacity: 0.72;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes rabHeroRise {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rabHeroCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes rabHeroLineDraw {
+    from {
+        transform: scaleX(0);
+        opacity: 0;
+    }
+    to {
+        transform: scaleX(1);
+        opacity: 1;
+    }
+}
+
+main section:first-of-type > div:first-child img {
+    animation: rabHeroBackdrop 1.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    will-change: transform, opacity;
+}
+
+main section:first-of-type .max-w-3xl > div {
+    animation: rabHeroRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s backwards;
+}
+
+main section:first-of-type .max-w-3xl > h1 {
+    animation: rabHeroRise 0.68s cubic-bezier(0.22, 1, 0.36, 1) 0.14s backwards;
+}
+
+main section:first-of-type .max-w-3xl > p {
+    animation: rabHeroRise 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.24s backwards;
+}
+
+main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > a {
+    position: relative;
+    overflow: hidden;
+    animation: rabHeroRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.32s backwards;
+}
+
+main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > a::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.38) 50%, transparent 75%);
+    transform: translateX(-130%);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    pointer-events: none;
+}
+
+main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > a:hover::before {
+    transform: translateX(130%);
+}
+
+main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > nav {
+    animation: rabHeroRise 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.38s backwards;
+}
+
+main section:first-of-type .grid > a:nth-child(1) {
+    animation: rabHeroCardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.44s backwards;
+}
+
+main section:first-of-type .grid > a:nth-child(2) {
+    animation: rabHeroCardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.54s backwards;
+}
+
+main section:first-of-type .grid > a:nth-child(3) {
+    animation: rabHeroCardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.64s backwards;
+}
+
+main section:first-of-type .grid > a:nth-child(3) span.h-px {
+    transform-origin: left center;
+}
+
+main section:first-of-type .grid > a:nth-child(3) span.h-px:nth-child(2) {
+    animation: rabHeroLineDraw 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.78s backwards;
+}
+
+main section:first-of-type .grid > a:nth-child(3) span.h-px:nth-child(4) {
+    animation: rabHeroLineDraw 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.92s backwards;
+}
+
+main section:first-of-type .grid > a:nth-child(3) img {
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+main section:first-of-type .grid > a:nth-child(3):hover img {
+    transform: scale(1.05);
+}
+
 @media (prefers-reduced-motion: reduce) {
     main .rab-reveal {
         opacity: 1 !important;
@@ -90,3 +208,14 @@ main .is-visible .rab-check-draw {
         animation: none !important;
     }
 }
+
+main section:first-of-type > div:first-child img,
+    main section:first-of-type .max-w-3xl > div,
+    main section:first-of-type .max-w-3xl > h1,
+    main section:first-of-type .max-w-3xl > p,
+    main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > a,
+    main section:first-of-type .relative.z-10 > div:nth-child(2) > div:first-child > nav,
+    main section:first-of-type .grid > a,
+    main section:first-of-type .grid > a:nth-child(3) span.h-px {
+        animation: none !important;
+    }
