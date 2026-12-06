@@ -426,7 +426,7 @@ require_once __DIR__ . '/../includes/header.php';
                             <div class="relative flex-1 min-h-[320px] lg:min-h-[420px] bg-[#E8ECF0]">
                                 <iframe
                                     title="Peta Lokasi Regina Al Barakah Group Bau-Bau"
-                                    src="https://maps.google.com/maps?q=Regina+Al+Barakah+Group,+BTN+Medy+Brata,+Jl.+Pahlawan+Blk.+A+No.11,+Bukit+Wolio+Indah,+Kec.+Wolio,+Kota+Bau-Bau,+Sulawesi+Tenggara+93711&amp;z=16&amp;output=embed"
+                                    src="https://maps.google.com/maps?q=-5.468509,122.621877&amp;ll=-5.468509,122.621877&amp;z=17&amp;output=embed"
                                     class="absolute inset-0 w-full h-full border-0"
                                     loading="lazy"
                                     referrerpolicy="no-referrer-when-downgrade"
