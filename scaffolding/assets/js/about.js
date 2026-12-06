@@ -79,6 +79,36 @@
             requestAnimationFrame(tick);
         };
 
+        // 3a. Hero Editorial Masked Headline Reveal
+        const heroHeading = document.querySelector('main section:first-of-type .max-w-3xl > h1');
+        if (heroHeading && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const rawHeading = heroHeading.textContent.trim();
+            const words = rawHeading.split(/\s+/);
+
+            if (words.length) {
+                heroHeading.setAttribute('aria-label', rawHeading);
+                heroHeading.textContent = '';
+
+                words.forEach((word, idx) => {
+                    const mask = document.createElement('span');
+                    mask.className = 'rab-word-mask';
+                    mask.setAttribute('aria-hidden', 'true');
+
+                    const inner = document.createElement('span');
+                    inner.className = 'rab-word-inner';
+                    inner.style.setProperty('--rab-word-delay', `${150 + idx * 65}ms`);
+                    inner.textContent = word;
+
+                    mask.appendChild(inner);
+                    heroHeading.appendChild(mask);
+
+                    if (idx < words.length - 1) {
+                        heroHeading.appendChild(document.createTextNode(' '));
+                    }
+                });
+            }
+        }
+
         // 3b. Hero Metric Count-Up (5+ THN)
         const heroMetric = document.querySelector('main section:first-of-type .grid > a:first-child .font-headline-lg');
         if (heroMetric && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
