@@ -400,7 +400,7 @@ require_once __DIR__ . '/../includes/header.php';
 
                             <!-- Tombol Split-Cap Google Maps -->
                             <div>
-                                <a href="https://maps.google.com/?q=Bau-Bau,Sulawesi+Tenggara" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between gap-4 w-full sm:w-auto h-[46px] pl-5 pr-1.5 bg-[#17151A] hover:bg-[#26232B] text-white rounded-[7px] border border-[#17151A] shadow-[0_10px_24px_rgba(23,21,26,0.16)] transition-all hover:-translate-y-0.5">
+                                <a href="https://maps.app.goo.gl/GXWcSESHvBGnGyS6A" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center justify-between gap-4 w-full sm:w-auto h-[46px] pl-5 pr-1.5 bg-[#17151A] hover:bg-[#26232B] text-white rounded-[7px] border border-[#17151A] shadow-[0_10px_24px_rgba(23,21,26,0.16)] transition-all hover:-translate-y-0.5">
                                     <span class="font-body-xs text-[0.8rem] font-bold uppercase tracking-[0.06em] leading-none">Buka Petunjuk Arah Maps</span>
                                     <span class="w-[34px] h-[34px] rounded-[5px] bg-primary-container text-[#17151A] inline-flex items-center justify-center shrink-0">
                                         <svg class="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
@@ -425,8 +425,8 @@ require_once __DIR__ . '/../includes/header.php';
                             <!-- Map Container -->
                             <div class="relative flex-1 min-h-[320px] lg:min-h-[420px] bg-[#E8ECF0]">
                                 <iframe
-                                    title="Peta Lokasi Yard Regina Al Barakah Bau-Bau"
-                                    src="https://www.google.com/maps?q=Bau-Bau,+Sulawesi+Tenggara&amp;output=embed"
+                                    title="Peta Lokasi Regina Al Barakah Group Bau-Bau"
+                                    src="https://maps.google.com/maps?q=Regina+Al+Barakah+Group,+BTN+Medy+Brata,+Jl.+Pahlawan+Blk.+A+No.11,+Bukit+Wolio+Indah,+Kec.+Wolio,+Kota+Bau-Bau,+Sulawesi+Tenggara+93711&amp;z=16&amp;output=embed"
                                     class="absolute inset-0 w-full h-full border-0"
                                     loading="lazy"
                                     referrerpolicy="no-referrer-when-downgrade"
@@ -445,7 +445,7 @@ require_once __DIR__ . '/../includes/header.php';
                                     </svg>
                                     Akses Tronton &amp; Truk Colt Diesel Terbuka
                                 </span>
-                                <a href="https://maps.google.com/?q=Bau-Bau,Sulawesi+Tenggara" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-[0.68rem] font-bold uppercase tracking-[0.1em] text-charcoal hover:text-[#9A6B06] transition-colors">
+                                <a href="https://maps.app.goo.gl/GXWcSESHvBGnGyS6A" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-[0.68rem] font-bold uppercase tracking-[0.1em] text-charcoal hover:text-[#9A6B06] transition-colors">
                                     <span>Lihat Rute di Maps</span>
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
                                         <path d="M7 17L17 7M9 7h8v8"></path>
