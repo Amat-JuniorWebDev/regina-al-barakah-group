@@ -1,5 +1,7 @@
 <?php
-$pageTitle   = $pageTitle ?? 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
+header_remove('X-Powered-By');
+
+$pageTitle   = $pageTitle ?? 'Regina Al Barakah Group - Sewa & Jual Scaffolding Standar Industri';
 $pageCss     = $pageCss ?? '';
 $extraHead   = $extraHead ?? '';
 $bodyClass   = $bodyClass ?? '';
