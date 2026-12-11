@@ -1,10 +1,74 @@
 <?php
-$pageTitle = 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
-$cssFile = __DIR__ . '/../assets/css/index.css';
-$pageCss = 'index.css?v=' . (file_exists($cssFile) ? filemtime($cssFile) : time());
-$pageJs    = 'index.js';
+ini_set('display_errors', '0');
+ini_set('display_startup_errors', '0');
 
-require_once __DIR__ . '/../includes/header.php';
+if (PHP_SAPI !== 'cli') {
+    $requestMethod = strtoupper((string) ($_SERVER['REQUEST_METHOD'] ?? 'GET'));
+    if (!in_array($requestMethod, ['GET', 'HEAD'], true)) {
+        if (!headers_sent()) {
+            header_remove('X-Powered-By');
+            http_response_code(405);
+            header('Allow: GET, HEAD');
+            header('Content-Type: text/plain; charset=UTF-8');
+            header('X-Content-Type-Options: nosniff');
+        }
+        exit('405 Method Not Allowed');
+    }
+
+    $requestUri = (string) ($_SERVER['REQUEST_URI'] ?? '/');
+    if (
+        strpos($requestUri, "\0") !== false
+        || stripos($requestUri, '%00') !== false
+        || strlen($requestUri) > 2048
+    ) {
+        if (!headers_sent()) {
+            header_remove('X-Powered-By');
+            http_response_code(400);
+            header('Content-Type: text/plain; charset=UTF-8');
+            header('X-Content-Type-Options: nosniff');
+        }
+        exit('400 Bad Request');
+    }
+
+    if (!headers_sent()) {
+        header_remove('X-Powered-By');
+        header('X-Frame-Options: SAMEORIGIN');
+        header('X-Content-Type-Options: nosniff');
+        header('Referrer-Policy: strict-origin-when-cross-origin');
+        header('Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()');
+        header('Cross-Origin-Opener-Policy: same-origin-allow-popups');
+    }
+}
+
+$pageTitle  = 'Regina Al Barakah Group — Sewa & Jual Scaffolding Standar Industri';
+$cssBaseDir = realpath(__DIR__ . '/../assets/css');
+$cssFile    = ($cssBaseDir !== false) ? realpath($cssBaseDir . DIRECTORY_SEPARATOR . 'index.css') : false;
+$cssValid   = $cssFile !== false
+    && strpos($cssFile, $cssBaseDir . DIRECTORY_SEPARATOR) === 0
+    && is_file($cssFile)
+    && is_readable($cssFile);
+$cssMtime   = $cssValid ? filemtime($cssFile) : false;
+$pageCss    = 'index.css?v=' . ($cssMtime !== false ? (string) $cssMtime : (string) time());
+$pageJs     = 'index.js';
+
+$includesDir = realpath(__DIR__ . '/../includes');
+$headerFile  = ($includesDir !== false) ? realpath($includesDir . DIRECTORY_SEPARATOR . 'header.php') : false;
+
+if (
+    $headerFile === false
+    || strpos($headerFile, $includesDir . DIRECTORY_SEPARATOR) !== 0
+    || !is_file($headerFile)
+    || !is_readable($headerFile)
+) {
+    if (!headers_sent()) {
+        http_response_code(500);
+        header('Content-Type: text/plain; charset=UTF-8');
+        header('X-Content-Type-Options: nosniff');
+    }
+    exit('500 Internal Server Error');
+}
+
+require_once $headerFile;
 ?>
 
   <!-- 2. FULL-BLEED INDUSTRIAL HERO -->
