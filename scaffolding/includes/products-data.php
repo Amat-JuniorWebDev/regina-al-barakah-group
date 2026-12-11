@@ -1,4 +1,28 @@
 <?php
+
+declare(strict_types=1);
+
+if (PHP_SAPI !== 'cli') {
+    $scriptFilename = isset($_SERVER['SCRIPT_FILENAME']) && is_string($_SERVER['SCRIPT_FILENAME'])
+        ? realpath($_SERVER['SCRIPT_FILENAME'])
+        : false;
+    $currentFile    = realpath(__FILE__);
+    $isDirectAccess = ($scriptFilename !== false && $currentFile !== false && $scriptFilename === $currentFile)
+        || empty(debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 1));
+
+    if ($isDirectAccess) {
+        if (!headers_sent()) {
+            header_remove('X-Powered-By');
+            http_response_code(403);
+            header('Content-Type: text/plain; charset=UTF-8');
+            header('X-Content-Type-Options: nosniff');
+            header('X-Robots-Tag: noindex, nofollow');
+            header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+        }
+        exit('403 Forbidden');
+    }
+}
+
 return [
     'mf170' => [
         'sku'            => 'SKU-RAB-MF170',
