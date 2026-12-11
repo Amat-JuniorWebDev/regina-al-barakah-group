@@ -1,26 +1,110 @@
 <?php
-$products = require __DIR__ . '/../includes/products-data.php';
+ini_set('display_errors', '0');
+ini_set('display_startup_errors', '0');
 
-$itemKey = isset($_GET['item']) && is_string($_GET['item']) ? trim($_GET['item']) : 'mf170';
-if (!isset($products[$itemKey])) {
-    $itemKey = 'mf170';
+if (PHP_SAPI !== 'cli') {
+    $requestMethod = strtoupper((string) ($_SERVER['REQUEST_METHOD'] ?? 'GET'));
+    if (!in_array($requestMethod, ['GET', 'HEAD'], true)) {
+        if (!headers_sent()) {
+            header_remove('X-Powered-By');
+            http_response_code(405);
+            header('Allow: GET, HEAD');
+            header('Content-Type: text/plain; charset=UTF-8');
+            header('X-Content-Type-Options: nosniff');
+        }
+        exit('405 Method Not Allowed');
+    }
+
+    $requestUri = (string) ($_SERVER['REQUEST_URI'] ?? '/');
+    if (
+        strpos($requestUri, "\0") !== false
+        || stripos($requestUri, '%00') !== false
+        || strlen($requestUri) > 2048
+    ) {
+        if (!headers_sent()) {
+            header_remove('X-Powered-By');
+            http_response_code(400);
+            header('Content-Type: text/plain; charset=UTF-8');
+            header('X-Content-Type-Options: nosniff');
+        }
+        exit('400 Bad Request');
+    }
+
+    if (!headers_sent()) {
+        header_remove('X-Powered-By');
+        header('X-Frame-Options: SAMEORIGIN');
+        header('X-Content-Type-Options: nosniff');
+        header('Referrer-Policy: strict-origin-when-cross-origin');
+        header('Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()');
+        header('Cross-Origin-Opener-Policy: same-origin-allow-popups');
+    }
+}
+
+$includesDir  = realpath(__DIR__ . '/../includes');
+$productsFile = ($includesDir !== false) ? realpath($includesDir . DIRECTORY_SEPARATOR . 'products-data.php') : false;
+$headerFile   = ($includesDir !== false) ? realpath($includesDir . DIRECTORY_SEPARATOR . 'header.php') : false;
+
+if (
+    $productsFile === false
+    || strpos($productsFile, $includesDir . DIRECTORY_SEPARATOR) !== 0
+    || !is_file($productsFile)
+    || !is_readable($productsFile)
+    || $headerFile === false
+    || strpos($headerFile, $includesDir . DIRECTORY_SEPARATOR) !== 0
+    || !is_file($headerFile)
+    || !is_readable($headerFile)
+) {
+    if (!headers_sent()) {
+        http_response_code(500);
+        header('Content-Type: text/plain; charset=UTF-8');
+        header('X-Content-Type-Options: nosniff');
+    }
+    exit('500 Internal Server Error');
+}
+
+$products = require $productsFile;
+if (!is_array($products) || empty($products)) {
+    if (!headers_sent()) {
+        http_response_code(500);
+        header('Content-Type: text/plain; charset=UTF-8');
+        header('X-Content-Type-Options: nosniff');
+    }
+    exit('500 Internal Server Error');
+}
+
+$defaultKey = array_key_exists('mf170', $products) ? 'mf170' : (string) array_key_first($products);
+$itemKey    = $defaultKey;
+
+if (isset($_GET['item']) && is_string($_GET['item'])) {
+    $candidateKey = trim($_GET['item']);
+    if (
+        $candidateKey !== ''
+        && strpos($candidateKey, "\0") === false
+        && preg_match('/^[a-z0-9_-]{1,32}$/', $candidateKey) === 1
+        && array_key_exists($candidateKey, $products)
+        && is_array($products[$candidateKey])
+    ) {
+        $itemKey = $candidateKey;
+    }
 }
 
 $product     = $products[$itemKey];
-$pageTitle   = $product['name'] . ' — Regina Al Barakah Group';
+$productName = isset($product['name']) && is_string($product['name']) ? $product['name'] : 'Detail Produk';
+$pageTitle   = $productName . ' — Regina Al Barakah Group';
 $pageCss     = 'product.css';
 $pageJs      = '';
 $useTailwind = true;
 $bodyClass   = 'bg-surface font-body-base text-body-base text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-fixed';
 
-require_once __DIR__ . '/../includes/header.php';
+require_once $headerFile;
 
-$waUrl = 'https://wa.me/6281242207221?text=' . rawurlencode($product['wa_text']);
+$waText = isset($product['wa_text']) && is_string($product['wa_text']) ? $product['wa_text'] : '';
+$waUrl  = 'https://wa.me/6281242207221?text=' . rawurlencode($waText);
 
 // Ambil 3 produk lain untuk bagian rekomendasi komponen terkait
 $relatedProducts = [];
 foreach ($products as $key => $item) {
-    if ($key === $itemKey) {
+    if ($key === $itemKey || !is_array($item)) {
         continue;
     }
     $relatedProducts[$key] = $item;
