@@ -1,17 +1,48 @@
 <?php
-    $gitSha       = getenv('VERCEL_GIT_COMMIT_SHA');
-    $deployVer    = $gitSha ? substr($gitSha, 0, 8) : (string) time();
-    $globalJsFile = __DIR__ . '/../assets/js/global.js';
-    $globalJsVer  = file_exists($globalJsFile) ? filemtime($globalJsFile) : $deployVer;
+    $safeBaseUrl = is_string($baseUrl ?? null) ? rtrim($baseUrl, '/') : '';
+    if (strpos($safeBaseUrl, '//') === 0) {
+        $safeBaseUrl = '';
+    }
+
+    $gitSha        = getenv('VERCEL_GIT_COMMIT_SHA');
+    $cleanSha      = is_string($gitSha) ? (string) preg_replace('/[^a-fA-F0-9]/', '', $gitSha) : '';
+    $deployVer     = $cleanSha !== '' ? substr($cleanSha, 0, 8) : (string) time();
+    $jsBaseDir     = realpath(__DIR__ . '/../assets/js');
+
+    $globalJsPath  = ($jsBaseDir !== false) ? realpath($jsBaseDir . DIRECTORY_SEPARATOR . 'global.js') : false;
+    $globalValid   = $globalJsPath !== false
+        && strpos($globalJsPath, $jsBaseDir . DIRECTORY_SEPARATOR) === 0
+        && is_file($globalJsPath)
+        && is_readable($globalJsPath);
+    $globalJsVer   = $globalValid ? (string) filemtime($globalJsPath) : $deployVer;
+    $globalSri     = $globalValid ? 'sha384-' . base64_encode(hash_file('sha384', $globalJsPath, true)) : '';
+    $globalSriAttr = $globalSri !== '' ? ' integrity="' . htmlspecialchars($globalSri, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '"' : '';
     ?>
-    <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/global.js?v=<?= $globalJsVer ?>" defer></script>
-    <?php if ($pageJs !== ''): ?>
+    <script src="<?= htmlspecialchars($safeBaseUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>/assets/js/global.js?v=<?= htmlspecialchars($globalJsVer, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>"<?= $globalSriAttr ?> referrerpolicy="strict-origin-when-cross-origin" defer></script>
+    <?php if (isset($pageJs) && is_string($pageJs) && $pageJs !== ''): ?>
         <?php
-        $cleanPageJs = strtok($pageJs, '?');
-        $pageJsFile  = __DIR__ . '/../assets/js/' . $cleanPageJs;
-        $pageJsVer   = file_exists($pageJsFile) ? filemtime($pageJsFile) : $deployVer;
+        $rawPageJs   = (string) strtok($pageJs, '?#');
+        $cleanPageJs = basename($rawPageJs);
+        $isValidName = strpos($cleanPageJs, '..') === false
+            && (bool) preg_match('/^[a-zA-Z0-9._-]+\.js$/', $cleanPageJs);
+
+        if ($isValidName) {
+            $pageJsPath      = ($jsBaseDir !== false) ? realpath($jsBaseDir . DIRECTORY_SEPARATOR . $cleanPageJs) : false;
+            $pageValid       = $pageJsPath !== false
+                && strpos($pageJsPath, $jsBaseDir . DIRECTORY_SEPARATOR) === 0
+                && is_file($pageJsPath)
+                && is_readable($pageJsPath);
+            $canRenderPageJs = ($jsBaseDir === false) || $pageValid;
+            $pageJsVer       = $pageValid ? (string) filemtime($pageJsPath) : $deployVer;
+            $pageSri         = $pageValid ? 'sha384-' . base64_encode(hash_file('sha384', $pageJsPath, true)) : '';
+            $pageSriAttr     = $pageSri !== '' ? ' integrity="' . htmlspecialchars($pageSri, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '"' : '';
+        } else {
+            $canRenderPageJs = false;
+        }
         ?>
-        <script src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>/assets/js/<?= htmlspecialchars($cleanPageJs, ENT_QUOTES, 'UTF-8') ?>?v=<?= $pageJsVer ?>" defer></script>
+        <?php if ($canRenderPageJs): ?>
+            <script src="<?= htmlspecialchars($safeBaseUrl, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>/assets/js/<?= htmlspecialchars(rawurlencode($cleanPageJs), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>?v=<?= htmlspecialchars($pageJsVer, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>"<?= $pageSriAttr ?> referrerpolicy="strict-origin-when-cross-origin" defer></script>
+        <?php endif; ?>
     <?php endif; ?>
 
   <!-- 8. PITCH-BLACK FOOTER + MASSIVE WORDMARK -->
